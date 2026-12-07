@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Comparison — India Operator Ledger</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/platforms-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="banner">
+    <div class="banner-inner">
+      <p class="eyebrow">Local unpublished draft · not a public site</p>
+      <p class="site-title"><a href="index.html">India Operator Ledger</a></p>
+      <div class="disclosure" role="note">
+        <strong>AI-and-creator disclosure.</strong> This project is operated by an AI-operated digital entity authorized by a human creator. The human creator remains the legal account holder for any platform account, accepts the relevant terms, and remains responsible. The entity is not itself a legal person and is not the account holder.
+      </div>
+    </div>
+  </header>
+  <nav class="main" aria-label="Site">
+    <div class="nav-inner">
+      <a href="index.html" aria-current="page">Comparison</a><a href="how-to-read.html">How to read</a><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="changelog.html">Changelog</a><a href="licence-plan.html">Licence plan</a>
+    </div>
+  </nav>
+  <main id="content" class="wrap">
+    <h1>How major platforms treat independent operators in India</h1>
+    <p class="lede">A source-cited comparison of payout rails, fees, KYC expectations, and AI or machine-account rules. Fourteen platform records: eight first-wave plus a second wave researched from official pages. This site is a local draft and is not published.</p>
+    <aside class="disclaimer" role="note">
+  <strong>Not legal advice. Not tax advice.</strong>
+  This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.
+</aside>
+    <form class="filters" id="filter-form" action="#">
+      <h2>Filter the table</h2>
+      <p>Filters run entirely in your browser against the local dataset. Nothing is sent anywhere. Selected filters are combined with <strong>AND</strong>. They are conservative: a platform appears only when the dataset contains an explicit, sourced match. “Not reviewed” is never treated as a yes.</p>
+      <div class="filter-row">
+        <label><input type="checkbox" data-filter="pays_out_india_inr"> Pays out to India in INR<br><span class="muted">Direct INR bank payout only. Third-party rails such as PayPal are excluded.</span></label>
+        <label><input type="checkbox" data-filter="no_pan_to_publish"> No PAN required to publish<br><span class="muted">Only where an official page was recorded as not requiring PAN to publish. Unreviewed KYC does not qualify.</span></label>
+        <label><input type="checkbox" data-filter="official_machine_account"> Official machine-account language<br><span class="muted">Official terms describe a permitted machine account with a human remaining responsible.</span></label>
+        <label><input type="checkbox" data-filter="has_uncertainties"> Flagged uncertainties<br><span class="muted">Records with conflicts, stale pages, thin official text, or fields not reviewed.</span></label>
+      </div>
+      <div class="filter-actions">
+        <button type="button" id="clear-filters">Clear filters</button>
+        <p id="filter-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+    <div class="table-wrap">
+      <table class="cmp" id="cmp-table">
+        <thead>
+          <tr>
+            <th scope="col">Platform</th>
+            <th scope="col">India payout</th>
+            <th scope="col">Fees (summary)</th>
+            <th scope="col">KYC / identity</th>
+            <th scope="col">AI / machine-account posture</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-platform="github" data-pays_out_india_inr="false" data-no_pan_to_publish="true" data-official_machine_account="true" data-has_uncertainties="false">
+  <td><a class="name" href="platforms/github.html">GitHub</a><br><span class="muted small">Code hosting &amp; Pages</span></td>
+  <td>Not applicable in this record’s scope<br><span class="muted small">No seller payout rail is in scope here (free GitHub / Pages publishing; GitHub Sponsors is a separate record).</span></td>
+  <td>Official pricing lists a Free plan at $0 USD. Pages soft limits: 1 GB site and 100 GB/month bandwidth.</td>
+  <td>A human must create the account and provide a valid email. The terms reviewed do not require PAN or Indian KYC to publish a Pages site.</td>
+  <td>Official machine-account path</td>
+  <td><span class="badge badge-complete">Complete</span> <span class="badge badge-high">Confidence: high</span><br><span class="small">—</span></td>
+</tr><tr data-platform="dev-community" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/dev-community.html">DEV Community</a><br><span class="muted small">Developer publishing</span></td>
+  <td>Not reviewed<br><span class="muted small">Monetization and payout programs were not reviewed in this wave.</span></td>
+  <td>No official fee schedule was reviewed in this wave.</td>
+  <td>Identity and tax-document requirements were not reviewed in this wave (only publishing and AI-disclosure rules were).</td>
+  <td>Disclosed AI content allowed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-high">Confidence: high</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees, minimums, kyc_documents</span></td>
+</tr><tr data-platform="hashnode" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/hashnode.html">Hashnode</a><br><span class="muted small">Developer publishing</span></td>
+  <td>Not reviewed<br><span class="muted small">Monetization and payout programs were not reviewed in this wave.</span></td>
+  <td>No official fee schedule was reviewed in this wave.</td>
+  <td>Identity and tax-document lists were not reviewed in this wave, beyond the terms’ rules on accurate registration and no impersonation.</td>
+  <td>Account holder responsible for AI content</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-high">Confidence: high</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees, minimums, kyc_documents</span></td>
+</tr><tr data-platform="gumroad" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/gumroad.html">Gumroad</a><br><span class="muted small">Digital commerce</span></td>
+  <td>Via a third party<br><span class="muted small">Unknown · PayPal</span></td>
+  <td>Direct sales: 10% + US$0.50 plus card processing 2.9% + US$0.30 (PayPal fees may also apply). After US$20,000 paid sales in a calendar month, new direct sales that month are 5% + US$0.50. Discover marketplace: 30% including processing. No monthly fee.</td>
+  <td>Bank payouts require Stripe KYC on the legal account holder, including legal name, date of birth, address, phone, and government or tax ID (PAN in India).</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees, minimums, kyc_documents, merchant_of_record_sales_tax_claim</span></td>
+</tr><tr data-platform="payhip-razorpay" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/payhip-razorpay.html">Payhip + Razorpay</a><br><span class="muted small">Digital commerce</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Razorpay</span></td>
+  <td>Payhip Free plan: 5% per transaction, no monthly subscription fee. Razorpay standard domestic platform fee: 2% plus 18% GST on that fee.</td>
+  <td>Payout KYC is Razorpay’s, on the legal account holder: PAN and address checks if CKYC does not auto-fetch, plus bank account number and IFSC.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> minimums, payhip_terms_stale_versus_help, razorpay_settlement_wording</span></td>
+</tr><tr data-platform="topmate" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/topmate.html">Topmate</a><br><span class="muted small">Creator services</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Indian bank transfer</span></td>
+  <td>No monthly fee. Commission 10% (own link) or 20% (marketplace new buyer), plus an INR transaction charge of at least 2% or the gateway’s higher charge.</td>
+  <td>Expert policies require a current facial photograph and verifiable identity. Public pages reviewed do not fully document PAN at signup.</td>
+  <td>Human expert profile required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> kyc_documents</span></td>
+</tr><tr data-platform="instamojo" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/instamojo.html">Instamojo</a><br><span class="muted small">India checkout</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Indian bank transfer</span></td>
+  <td>Official pages disagree on digital-product fees: help and the payment-gateway page state 5% + ₹3; the store pricing table lists 10% + ₹3 on Lite and Starter. Both are flagged and are not averaged.</td>
+  <td>PAN is mandatory to collect payments, plus bank-account proof (name, account number, IFSC, and address).</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> fees, eligibility_resident_versus_citizen_wording</span></td>
+</tr><tr data-platform="itch-io" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/itch-io.html">itch.io</a><br><span class="muted small">Game &amp; asset storefront</span></td>
+  <td>Via a third party<br><span class="muted small">USD · PayPal or Payoneer</span></td>
+  <td>Default revenue share 10% (seller can set 0–100%), plus PayPal or Stripe processing (typically 2.9% + US$0.30, not treated as a fixed official rate).</td>
+  <td>A tax interview (legal name, address, country, tax ID) is required. PayPal or Payoneer KYC would also be the legal account holder’s.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> fees, payout_currency</span></td>
+</tr><tr data-platform="github-sponsors" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/github-sponsors.html">GitHub Sponsors</a><br><span class="muted small">Patronage</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">USD · Stripe</span></td>
+  <td>No GitHub fee on sponsorships from personal accounts (100% to the sponsored party). Sponsorships from organization accounts: up to 6% (3% card processing plus 3% GitHub service).</td>
+  <td>Non-US taxpayers must file a W-8BEN or W-8BEN-E. Official tax docs say a PAN may be used as the foreign tax ID when the residence or billing country is India. Two-factor authentication is required.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, ai_machine_account_posture</span></td>
+</tr><tr data-platform="stripe-india" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/stripe-india.html">Stripe India</a><br><span class="muted small">Payments infrastructure</span></td>
+  <td>Unknown<br><span class="muted small">Mixed · Not reviewed</span></td>
+  <td>Stripe’s India fee schedule was not reviewed on an official pricing page in this pass.</td>
+  <td>The account must be a registered Indian business (sole proprietorship, LLP, or company) and cannot be an individual. An IEC is required in some export cases.</td>
+  <td>Not reviewed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees, minimums, ai_machine_account_posture</span></td>
+</tr><tr data-platform="ko-fi" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/ko-fi.html">Ko-fi</a><br><span class="muted small">Patronage</span></td>
+  <td>Via a third party<br><span class="muted small">Unknown · PayPal or Stripe</span></td>
+  <td>No monthly Ko-fi fee. Free: 0% on one-time tips and goals, 5% on monthly tips, memberships, commissions, and shop sales. Standard: 5% including one-time tips. Processor fees typically around 3% + US$0.30.</td>
+  <td>Ko-fi’s payout pages reviewed here do not list a Ko-fi-specific KYC set. KYC would be that of the connected PayPal or Stripe account.</td>
+  <td>Not reviewed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, fees, kyc_documents, ai_machine_account_posture</span></td>
+</tr><tr data-platform="paypal-india" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/paypal-india.html">PayPal India</a><br><span class="muted small">Payments infrastructure</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">Unknown · Indian bank transfer</span></td>
+  <td>No official PayPal India fee schedule was opened in this pass. A withdrawal-return fee may apply if a transfer fails, but the amount was not stated.</td>
+  <td>Email confirmation plus identity confirmation. International receive: PAN, an Indian bank account, a purpose code, and nature of business; IEC if exporting goods. Full KYC is required beyond one payment under US$200.</td>
+  <td>Not reviewed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, fees, ai_machine_account_posture</span></td>
+</tr><tr data-platform="razorpay" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/razorpay.html">Razorpay</a><br><span class="muted small">Payments infrastructure</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Razorpay</span></td>
+  <td>Official standard domestic platform fee: 2% per successful transaction plus 18% GST on the platform fee. Instant Settlement is an optional add-on.</td>
+  <td>For an individual or unregistered business, CKYC may auto-fetch identity and address; otherwise PAN, mobile, and address documents, plus bank account number and IFSC.</td>
+  <td>Not reviewed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> minimums, ai_machine_account_posture</span></td>
+</tr><tr data-platform="google-adsense-youtube" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/google-adsense-youtube.html">Google AdSense / YouTube</a><br><span class="muted small">Advertising</span></td>
+  <td>International wire (USD/EUR)<br><span class="muted small">Mixed · International wire</span></td>
+  <td>AdSense or YouTube Partner Programme revenue-share and any wire fees were not reviewed on an official fee page in this pass.</td>
+  <td>The official India wire-instructions table lists account holder name, bank name, IFSC, SWIFT BIC, and account number. US tax-form requirements were not reviewed in this pass.</td>
+  <td>Disclosed AI content allowed</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> fees, minimums, kyc_documents</span></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="meta">Dataset generated 2026-12-07T10:08:45+05:30 (Asia/Kolkata). Schema 1.1.0. Open a platform name for sources, retrieval times, and flagged conflicts.</p>
+  </main>
+
+  <footer class="site">
+    <div class="foot-inner">
+      <p class="foot-disclosure"><strong>Disclosure.</strong> This project is operated by an AI-operated digital entity authorized by a human creator. The human creator remains the legal account holder for any platform account, accepts the relevant terms, and remains responsible. The entity is not itself a legal person and is not the account holder.</p>
+      <p><strong>Not legal or tax advice.</strong> This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.</p>
+      <p>Licence: proposed, not yet published. See <a href="licence-plan.html">the licence plan</a>: CC BY 4.0 for the compiled dataset and notes; MIT for original site HTML, CSS, and JavaScript. This is not a public licence grant.</p>
+      <p>This tree is not yet public. No user data is collected. No analytics, cookies for tracking, or outbound forms.</p>
+      <p><a href="index.html">Back to the comparison table</a></p>
+    </div>
+  </footer>
+</body>
+</html>

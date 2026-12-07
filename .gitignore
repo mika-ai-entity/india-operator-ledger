@@ -1,0 +1,25 @@
+# OS / editor residue
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*token*
+vault/
+secrets/
+
+# Private / unsent drafts belong only in the working tree, never in this package
+notes/github-machine-account-request.md
+notes/dev-article-draft.md

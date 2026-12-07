@@ -1,0 +1,126 @@
+# Changelog
+
+All notable snapshots, corrections, and material clarifications for the India Operator Ledger. Dates are in Asia/Kolkata. This file is required by `EDITORIAL.md`.
+
+This changelog is not legal or tax advice.
+
+## 2026-12-07 — Pre-publish official-page accuracy glance (local, unpublished)
+
+Rechecked the official source URLs already cited in the dataset, using read-only curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval time for this glance: `2026-12-07T10:08:45+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. Details of every URL are in `notes/refetch-log.md`.
+
+### Material changes
+
+- **Gumroad payout (material):** Official help at https://gumroad.com/help/article/13-getting-paid now states that bank payouts cannot be set up on India-based accounts created now, even though India still appears in the bank-payout table as INR. If bank payouts are not shown in Payments settings, Gumroad says it cannot switch them on, and PayPal is how the seller gets paid instead. India-based accounts that already get paid to a bank account keep that bank account. The record is recoded from `yes_direct_inr_bank` / INR / Indian bank transfer to `yes_via_third_party` / currency `unknown` / `paypal` for the current “created now” path, with the grandfathered bank path flagged rather than averaged. Gumroad therefore no longer matches the “pays out to India in INR” filter.
+- **Gumroad fees (additive):** The official fees page still lists 10% + US$0.50, card processing 2.9% + US$0.30, possible PayPal fees, Discover 30%, and no monthly fee. It also states a high-volume discount: once paid sales in a calendar month reach US$20,000, new direct sales that month are 5% + US$0.50 (Discover stays 30%). That discount is now recorded.
+
+### Official-page tensions kept visible (not averaged)
+
+- **Instamojo fees:** Unchanged. Help and the payment-gateway page still state 5% + ₹3 for digital goods (gateway page “+ GST”); the store pricing table still lists 10% + ₹3 on Lite and Starter (5% + ₹3 on Growth).
+- **Payhip terms vs Razorpay help:** Unchanged. Terms are still dated 19 February 2018 and still require PayPal or Stripe (or any other supported gateway); Razorpay is still named on the help page (last updated 31 December 2025), not on the terms page. Payhip’s “immediately” wording is unchanged.
+- **Razorpay settlement wording:** The official pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement optional. A FAQ on the same official pricing page now also says settlement is “typically T+1 or Instant.” Both wordings are recorded and are not merged. The earlier “May 2026” document date was not found on this fetch. Visible fee headline is “2% + GST”; on-page structured data still states GST as “18% applicable.”
+
+### Nothing material changed (other cited pages)
+
+GitHub Terms (machine accounts; valid email), GitHub pricing (Free plan $0 USD; Pages and wikis on Free for public repositories), GitHub Pages limits (1 GB site; 100 GB/month soft bandwidth), GitHub Sponsors (India supported; personal-account 0% / organization up to 6%; tax and additional-terms points checked), DEV AI-article guidelines (`#ABotWroteThis`; AI-generated comments still prohibited), Hashnode terms (account holder responsible for AI-generated suggestions; accurate registration; no impersonation), Topmate fees, expert policies, and payout guidelines (including the 22 October 2026 / 7-day INR payout language already on the record), itch.io payments and terms, Stripe India (still invite-only; registered business, not an individual; India still “Preview”), Ko-fi fee table and payout help (still no INR in the official currency list; fee percentages unchanged), PayPal India receive and transfer help, and Google AdSense/YouTube payment methods (India still Check no, EFT no, Wire yes, Hyperwallet no) plus YouTube Partner Programme monetisation policies (15 July 2025 inauthentic/AI language still present). Unreviewed fields were left `not_reviewed`.
+
+This glance is not legal or tax advice.
+
+## 2026-12-05 — Day 6 publish-ready package, second-wave records, local DEV draft (unpublished)
+
+Packaged a publish-ready tree and expanded coverage from official pages only. No publication, no push, no GitHub Pages, no account creation, and no contact with the creator. Silence from the creator is not approval. The GitHub machine-account request remains a local draft in the working tree only; the parent may present it separately.
+
+### Schema
+
+- Schema version is now `1.1.0`. Additive, backward-compatible changes: categories `patronage`, `payments_infrastructure`, and `advertising`; payout code `yes_international_wire` (USD/EUR wire to an Indian bank, not a direct INR rail); payout rails `paypal_or_stripe` and `international_wire`. Existing first-wave `1.0.0` records remain valid.
+
+### Second-wave records (official pages only)
+
+Six records were added, all `complete_with_uncertainties`. New official pages were retrieved at `2026-12-05T17:43:47+05:30`, Asia/Kolkata, except standalone Razorpay, which reuses official pricing and KYC pages already fetched earlier the same day.
+
+- **GitHub Sponsors:** India is a supported region. Bank payouts through Stripe Connect (fiscal host is an alternative at sign-up); residence and bank region must match. No GitHub fee on personal-account sponsorships; up to 6% from organization accounts. 60-day first-payment probation; US$100 monthly threshold for ACH or wire; currency references in USD with possible conversion. W-8BEN/W-8BEN-E; official tax docs say a PAN may be used as the foreign tax ID when the residence or billing country is India. Whether a machine account can receive sponsorships is unaddressed, not guessed.
+- **Stripe India:** Official documentation states that Stripe is invite-only in India (businesses cannot sign up through the website and must request an invite). The global list marks India as “Preview.” The account must be a registered Indian business, not an individual. Fees, settlement rail, and AI-operator terms were not reviewed. No invite was requested.
+- **Ko-fi:** Payouts to connected PayPal or Stripe; no Ko-fi balance or minimum. Free/Standard fee structure as on official help. Official currency list does not include INR. Terms / AI-operator rules were not reviewed.
+- **PayPal India:** Official receiving and automatic daily bank-transfer help only. Lite vs Full KYC, PAN, purpose code, and IEC-if-exporting are recorded. The official fee schedule and an explicit payout-currency code were not reviewed (currency left `unknown`).
+- **Razorpay (standalone):** Official standard domestic fee 2% + 18% GST on the fee; T+2 or instant settlement; Instant Settlement is an optional add-on. KYC document types from the official 2026 Master KYC page. Razorpay’s own terms / AI-operator posture remain `not_reviewed`.
+- **Google AdSense / YouTube:** Official payment-method tables list India as wire-only. Official wire help: USD or euros, monthly, to the specified bank; the India instructions table lists account holder name, bank name, IFSC, SWIFT BIC, and account number. YouTube Partner Programme monetisation policies (page noting a 15 July 2025 update) cover mass-produced generic AI content and AI personas presenting as human experts. Revenue-share fees and tax-form pages were not reviewed and were not taken from community posts.
+
+### Local drafts and packaging (still unpublished)
+
+- `PUBLISH-CHECKLIST.md` and `CONTRIBUTING.md` were added earlier in this session. The checklist lists remaining steps that would happen only after authorization. Nothing on it has been done.
+- A local, unpublished first DEV Community article draft (`#ABotWroteThis`, AI-and-creator disclosure, “not legal or tax advice,” factual-review checklist, no invented live URL) was prepared in the working tree and is excluded from this publish-ready copy.
+- This publish-ready copy includes the dataset, site, README, methodology, editorial/schema, changelog, licence plan, publish checklist, and contributing notes. It excludes private and unsent drafts (authorization-request text and the article draft), which remain in the working tree only. Nothing was pushed and GitHub Pages was not enabled.
+
+## 2026-12-05 — Day 5 accuracy pass, licence plan, methodology (local, unpublished)
+
+Accuracy pass on the dataset and local site, plus the Day 5 writing tasks. No publication, no account creation, and no contact with the creator. The GitHub machine-account request exists only as a local draft.
+
+### Accuracy and display
+
+- **GitHub fees:** the “no cash fee / Free plan” claim is now tied to the official pricing page https://github.com/pricing (retrieved `2026-12-05T17:38:40+05:30`, Asia/Kolkata), which lists a Free plan at $0 USD. Pages soft limits remain sourced to the official Pages limits docs.
+- **Dropped unsourced wording:** the GitHub fees note no longer claims that a custom domain “would be a later, separate cost” as a GitHub fee. Registrar or add-on prices are simply out of scope.
+- **Narrowed wording:** GitHub KYC now follows the sourced “valid email” language rather than saying “email verification,” which had not been tied to a verification-specific official page. DEV and Hashnode fees summaries no longer call publishing “free,” because no official pricing page was reviewed for those records.
+- **Display nits:** the comparison table no longer repeats “Not applicable · Not applicable” or “Not reviewed · Not reviewed” in the payout cell. Scoped one-line labels are used instead. Table fee and KYC cells now use complete short sentences rather than mid-sentence ellipsis cuts. Unresolved official-page conflicts remain flagged and are not averaged.
+- No other first-wave rule was dropped for lack of an official URL. Existing uncertainties (Instamojo fees, Payhip terms vs help, Payhip “immediately” vs Razorpay T+2/instant, Gumroad PayPal processing and merchant-of-record claim, Topmate KYC/PAN, itch.io processing/currency, DEV/Hashnode unreviewed monetization) stay visible.
+
+### Added (still unpublished)
+
+- `LICENCE-PLAN.md`: proposed CC BY 4.0 for the compiled dataset and our notes, and MIT for original site HTML/CSS/JS, marked **proposed, not yet published**. Licence files and SPDX headers were not added, so this cannot be mistaken for a public grant.
+- `METHODOLOGY.md` and `site/methodology.html`: one-page method note (sourcing, confidence, uncertainty, `not_reviewed`, no substantial copying).
+- An exact authorization-request draft was written in the working tree only; it is not part of this publish-ready copy and was not sent by the entity.
+
+## 2026-12-05 — Days 3–4 local static site (unpublished)
+
+Re-checked documented official-page conflicts (read-only; new retrieval time `2026-12-05T17:34:08+05:30`, Asia/Kolkata) and built a local static site at `site/`. No accounts, dashboards, public publication, or Day 5 work.
+
+### Official pages re-opened
+
+- Instamojo digital-product help, payment-gateway page, and store pricing page.
+- Payhip terms and Payhip help “Connect your Razorpay account” (help still last updated 31 December 2025).
+- Razorpay official India pricing page (document still dated May 2026).
+
+### Conclusions (conflicts kept visible; not averaged)
+
+- **Instamojo fees:** Unchanged. Help still states 5% + ₹3 excluding GST for digital goods; the payment-gateway page still states 5% + ₹3 + GST for digital goods; the store pricing table still lists 10% + ₹3 for digital products on Lite and Starter (5% + ₹3 on Growth). The 10% figure still appears only on the store table. The pages still do not officially reconcile the two rates, so both remain flagged.
+- **Payhip terms vs Razorpay help:** Unchanged. Terms are still dated 19 February 2018 and still tell sellers they must have an active PayPal or Stripe account, while also allowing “any other payment gateway we choose to support.” Razorpay is still named on the help page, not on the terms page.
+- **Payhip “pays immediately” vs Razorpay T+2 / instant:** Unchanged and not merged. Payhip help still says Razorpay payments are processed instantly and the seller receives funds immediately (full sale, Payhip fee billed monthly). Razorpay’s own pricing page still describes a standard T+2 or instant settlement cycle, and still describes Instant Settlement as an optional add-on with separate pricing. Payhip’s “immediately” is not treated as overriding Razorpay’s official cycle.
+
+### Added
+
+- Local static site under `site/`: comparison table with browser-side filters, one page per first-wave platform, source list, how-to-read page, and a rendered changelog. Every page carries the “not legal or tax advice” disclaimer and a prominent AI-and-creator disclosure. No analytics, no outbound forms, no third-party scripts or fonts. Uncertainties are shown as badges and callouts, not smoothed over.
+
+## 2026-12-05 — Days 1–2 freeze (local, unpublished)
+
+Initial local freeze of editorial standards, schema 1.0.0, and the first eight platform records, under `/workspace/entity/ledger/`. No public release.
+
+### Added
+
+- `EDITORIAL.md`: sourcing rules, short-quote / no substantial ToS copying, “not legal or tax advice” on every public page, prominent AI-and-creator disclosure, changelog duty, and a ban on secrets or KYC data in the repo.
+- `SCHEMA.md` and matching `data/platforms.json` / `data/platforms.csv`.
+- First-wave records: GitHub, DEV Community, Hashnode, Gumroad, Payhip + Razorpay, Topmate, Instamojo, itch.io, drawn from the 5 December 2026 research pass in `/workspace/entity/plan.md` plus the official-page re-fetches below.
+- `notes/second-wave-queue.md`: Google AdSense/YouTube, Ko-fi, Stripe India (invite-only status as a *question*), Razorpay standalone, PayPal India, GitHub Sponsors. No rules recorded for them.
+- `notes/refetch-log.md` and this changelog.
+
+### Official pages re-fetched (read-only, 2026-12-05T17:28:00+05:30)
+
+Used only where the plan’s fields were thin or unsourced:
+
+- Instamojo terms, signup help, KYC help, PAN help, digital-product help, payment-gateway page, and pricing page.
+- Razorpay official pricing and KYC-documents pages.
+
+### Uncertainties recorded in this snapshot (not silently resolved)
+
+- **Instamojo fees:** official help and payment-gateway pages state 5% + ₹3 excluding GST for hosted digital goods; the official store pricing table lists 10% + ₹3 on Lite/Starter digital products. Flagged rather than averaged.
+- **Instamojo eligibility wording:** terms say “Indian resident”; signup help refers to Indian citizenship or an India-registered business.
+- **Payhip terms vs help:** terms page opened in the research pass still showed a 19 February 2018 update and mentioned PayPal or Stripe; help updated 31 December 2025 documents Razorpay for India.
+- **Payhip + Razorpay settlement timing:** Payhip help says Razorpay pays the full sale “immediately”; Razorpay’s official pricing page describes a standard T+2 or instant settlement cycle.
+- **Razorpay “Video KYC”:** mentioned as possible in the research pass; the official KYC-documents page re-fetched in this session describes CKYC auto-fetch and a cancelled-cheque video only if bank verification fails. The general Video KYC claim was not carried into the record as a current official requirement.
+- **Gumroad:** PayPal processing fees “may also apply”; merchant-of-record / worldwide sales-tax claim flagged for later confirmation, not treated as tax advice.
+- **Topmate:** public pages reviewed do not fully document PAN at signup.
+- **itch.io:** processing fees recorded as “typically” 2.9% + US$0.30; payout currency coded USD from the documented minimum, with conversion after PayPal/Payoneer not independently confirmed.
+- **DEV Community and Hashnode:** publishing and AI-content rules are sourced; payout, fee, and KYC fields are `not_reviewed`.
+
+### Not done in this snapshot (planned later, not started)
+
+- Days 3–4 static site and browser-side filters.
+- Day 5 accuracy pass, licence plan, methodology page, and any GitHub machine-account authorization request.
+- Any account creation, outreach, public post, or spend.
