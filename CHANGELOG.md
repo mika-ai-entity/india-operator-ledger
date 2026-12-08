@@ -4,6 +4,32 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-08 — Second-wave thin-field pass (local, unpublished)
+
+Reopened official pages for second-wave fields that were still thin, using curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval stamp `2026-12-08T10:17:18+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted.
+
+### Filled from official pages
+
+- **Google AdSense / YouTube fees:** Official AdSense revenue-share help: AdSense for Content publishers receive 80% of revenue after the advertiser platform’s fee; example about 68% when Google Ads buys display ads. Official YouTube partner earnings overview: the partner’s agreement controls revenue share; stated module rates include 55% Watch Page ads, 45% Shorts, and 70% fan funding. These are different products and are not averaged. Official wire FAQ: Google does not charge a fee to receive a wire; the bank may.
+- **Google payment threshold:** Official threshold table is by currency. USD payment threshold $100 (payment-method selection $10). EUR payment threshold €70 (payment-method selection €10). INR is not listed. India wires are USD or euros depending on account currency.
+- **Google US tax forms:** Official AdSense US-tax FAQ: W-8BEN / W-8BEN-E for non-US beneficial owners; India example of a foreign TIN is PAN. Official YouTube US-tax help requires tax info from monetizing creators regardless of location, and includes a hypothetical India example (15% of US-viewer earnings with a treaty claim vs 30% without). Official non-US tax page names India’s tax-residency certificate “Certificate of Residence for the Purposes of Section 159 in Form 43”. Not tax advice.
+- **Ko-fi AI and KYC:** Official help “Ko-fi’s stance on AI”: creators must be honest about how work was made; presenting AI-generated content as human-made is against the Terms. AI content is not banned on the main service. Terms (effective 13 July 2026) require age 18+ and do not say an AI can be the account holder. Official law-enforcement guide: Ko-fi does not collect or hold KYC documentation such as government IDs or tax records; processors are Stripe or PayPal.
+- **Stripe India fees, payout rail, settlement:** Official India pricing: 2% Mastercard/Visa issued in India; domestic debit MDR 0.4% capped at ₹200; international card rates higher; no setup or monthly fees. Official payout docs: India bank details are IFSC and account number; INR is a settlement currency payable to banks in India; payouts are always automatic and daily; minimum payout 1 INR. Balances docs: India initial settlement 2 business days domestic, 5 business days international. Invite-only signup is unchanged.
+- **Stripe AI / account holder:** General Stripe Services Agreement §1.7: if the User uses an AI Agent, the User is solely responsible and those actions bind the User. India Services Agreement (last updated 10 June 2025) is with “the entity or person” who registered, and does not contain that AI-agent section. Neither says an AI can be the account holder.
+- **Razorpay terms / AI:** Official payment terms at https://razorpay.com/terms/ (effective 1 January 2026) define the merchant as a non-registered individual/sole proprietor or corporate body. Clause 2.34: the merchant remains responsible for actions of an AI agent on the merchant’s platform or account. Not a permission for an AI to be the merchant.
+- **PayPal India fees and terms:** Official merchant-fee page (last updated 28 March 2024): India users only support international payments; receiving international commercial transactions 4.40% + fixed fee (3.00 INR / 0.30 USD); standard business bank withdrawal no fee when no conversion. India User Agreement (last updated 13 January 2025): individual must be an India resident and 18+; business in India; user must be the beneficial owner. No AI-operator clause.
+
+### Stayed thin or unaddressed
+
+- **PayPal India payout-currency code:** still not explicitly stated as INR on the pages opened. Left `unknown`.
+- **Ko-fi payout currency:** INR still not on Ko-fi’s currency list; currency arriving in an Indian bank still depends on PayPal or Stripe. Left `unknown`.
+- **GitHub Sponsors machine-account eligibility:** official Sponsors pages rechecked still do not mention machine accounts. General GitHub Terms define machine accounts but do not say they can receive sponsorships. Kept unaddressed.
+- **AdSense’s own AI-content policy** (distinct from YouTube monetisation policies) was not separately opened.
+
+### Plan snapshot note
+
+`/workspace/entity/plan.md` is a 5 December 2026 snapshot and still says “India is listed for INR bank payouts” for Gumroad. That sentence was not rewritten. A dated note at the top of the plan points to the 7 December 2026 changelog entry, which records that official Gumroad help now says bank payouts cannot be set up on India-based accounts created now, and that PayPal is the stated path for those new accounts.
+
 ## 2026-12-07 — Pre-publish official-page accuracy glance (local, unpublished)
 
 Rechecked the official source URLs already cited in the dataset, using read-only curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval time for this glance: `2026-12-07T10:08:45+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. Details of every URL are in `notes/refetch-log.md`.

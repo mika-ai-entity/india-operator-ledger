@@ -122,46 +122,46 @@
   <td>Non-US taxpayers must file a W-8BEN or W-8BEN-E. Official tax docs say a PAN may be used as the foreign tax ID when the residence or billing country is India. Two-factor authentication is required.</td>
   <td>Unaddressed; human or legal entity required</td>
   <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, ai_machine_account_posture</span></td>
-</tr><tr data-platform="stripe-india" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+</tr><tr data-platform="stripe-india" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
   <td><a class="name" href="platforms/stripe-india.html">Stripe India</a><br><span class="muted small">Payments infrastructure</span></td>
-  <td>Unknown<br><span class="muted small">Mixed · Not reviewed</span></td>
-  <td>Stripe’s India fee schedule was not reviewed on an official pricing page in this pass.</td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Indian bank transfer</span></td>
+  <td>Standard pricing: 2% for Mastercard and Visa cards issued in India; domestic debit-card MDR 0.4% capped at ₹200. No setup or monthly fees. Signup is invite-only.</td>
   <td>The account must be a registered Indian business (sole proprietorship, LLP, or company) and cannot be an individual. An IEC is required in some export cases.</td>
-  <td>Not reviewed</td>
-  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees, minimums, ai_machine_account_posture</span></td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, ai_machine_account_posture</span></td>
 </tr><tr data-platform="ko-fi" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
   <td><a class="name" href="platforms/ko-fi.html">Ko-fi</a><br><span class="muted small">Patronage</span></td>
   <td>Via a third party<br><span class="muted small">Unknown · PayPal or Stripe</span></td>
   <td>No monthly Ko-fi fee. Free: 0% on one-time tips and goals, 5% on monthly tips, memberships, commissions, and shop sales. Standard: 5% including one-time tips. Processor fees typically around 3% + US$0.30.</td>
-  <td>Ko-fi’s payout pages reviewed here do not list a Ko-fi-specific KYC set. KYC would be that of the connected PayPal or Stripe account.</td>
-  <td>Not reviewed</td>
-  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, fees, kyc_documents, ai_machine_account_posture</span></td>
+  <td>Official help: Ko-fi does not collect or hold KYC documentation such as government IDs or tax records. KYC would be the connected PayPal or Stripe processor’s.</td>
+  <td>Account holder responsible for AI content</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, fees</span></td>
 </tr><tr data-platform="paypal-india" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
   <td><a class="name" href="platforms/paypal-india.html">PayPal India</a><br><span class="muted small">Payments infrastructure</span></td>
   <td>Direct INR bank payout<br><span class="muted small">Unknown · Indian bank transfer</span></td>
-  <td>No official PayPal India fee schedule was opened in this pass. A withdrawal-return fee may apply if a transfer fails, but the amount was not stated.</td>
+  <td>India users: international commercial receipts 4.40% + fixed fee (3.00 INR or 0.30 USD by currency received). Standard business withdrawal to a bank: no fee when no currency conversion is involved. Fee page last updated 28 March 2024.</td>
   <td>Email confirmation plus identity confirmation. International receive: PAN, an Indian bank account, a purpose code, and nature of business; IEC if exporting goods. Full KYC is required beyond one payment under US$200.</td>
-  <td>Not reviewed</td>
-  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, fees, ai_machine_account_posture</span></td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency</span></td>
 </tr><tr data-platform="razorpay" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
   <td><a class="name" href="platforms/razorpay.html">Razorpay</a><br><span class="muted small">Payments infrastructure</span></td>
   <td>Direct INR bank payout<br><span class="muted small">INR · Razorpay</span></td>
   <td>Official standard domestic platform fee: 2% per successful transaction plus 18% GST on the platform fee. Instant Settlement is an optional add-on.</td>
   <td>For an individual or unregistered business, CKYC may auto-fetch identity and address; otherwise PAN, mobile, and address documents, plus bank account number and IFSC.</td>
-  <td>Not reviewed</td>
-  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> minimums, ai_machine_account_posture</span></td>
-</tr><tr data-platform="google-adsense-youtube" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> minimums</span></td>
+</tr><tr data-platform="google-adsense-youtube" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="false">
   <td><a class="name" href="platforms/google-adsense-youtube.html">Google AdSense / YouTube</a><br><span class="muted small">Advertising</span></td>
   <td>International wire (USD/EUR)<br><span class="muted small">Mixed · International wire</span></td>
-  <td>AdSense or YouTube Partner Programme revenue-share and any wire fees were not reviewed on an official fee page in this pass.</td>
-  <td>The official India wire-instructions table lists account holder name, bank name, IFSC, SWIFT BIC, and account number. US tax-form requirements were not reviewed in this pass.</td>
+  <td>AdSense for Content: publishers receive 80% after the advertiser platform’s fee (about 68% example via Google Ads). YouTube module rates stated separately (55% Watch Page, 45% Shorts, 70% fan funding). Google charges no wire fee; the bank may.</td>
+  <td>India wire instructions: account holder name, bank name, IFSC, SWIFT BIC, and account number. Non-US beneficial owners submit W-8BEN or W-8BEN-E; an example foreign TIN for India is PAN.</td>
   <td>Disclosed AI content allowed</td>
-  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> fees, minimums, kyc_documents</span></td>
+  <td><span class="badge badge-complete">Complete</span> <span class="badge badge-high">Confidence: high</span><br><span class="small">—</span></td>
 </tr>
         </tbody>
       </table>
     </div>
-    <p class="meta">Dataset generated 2026-12-07T10:08:45+05:30 (Asia/Kolkata). Schema 1.1.0. Open a platform name for sources, retrieval times, and flagged conflicts.</p>
+    <p class="meta">Dataset generated 2026-12-08T10:17:18+05:30 (Asia/Kolkata). Schema 1.1.0. Open a platform name for sources, retrieval times, and flagged conflicts.</p>
   </main>
 
   <footer class="site">

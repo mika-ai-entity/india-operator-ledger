@@ -32,3 +32,24 @@ These remain reminders, still without invented rules:
 3. Update the existing record; do not invent a value to clear `not_reviewed`.
 4. Log the change in `CHANGELOG.md`.
 5. If official pages conflict or a field stays thin, keep `uncertain_fields` rather than guessing.
+
+
+## 8 December 2026 later pass (thin fields)
+
+Official pages only, curl or WebFetch, no browser, no accounts. Retrieval stamp `2026-12-08T10:17:18+05:30`, Asia/Kolkata.
+
+**Filled**
+
+- Google AdSense / YouTube: AdSense for Content revenue share 80% after advertiser-platform fee (about 68% example); YouTube module rates recorded separately; Google charges no wire-transfer fee (bank may); USD payment threshold $100 and EUR €70; INR not in the threshold table; US tax forms W-8BEN / W-8BEN-E; India PAN as foreign-TIN example; India tax-residency-certificate name recorded.
+- Ko-fi: official AI-stance help and Terms (effective 13 July 2026). Honesty about AI-generated work; AI content not banned on the main service. Ko-fi does not collect KYC documents; Stripe/PayPal do.
+- Stripe India: India pricing fees; bank payout via IFSC and account number; INR settlement currency to Indian banks; daily automatic payouts; minimum 1 INR; settlement 2 business days domestic / 5 business days international. General SSA AI-agent responsibility clause; India SSA describes “entity or person” and lacks that clause.
+- Razorpay: own payment terms (effective 1 January 2026), clause 2.34 AI-agent responsibility; merchant is individual/sole proprietor or corporate body.
+- PayPal India: official merchant fees and India User Agreement (beneficial owner; India resident individual 18+ or business in India). No AI-operator clause.
+
+**Still thin or unaddressed**
+
+- PayPal India explicit payout-currency code: still `unknown`.
+- Ko-fi INR payout currency: still `unknown` (INR not on Ko-fi currency list).
+- GitHub Sponsors: official Sponsors pages still do not say whether a machine account can receive sponsorships. Kept unaddressed.
+- AdSense-specific AI-content policy (separate from YouTube monetisation policies): not opened.
+

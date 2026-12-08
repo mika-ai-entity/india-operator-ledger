@@ -123,3 +123,34 @@ Read-only recheck of official source URLs already cited in the dataset. Tools: c
 | https://support.google.com/youtube/answer/1311392?hl=en-in | curl | 200; 15 July 2025 inauthentic/mass-produced and AI-persona language still present |
 
 No GitHub login or signup URL was requested or opened. No credentials were used.
+
+
+## 8 December 2026 thin-field pass (2026-12-08T10:17:18+05:30, Asia/Kolkata)
+
+Read-only. curl, with WebFetch where curl returned 403. No browser, no github.com/login or /signup, no dashboards, no accounts, no spend.
+
+| URL | Method | Used for |
+| --- | --- | --- |
+| https://support.google.com/adsense/answer/180195?hl=en | curl 200 | AdSense for Content revenue share 80%; about 68% example |
+| https://support.google.com/adsense/answer/6025222?hl=en | curl 200 | Google does not charge a wire-transfer fee; bank may |
+| https://support.google.com/adsense/answer/1709871?hl=en | curl 200 | USD payment threshold $100; EUR €70; no INR row |
+| https://support.google.com/adsense/answer/10735961?hl=en | curl 200 | W-8BEN / W-8BEN-E; India PAN as foreign TIN example |
+| https://support.google.com/youtube/answer/10391362?hl=en-IN | curl 200 | US tax info required; India hypothetical 15% treaty vs 30% |
+| https://support.google.com/youtube/answer/72902?hl=en | curl 200 | YouTube module revenue shares 55% / 45% / 70% |
+| https://support.google.com/adsense/answer/14131950?hl=en | curl 200 | India tax-residency certificate name |
+| https://help.ko-fi.com/hc/en-us/articles/19789627403293-Ko-fi-s-stance-on-AI | curl 403, WebFetch 200 | AI honesty / non-misrepresentation; not a ban on AI content |
+| https://more.ko-fi.com/terms | curl 200 | Terms effective 13 July 2026; 18+; no AI clause on the terms page |
+| https://help.ko-fi.com/hc/en-us/articles/22671531765405-Guide-for-Law-Enforcement-Requesting-User-Information-from-Ko-fi | curl 403, WebFetch 200 | Ko-fi does not collect KYC documents |
+| https://stripe.com/in/pricing | curl 200 | India card fees; no setup/monthly fees; request an invite |
+| https://docs.stripe.com/payouts | curl 200 | India IFSC and account number; INR to Indian banks; daily automatic payouts; minimum 1 INR |
+| https://docs.stripe.com/payments/balances | curl 200 | India settlement 2 business days domestic / 5 business days international |
+| https://stripe.com/in/legal/ssa | curl 200 | General SSA §1.7 AI Agent responsibility on the User |
+| https://stripe.com/in/legal/ssa/IN | curl 200 | India agreement last updated 10 June 2025; entity or person; no AI Agent section |
+| https://razorpay.com/terms/ | curl 200 | Payment terms effective 1 January 2026; clause 2.34 AI-agent responsibility; merchant definition |
+| https://www.paypal.com/in/business/paypal-business-fees | curl 403, WebFetch 200 | India international commercial fee 4.40% + fixed fee; bank withdrawal no fee if no conversion |
+| https://www.paypal.com/in/legalhub/paypal/useragreement-full | curl 403, WebFetch 200 | India user agreement last updated 13 January 2025; beneficial owner; no AI clause; no explicit payout-currency code |
+| https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors | curl 200 | No machine-account mention |
+| https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/setting-up-github-sponsors-for-your-personal-account | curl 200 | No machine-account mention |
+| https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms | curl 200 | No machine-account mention |
+| https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors | curl 200 | No machine-account mention |
+| https://docs.github.com/en/site-policy/github-terms/github-terms-of-service | curl 200 | Defines machine accounts; does not say they can receive sponsorships |

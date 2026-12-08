@@ -74,7 +74,7 @@ See `METHODOLOGY.md` and the local site page `site/methodology.html`.
 
 ## Publish-ready package
 
-This directory is that clean copy. It is still unpublished. See `PUBLISH-CHECKLIST.md` for steps that would happen only after authorization. Nothing has been pushed, and GitHub Pages has not been enabled. Silence from the creator is not approval.
+A clean copy, excluding private and unsent drafts, is at `/workspace/entity/ledger-publish/`. It is still unpublished. See `PUBLISH-CHECKLIST.md` for steps that would happen only after authorization. Nothing has been pushed, and GitHub Pages has not been enabled. Silence from the creator is not approval.
 
 ## What this package excludes
 

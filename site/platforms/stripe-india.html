@@ -27,25 +27,29 @@
   <main id="content" class="wrap">
     <p class="meta"><a href="../index.html">← Comparison table</a></p>
     <h1>Stripe India</h1>
-    <p><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span> <span class="chip">Payments infrastructure</span></p>
+    <p><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span> <span class="chip">Payments infrastructure</span> <span class="chip">Direct INR bank payout</span></p>
     <p class="meta">Homepage: <a href="https://stripe.com/in" rel="nofollow noopener">https://stripe.com/in</a>
-    · Record retrieved (latest official source in this file): 2026-12-05T17:43:47+05:30 (Asia/Kolkata)</p>
+    · Record retrieved (latest official source in this file): 2026-12-08T10:17:18+05:30 (Asia/Kolkata)</p>
     <aside class="disclaimer" role="note">
   <strong>Not legal advice. Not tax advice.</strong>
   This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: india_payout_support, payout_currency, payout_rail, fees, minimums, ai_machine_account_posture. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: india_payout_support, ai_machine_account_posture. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field flagged">
   <h3>India payout support <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-high">high confidence</span></h3>
-  <p>Official Stripe documentation states that Stripe is available in India by invite only: businesses from India cannot sign up for a new account through the website and must request an invite. The global availability list marks India as “Preview.” The pages opened in this pass describe accepting international payments and presentment in INR and other currencies; they do not fully document the domestic settlement rail to an Indian bank, so payout support is not coded as a direct INR bank rail.</p>
-  <p class="meta">Coded value: <code>unknown</code></p>
+  <p>Official payout docs list INR as a settlement currency that can be paid out to banks in India, and list India bank-account details as IFSC and account number. Payouts in India are always automatic and daily. Signup remains invite-only (recorded separately): businesses from India cannot sign up through the website and must request an invite. Invite-only access is not treated as absence of an INR bank payout rail.</p>
+  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
   
   
   
   <div class="source">
+    <p><a href="https://docs.stripe.com/payouts" rel="nofollow noopener">Receive payouts from Stripe (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India bank-account details required: IFSC code and account number. Settlement-currency table lists INR as payable to banks in India. Brazil and India: payouts are always automatic and daily. Minimum payout amounts table lists India as 1 INR.</p>
+  </div><div class="source">
     <p><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">Stripe docs: Accept international payments from India</a><br>
     <span class="meta">Retrieved 2026-12-05T17:43:47+05:30 (Asia/Kolkata).</span></p>
     <p class="excerpt"><strong>Paraphrase:</strong> Official documentation states: “Stripe is available by invite only in India. This means that businesses from India can’t sign up for a new Stripe account through our website, and must request an invite instead. We currently only support a select number of businesses, with a focus on international expansion.” Requirements include that the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and “The Stripe business can’t be an individual.” Additional export documentation (including an IEC in some cases) is described for international presentment.</p>
@@ -54,42 +58,62 @@
     <span class="meta">Retrieved 2026-12-05T17:43:47+05:30 (Asia/Kolkata).</span></p>
     <p class="excerpt"><strong>Paraphrase:</strong> The official global availability list marks India as “Preview.”</p>
   </div>
-</section><section class="field flagged">
-  <h3>Payout currency <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
-  <p>The official India international-payments page discusses both INR and non-INR presentment for customers outside India, subject to export requirements. A complete list of payout currencies was not separately documented on the pages opened.</p>
-  <p class="meta">Coded value: <code>mixed</code></p>
+</section><section class="field">
+  <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
+  <p>Official payouts documentation lists INR as the settlement currency that can be paid out to banks in India. Earlier international-payments documentation also discusses non-INR presentment for customers outside India; that is presentment, not a separate payout-currency schedule.</p>
+  <p class="meta">Coded value: <code>INR</code></p>
   
   
   
   <div class="source">
-    <p><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">Stripe docs: Accept international payments from India</a><br>
-    <span class="meta">Retrieved 2026-12-05T17:43:47+05:30 (Asia/Kolkata).</span></p>
-    <p class="excerpt"><strong>Paraphrase:</strong> Official documentation states: “Stripe is available by invite only in India. This means that businesses from India can’t sign up for a new Stripe account through our website, and must request an invite instead. We currently only support a select number of businesses, with a focus on international expansion.” Requirements include that the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and “The Stripe business can’t be an individual.” Additional export documentation (including an IEC in some cases) is described for international presentment.</p>
+    <p><a href="https://docs.stripe.com/payouts" rel="nofollow noopener">Receive payouts from Stripe (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India bank-account details required: IFSC code and account number. Settlement-currency table lists INR as payable to banks in India. Brazil and India: payouts are always automatic and daily. Minimum payout amounts table lists India as 1 INR.</p>
   </div>
-</section><section class="field flagged">
-  <h3>Payout rail <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-low">low confidence</span></h3>
-  <p>Settlement / payout rail details were not fully documented on the official pages opened in this pass.</p>
-  <p class="meta">Coded value: <code>not_reviewed</code></p>
+</section><section class="field">
+  <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
+  <p>Official payout docs: Stripe sends funds from the available balance to a bank account. For India, required bank details are IFSC and account number. Payouts are always automatic and daily. Settlement timing (balances docs): India initial settlement is 2 business days for domestic charges and 5 business days for international charges.</p>
+  <p class="meta">Coded value: <code>india_bank_transfer</code></p>
   
   
   
+  <div class="source">
+    <p><a href="https://docs.stripe.com/payouts" rel="nofollow noopener">Receive payouts from Stripe (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India bank-account details required: IFSC code and account number. Settlement-currency table lists INR as payable to banks in India. Brazil and India: payouts are always automatic and daily. Minimum payout amounts table lists India as 1 INR.</p>
+  </div><div class="source">
+    <p><a href="https://docs.stripe.com/payments/balances" rel="nofollow noopener">Balances and settlement time (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India initial settlement timing: 2 business days for domestic charges and 5 business days for international charges.</p>
+  </div>
+</section><section class="field">
+  <h3>Fees <span class="badge badge-high">high confidence</span></h3>
+  <p>Official Stripe India pricing: no setup, monthly, or hidden fees. 2% for Mastercard and Visa cards issued in India; domestic debit-card MDR 0.4% capped at ₹200. International Mastercard/Visa 3%, plus 2% if currency conversion is required. American Express issued outside India 3.5%, plus 2% if conversion is required. International cards with USD or other currency presentment 4.3%, plus 2% if conversion is required. Invite-only signup still applies.</p>
   
-</section><section class="field flagged">
-  <h3>Fees <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-low">low confidence</span></h3>
-  <p>Stripe’s India fee schedule was not reviewed on an official pricing page in this pass.</p>
+  <ul><li>2% for Mastercard and Visa cards issued in India. <span class="meta">(transaction_charge, high)</span></li><li>Domestic debit card MDR 0.4%, capped at ₹200. <span class="meta">(transaction_charge, high)</span></li><li>No setup fees or monthly fees on standard pricing. <span class="meta">(monthly_fee, high)</span></li></ul>
   
   
+  <div class="source">
+    <p><a href="https://stripe.com/in/pricing" rel="nofollow noopener">Stripe India pricing (official)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> Standard pricing: no setup fees, monthly fees, or hidden fees. 2% for Mastercard and Visa cards issued in India. Domestic debit card transactions have an MDR of 0.4% capped at ₹200. International cards: 3% for Mastercard and Visa issued outside India, plus 2% if currency conversion is required; American Express issued outside India 3.5% plus 2% if conversion is required. The page includes “Request an invite”.</p>
+  </div>
+</section><section class="field">
+  <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
+  <p>Official payout docs: minimum payout amounts are typically one base unit of the local currency; the country table lists India as 1 INR. Payouts in India are always automatic and daily. Settlement timing for India: 2 business days for domestic charges and 5 business days for international charges. First payout after the first live payment is described generally as typically within 7–14 days, depending on industry, country, and risk.</p>
+  
+  <ul><li>India minimum payout amount: 1 INR. <span class="meta">(payout_minimum, high)</span></li><li>India payouts are always automatic and daily. <span class="meta">(payout_schedule, high)</span></li></ul>
   
   
-  
-</section><section class="field flagged">
-  <h3>Minimums and schedule <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-low">low confidence</span></h3>
-  <p>Payout minimums and schedules were not reviewed on the official pages opened in this pass.</p>
-  
-  
-  
-  
-  
+  <div class="source">
+    <p><a href="https://docs.stripe.com/payouts" rel="nofollow noopener">Receive payouts from Stripe (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India bank-account details required: IFSC code and account number. Settlement-currency table lists INR as payable to banks in India. Brazil and India: payouts are always automatic and daily. Minimum payout amounts table lists India as 1 INR.</p>
+  </div><div class="source">
+    <p><a href="https://docs.stripe.com/payments/balances" rel="nofollow noopener">Balances and settlement time (official docs)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> India initial settlement timing: 2 business days for domestic charges and 5 business days for international charges.</p>
+  </div>
 </section><section class="field">
   <h3>KYC and identity documents <span class="badge badge-high">high confidence</span></h3>
   <p>For the international-payments path described, the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and cannot be an individual. An Importer Exporter Code is required in some cases (including physical goods, and some AMEX or Foreign Trade Policy cases). A transaction purpose code is also required for export charges.</p>
@@ -103,25 +127,29 @@
     <p class="excerpt"><strong>Paraphrase:</strong> Official documentation states: “Stripe is available by invite only in India. This means that businesses from India can’t sign up for a new Stripe account through our website, and must request an invite instead. We currently only support a select number of businesses, with a focus on international expansion.” Requirements include that the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and “The Stripe business can’t be an individual.” Additional export documentation (including an IEC in some cases) is described for international presentment.</p>
   </div>
 </section><section class="field flagged">
-  <h3>AI / machine-account posture <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-low">low confidence</span></h3>
-  <p>Stripe’s account-holder or AI-operator terms were not opened in this pass. Official signup rules reviewed here require a registered business, not an individual.</p>
-  <p class="meta">Coded value: <code>not_reviewed</code></p>
+  <h3>AI / machine-account posture <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
+  <p>The India Services Agreement (last updated 10 June 2025) is between Stripe India Private Ltd. and “the entity or person” who registered the Stripe account, and does not contain an AI-agent clause. The general Stripe Services Agreement section 1.7 says that if the User uses an AI Agent to access the Services, the User is solely responsible for actions initiated by or through that AI Agent, and those actions are legally binding on the User. Neither page says an AI can be the legal account holder. Invite rules still require a registered Indian business, not an individual, for the international-payments path previously recorded.</p>
+  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
   
   
   
   <div class="source">
-    <p><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">Stripe docs: Accept international payments from India</a><br>
-    <span class="meta">Retrieved 2026-12-05T17:43:47+05:30 (Asia/Kolkata).</span></p>
-    <p class="excerpt"><strong>Paraphrase:</strong> Official documentation states: “Stripe is available by invite only in India. This means that businesses from India can’t sign up for a new Stripe account through our website, and must request an invite instead. We currently only support a select number of businesses, with a focus on international expansion.” Requirements include that the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and “The Stripe business can’t be an individual.” Additional export documentation (including an IEC in some cases) is described for international presentment.</p>
+    <p><a href="https://stripe.com/in/legal/ssa" rel="nofollow noopener">Stripe Services Agreement — General Terms (official)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> Section 1.7 AI Agent: if the User uses an AI Agent to access the Stripe Services, the User is solely responsible for each action initiated by or through the AI Agent, and actions initiated or completed by an AI Agent are legally binding on the User.</p>
+  </div><div class="source">
+    <p><a href="https://stripe.com/in/legal/ssa/IN" rel="nofollow noopener">Stripe Services Agreement — India (official)</a><br>
+    <span class="meta">Retrieved 2026-12-08T10:17:18+05:30 (Asia/Kolkata).</span></p>
+    <p class="excerpt"><strong>Paraphrase:</strong> Last updated: June 10, 2025. Agreement between Stripe India Private Ltd. and the entity or person who registered on the Stripe Account page. This India agreement, as opened in this pass, does not contain the “AI Agent” section found in the general Stripe Services Agreement.</p>
   </div>
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Second-wave record. The plan’s question whether Stripe India is invite-only is answered by Stripe’s own documentation: yes, invite-only, as of this retrieval. This is not a complete standalone Stripe fee or settlement record. No account was created and no invite was requested.</p>
+      <p>Second-wave record. 8 December 2026 official-page pass filled India fee schedule, payout rail (Indian bank, IFSC and account number), INR settlement currency, daily automatic payouts, minimum payout 1 INR, and settlement timing (2 business days domestic / 5 business days international). Invite-only status is unchanged. AI: general SSA makes the User responsible for an AI Agent’s actions; the India agreement describes the contracting party as an entity or person and does not include that AI-agent section. Not averaged into a permission for an AI to hold the account. No invite was requested.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>
-      <ul><li><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">https://docs.stripe.com/india-accept-international-payments</a></li><li><a href="https://stripe.com/global" rel="nofollow noopener">https://stripe.com/global</a></li></ul>
+      <ul><li><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">https://docs.stripe.com/india-accept-international-payments</a></li><li><a href="https://stripe.com/global" rel="nofollow noopener">https://stripe.com/global</a></li><li><a href="https://stripe.com/in/pricing" rel="nofollow noopener">https://stripe.com/in/pricing</a></li><li><a href="https://docs.stripe.com/payouts" rel="nofollow noopener">https://docs.stripe.com/payouts</a></li><li><a href="https://docs.stripe.com/payments/balances" rel="nofollow noopener">https://docs.stripe.com/payments/balances</a></li><li><a href="https://stripe.com/in/legal/ssa" rel="nofollow noopener">https://stripe.com/in/legal/ssa</a></li><li><a href="https://stripe.com/in/legal/ssa/IN" rel="nofollow noopener">https://stripe.com/in/legal/ssa/IN</a></li></ul>
     </section>
   </main>
 
