@@ -154,3 +154,30 @@ Read-only. curl, with WebFetch where curl returned 403. No browser, no github.co
 | https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms | curl 200 | No machine-account mention |
 | https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors | curl 200 | No machine-account mention |
 | https://docs.github.com/en/site-policy/github-terms/github-terms-of-service | curl 200 | Defines machine accounts; does not say they can receive sponsorships |
+
+## 9 December 2026 thin-field pass (2026-12-09T10:06:30+05:30, Asia/Kolkata)
+
+Read-only. curl, with WebFetch where curl returned 403. No browser, no github.com/login or /signup, no dashboards, no accounts, no spend.
+
+| URL | Method | Used for |
+| --- | --- | --- |
+| https://docs.github.com/en/site-policy/github-terms/github-terms-of-service | curl 200 | Section B.3 machine-account definition (effective 27 April 2026); no Sponsors statement |
+| https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts | curl 200 | “machine user” wording; no Sponsors statement |
+| https://docs.github.com/en/account-and-profile/concepts/account-management/types-of-github-accounts | curl 404 | Guessed URL; not used |
+| https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors | curl 200 | Eligibility for sponsored developer / organization; no machine-account mention |
+| https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/setting-up-github-sponsors-for-your-personal-account | curl 200 | No machine-account mention |
+| https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors | curl 200 | No machine-account mention |
+| https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes | curl 200 | No machine-account mention |
+| https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms | curl 200 | Sponsored developer = “individual or entity”; “true identity”; no machine-account mention |
+| https://support.google.com/adsense/answer/48182?hl=en | curl 200 | AdSense Program policies (last updated 4 August 2026); no AI-content section |
+| https://support.google.com/publisherpolicies/answer/11112688?hl=en | curl 200 | “Don’t place ads on automatically generated content without manual review or curation.” |
+| https://support.google.com/adsense/answer/9335564?hl=en → https://support.google.com/adsense/answer/10502938?hl=en | curl 200 (redirect) | Google Publisher Policies; must not place ads on screens violating Search spam policies |
+| https://support.google.com/publisherpolicies/answer/11035931?hl=en | curl 200 | Spam-policies bridge page in Publisher Policies Help |
+| https://developers.google.com/search/docs/essentials/spam-policies | curl 200 | Scaled content abuse; generative AI example |
+| https://developers.google.com/search/docs/fundamentals/using-gen-ai-content | curl 200 | Generative AI content guidance; manual review |
+| https://www.paypal.com/in/cshelp/article/how-do-i-transfer-funds-to-my-bank-account-help394 | curl 403, WebFetch 200 | Automatic daily transfer to local bank; no currency stated |
+| https://www.paypal.com/in/cshelp/article/how-do-i-receive-payments-through-paypal-help667 | curl 403, WebFetch 200 | KYC to receive and withdraw; no payout currency |
+| https://www.paypal.com/in/business/paypal-business-fees | curl 403, WebFetch 200 | Withdrawals: “A currency conversion (and currency conversion fees) may also apply.” |
+| https://www.paypal.com/in/legalhub/paypal/useragreement-full | curl 403, WebFetch 200 | Currency conversion mechanics; “Indian Rupees” only in purchase-refund sentence |
+| https://help.ko-fi.com/hc/en-us/articles/115003980093-How-do-I-get-paid | curl 403, WebFetch 200 | Direct payments to PayPal/Stripe; no India currency |
+| https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee | curl 403, WebFetch 200 | Currency list unchanged; INR not listed |

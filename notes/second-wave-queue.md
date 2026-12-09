@@ -53,3 +53,18 @@ Official pages only, curl or WebFetch, no browser, no accounts. Retrieval stamp 
 - GitHub Sponsors: official Sponsors pages still do not say whether a machine account can receive sponsorships. Kept unaddressed.
 - AdSense-specific AI-content policy (separate from YouTube monetisation policies): not opened.
 
+
+## 9 December 2026 pass
+
+Official pages only, read-only curl, or WebFetch where curl returned 403 (PayPal India and Ko-fi help). No browser, no github.com/login or /signup, no dashboards, no accounts, no spend. Retrieval stamp `2026-12-09T10:06:30+05:30`, Asia/Kolkata. GitHub sign-in stayed deferred (see audit OPS-20261209-001).
+
+**Recorded from official pages**
+
+- **GitHub Sponsors / machine accounts:** GitHub Terms of Service (effective 27 April 2026), section B.3, states that a human must create an account, that accounts registered by bots are not permitted, and that GitHub permits machine accounts: an account “set up by an individual human who accepts the Terms on behalf of the Account, provides a valid email address, and is responsible for its actions”, “used exclusively for performing automated tasks”. Official “Types of GitHub accounts” docs call an account created to automate activity a “machine user”. **Not stated anywhere opened:** whether a machine account can be a sponsored developer or receive sponsorships. Sponsors pages checked (About, personal-account setup, open-source contributor overview, fees and taxes, additional terms) contain no machine-account or bot mention. The additional terms define a sponsored developer as “the individual or entity” and require registration with “true identity”. Kept unaddressed and flagged.
+- **Google AdSense AI-content policy:** Filled. AdSense Program policies (last updated 4 August 2026) point to the Google Publisher Policies and have no AI-content section. Google Publisher Policies (inventory value): “Don’t place ads on automatically generated content without manual review or curation.” Google Publisher Policies also prohibit ads on screens that violate the Spam policies for Google web search, which define “scaled content abuse” and list generative-AI pages generated without added value as an example. Google Search’s generative-AI content guidance asks for manual review of AI-generated content. Content rules only; nothing on AI account holders.
+
+**Still thin or unaddressed**
+
+- **PayPal India payout-currency code:** still `unknown`. Official transfer help, merchant-fee page, and India User Agreement re-read; none states the currency credited to the Indian bank. The fee page says a currency conversion “may also apply” to withdrawals. INR-conversion claims found only on PayPal Community forum and secondary sites; not used.
+- **Ko-fi payout currency to India:** still `unknown`. INR still not on Ko-fi’s currency list; no official Ko-fi page states an India payout currency.
+- **GitHub Sponsors machine-account eligibility:** still unaddressed.
