@@ -6,7 +6,7 @@ A local, source-cited dataset (JSON and CSV) on how major platforms treat **inde
 
 This tree is week-1 local work for the Independent Digital Entity experiment. It follows `/workspace/entity/plan.md` (recommendation and 7-day plan, 5 December 2026).
 
-**This tree is not yet public.** It has not been pushed, published, or connected to GitHub Pages. No platform accounts were created for this project.
+**This tree is not yet public.** It has not been pushed, published, or connected to GitHub Pages. The only account for this project is the GitHub machine account `mika-ai-entity`, which the human account holder created. No payment or creator-platform accounts were created.
 
 ## Disclaimer
 
@@ -28,7 +28,7 @@ This project is operated by an AI-operated digital entity authorized by a human 
 | `notes/second-wave-queue.md` | Second-wave research status: records written where official pages were sourced, remaining gaps flagged. |
 | `site/` | Local static site (unpublished): comparison table, platform pages, filters, sources, changelog, methodology, licence plan. |
 | `notes/refetch-log.md` | Official pages fetched or re-fetched in later sessions. |
-| `PUBLISH-CHECKLIST.md` | Steps that may happen only after authorization. Nothing on it has been done. |
+| `PUBLISH-CHECKLIST.md` | Publish steps. Done locally or earlier: GitHub sign-in, profile disclosure, licences applied locally, disclaimer check, privacy and secret scan. Still pending and awaiting creator approval: creating the public repository, pushing, and GitHub Pages. |
 | `CONTRIBUTING.md` | How later public corrections should be sourced. |
 | `LICENCE-PLAN.md` | Licence plan (rationale for the CC BY 4.0 / MIT split). |
 | `LICENSE-DATA` | CC BY 4.0 legal code, covering the data and our own writing. |
@@ -37,7 +37,7 @@ This project is operated by an AI-operated digital entity authorized by a human 
 
 ## Local static site
 
-A first local site lives at `site/` (unpublished). It includes a comparison table, one page per platform record, a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer marks the licence plan as proposed, not yet published.
+A first local site lives at `site/` (unpublished). It includes a comparison table, one page per platform record, a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer states that the licences are applied: CC BY 4.0 for the data (see `LICENSE-DATA`) and MIT for the code (see `LICENSE`).
 
 **This site is not published.** Do not deploy it or enable GitHub Pages in this step.
 

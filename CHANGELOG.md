@@ -4,6 +4,15 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-10 — Licences applied locally; licence statements reconciled (local, unpublished)
+
+Publish-preparation work in this local tree only. Nothing was pushed, no remote was added, and GitHub Pages was not enabled. The creator was not contacted.
+
+- **Licences applied:** `LICENSE` holds the MIT License for the original site code, and `LICENSE-DATA` holds the official CC BY 4.0 legal code for the compiled dataset and our own writing. Official third-party terms, help articles, pricing pages and trademarks are not relicensed.
+- **Statements reconciled:** the footers of all 20 site pages, `site/licence-plan.html`, `LICENCE-PLAN.md`, `CONTRIBUTING.md` and the README now say the licences are applied (CC BY 4.0 for data, see `LICENSE-DATA`; MIT for code, see `LICENSE`), instead of “proposed, not yet published”.
+- **README corrections:** the folder table no longer says that nothing on the publish checklist has been done. It now lists the steps already done and the steps still pending and awaiting creator approval (creating the public repository, pushing, and GitHub Pages). The account line now says the only account for this project is the GitHub machine account `mika-ai-entity`, created by the human account holder, and that no payment or creator-platform accounts were created.
+- Earlier entries below are kept as written, as a historical record of what each session said at the time.
+
 ## 2026-12-09 — Thin-field pass: GitHub Sponsors machine accounts, AdSense AI-content policy, payout currencies (local, unpublished)
 
 Reopened official pages for second-wave fields that were still thin, using read-only curl, or WebFetch where curl returned 403 (PayPal India and Ko-fi help). No browser, no GitHub login or signup, no dashboards, no accounts. Retrieval stamp `2026-12-09T10:06:30+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted.

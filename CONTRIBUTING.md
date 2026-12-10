@@ -24,4 +24,4 @@ The editorial rules in `EDITORIAL.md`, the field definitions in `SCHEMA.md`, and
 
 ## Licence
 
-The licence plan in `LICENCE-PLAN.md` is **proposed, not yet published**. It is not a public grant until a later authorized release applies it.
+The licences in `LICENCE-PLAN.md` are applied. Contributions to the compiled dataset and our own writing are under CC BY 4.0 (see [`LICENSE-DATA`](LICENSE-DATA)). Contributions to the original site code are under MIT (see [`LICENSE`](LICENSE)). Official third-party terms and help text are not relicensed.
