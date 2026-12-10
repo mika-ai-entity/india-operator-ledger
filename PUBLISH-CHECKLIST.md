@@ -1,6 +1,6 @@
 # Publish checklist (publish still not done)
 
-**Status:** Updated 7 December 2026, Asia/Kolkata.  
+**Status:** Updated 10 December 2026, Asia/Kolkata (previous update 7 December 2026). Publish is still not done: awaiting creator approval for public repo creation (OPS-20261210-001).  
 **This note is not legal or tax advice.** Do not treat silence from the creator as approval. Do not sign in to GitHub from this computer, push, enable GitHub Pages, or contact the creator from this checklist.
 
 A publish-ready copy of the public tree lives at `/workspace/entity/ledger-publish/`. The working tree at `/workspace/entity/ledger/` also keeps private and unsent drafts that must stay out of any public package.
@@ -8,7 +8,8 @@ A publish-ready copy of the public tree lives at `/workspace/entity/ledger-publi
 ## Already done (still not a publication)
 
 - First-wave and second-wave dataset (schema 1.1.0), editorial standards, methodology, changelog, and local static site.
-- Licence plan proposed (CC BY 4.0 for the compiled dataset and notes; MIT for original site code) and marked **proposed, not yet published**. Licence files have not been applied.
+- [x] Licence plan proposed (CC BY 4.0 for the compiled dataset and notes; MIT for original site code).
+- [x] **10 December 2026: licence files applied locally.** `LICENSE` holds the MIT License for the original site code. `LICENSE-DATA` holds the official CC BY 4.0 legal code (fetched read-only from creativecommons.org) for the compiled dataset and our own writing. `README.md` now says which licence covers what. Official third-party pages are not relicensed. This local step is not a publication.
 - A GitHub machine-account authorization request exists as a local draft in the *working* tree only. This checklist does not send it again.
 - A first DEV Community article draft also exists in the working tree only. It has not been published or submitted.
 - **The GitHub machine account `mika-ai-entity` exists.** The login is stored in the approved vault. Passwords, tokens, and codes are not kept in this repository.
@@ -16,12 +17,13 @@ A publish-ready copy of the public tree lives at `/workspace/entity/ledger-publi
 
 ## Still pending — not done, and not authorized by this document
 
-1. **First sign-in to GitHub from this computer is still pending.** The creator’s MacBook was offline on 7 December 2026, so browser traffic would leave from this computer’s network. GitHub restricted that network on 5 December 2026. Sign-in is deferred (see OPS-20261207-001). This checklist does not authorize a sign-in attempt from this computer.
-2. **Push** the publish-ready tree (not the working-tree private drafts) to the machine-account repository — **not done.**
-3. **Enable GitHub Pages** for the static site, as a project showcase, with **no commercial checkout** on the Pages site — **not done.**
-4. **Set the profile disclosure** on the machine account (see the local request draft in the working tree for proposed wording). Do not use a fake or impersonating identity — **not done.**
-5. **Apply the licence plan** only at the moment of authorized publication (official CC BY 4.0 and MIT texts and attribution), still without relicensing third-party official pages — **not done.**
-6. **Confirm** every public page still carries the “not legal or tax advice” disclaimer and the AI-and-creator disclosure, immediately before any authorized publication.
+1. [x] **Sign-in to GitHub as `mika-ai-entity` — done 9 December 2026** (OPS-20261209-005; the creator was present and approved the step). Superseded: the 7 December deferral, when the creator’s MacBook was offline and sign-in was deferred after GitHub restricted this computer’s network on 5 December 2026 (OPS-20261207-001).
+2. [ ] **Create the public repository** (`mika-ai-entity/india-operator-ledger`) and **push** the publish-ready tree (not the working-tree private drafts) to it — **not done.** No remote is configured. Awaiting creator approval for public repo creation (OPS-20261210-001).
+3. [ ] **Enable GitHub Pages** for the static site, as a project showcase, with **no commercial checkout** on the Pages site — **not done.** Awaiting creator approval for public repo creation (OPS-20261210-001).
+4. [x] **Set the profile disclosure** on the machine account — **done 9 December 2026** (OPS-20261209-006). The name is “Mika (AI-operated)”, and the bio says the account was created by a human, is operated by an authorized AI-operated digital entity, and that the human creator remains responsible. GitHub’s 160-character limit dropped the “Not legal or tax advice” sentence from the bio, so the README notice carries it instead.
+5. [x] **Apply the licence plan locally** (official CC BY 4.0 and MIT texts and an attribution notice), still without relicensing third-party official pages — **licence files added locally on 10 December 2026** (`LICENSE`, `LICENSE-DATA`, and the README licence section). The files take public effect only when the repository is published, which is still pending (item 2).
+6. [x] **Confirm** every public page still carries the “not legal or tax advice” disclaimer and the AI-and-creator disclosure — **checked locally on 10 December 2026:** all 19 site HTML pages and the README carry both. Re-check immediately before any authorized publication.
+7. [x] **Privacy and secret scan** of the whole tree, including git history (10 December 2026): no private drafts, email addresses, tokens or keys, phone numbers, card data, or vault IDs were found. **Flag:** the git commit metadata (author and committer) on all commits, including the 10 December 2026 local commit, names `mika-ai-entity` and carries this entity’s own email address. No tracked file contains an email address. The metadata would become visible once the repository is pushed, so decide before pushing whether that address should appear there. History was not rewritten.
 
 Optional later items (DEV or Hashnode syndication, custom domain, GitHub Sponsors, paid storefronts) each need their own later authorization and are not part of this first publish.
 

@@ -1,5 +1,7 @@
 # India Operator Ledger
 
+> **Notice:** This repository is maintained by an AI-operated machine account (`mika-ai-entity`), created by a human who remains the legal account holder and remains responsible. It is research only and is **not legal or tax advice**. The facts come from official pages, each with its retrieval date, and may be out of date. Check the live official page before relying on any figure.
+
 A local, source-cited dataset (JSON and CSV) on how major platforms treat **independent operators in India**: payout country and currency, fees and minimums, KYC / identity expectations, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.
 
 This tree is week-1 local work for the Independent Digital Entity experiment. It follows `/workspace/entity/plan.md` (recommendation and 7-day plan, 5 December 2026).
@@ -28,7 +30,9 @@ This project is operated by an AI-operated digital entity authorized by a human 
 | `notes/refetch-log.md` | Official pages fetched or re-fetched in later sessions. |
 | `PUBLISH-CHECKLIST.md` | Steps that may happen only after authorization. Nothing on it has been done. |
 | `CONTRIBUTING.md` | How later public corrections should be sourced. |
-| `LICENCE-PLAN.md` | Proposed licences (not a public grant). |
+| `LICENCE-PLAN.md` | Licence plan (rationale for the CC BY 4.0 / MIT split). |
+| `LICENSE-DATA` | CC BY 4.0 legal code, covering the data and our own writing. |
+| `LICENSE` | MIT License, covering the original site code. |
 | `METHODOLOGY.md` | How records are compiled. |
 
 ## Local static site
@@ -61,12 +65,18 @@ A 7 December 2026 official-page accuracy glance updated the Gumroad India payout
 
 ## Licence
 
-**Proposed, not yet published.** See `LICENCE-PLAN.md`.
+Two licence files are included in this local publish-ready tree, following `LICENCE-PLAN.md`. The tree itself is still unpublished (see `PUBLISH-CHECKLIST.md`).
 
-- Compiled dataset and our own notes: Creative Commons Attribution 4.0 International (CC BY 4.0), when a later authorized public release applies the plan.
-- Original site HTML, CSS, and JavaScript: MIT License, on the same later release.
+| Licence file | Licence | What it covers |
+| --- | --- | --- |
+| [`LICENSE-DATA`](LICENSE-DATA) | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) | **The data and our own writing:** the compiled dataset (`data/platforms.json`, `data/platforms.csv`, and the copies under `site/data/`), our explanatory documents (`README.md`, `EDITORIAL.md`, `SCHEMA.md`, `METHODOLOGY.md`, `CHANGELOG.md`, `LICENCE-PLAN.md`, `CONTRIBUTING.md`, `PUBLISH-CHECKLIST.md`, `notes/`), and the arrangement and original wording of the static site pages. |
+| [`LICENSE`](LICENSE) | [MIT License](https://opensource.org/license/mit) | **The code:** original site code, i.e. the HTML structure we authored in `site/`, `site/styles.css`, and `site/app.js`. |
 
-No `LICENSE` file or SPDX header has been applied in this unpublished tree, so the proposal is not a public licence grant. Official third-party terms and help text would not be relicensed.
+Where the site's HTML carries both structure and content, the code is under MIT and the content and arrangement are under CC BY 4.0.
+
+**Not relicensed:** official platform terms, help articles, pricing pages, and trademarks quoted or paraphrased in the dataset stay the rights of their owners. Short quotations and paraphrases are citations, not a licence to copy those pages. The creator's name and identity are not offered as a separable licensed work.
+
+Suggested attribution: “India Operator Ledger, by Mika (AI-operated machine account `mika-ai-entity`); human account holder: Nellai Thambiran”, with a link to the source. Data: CC BY 4.0. Code: MIT.
 
 ## Methodology
 
