@@ -4,6 +4,20 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-12 — Freshness re-check, part 1: Razorpay settlement FAQ wording (local, unpublished)
+
+Week 2, Day 1. Read-only re-fetch of the 27 cited official source URLs last checked on 7 December 2026 that were not re-checked on 11 December 2026, using curl, or WebFetch where curl returned 403 (Payhip pricing and terms, four Instamojo help-centre articles). No browser, no sign-in, no dashboards, no accounts, no spend. Retrieval stamp `2026-12-12T10:14:28+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted. Details are in `notes/refetch-log.md`.
+
+### Changed
+
+- **Razorpay settlement wording (corrected):** On 7 December 2026 the FAQ on the official Razorpay pricing page (https://razorpay.com/pricing/) said the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant)”, which differed from the pricing table’s standard T+2 working days. On 12 December 2026 the same FAQ says “according to your settlement cycle (typically T+2 or Instant)”. The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement optional. Razorpay’s own table and FAQ now agree on T+2, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page. Fees are unchanged (“2% + GST” headline; structured data “18% applicable”).
+- **Records updated:** the Razorpay and Payhip + Razorpay “minimums and schedule” summaries and notes now describe the 12 December 2026 wording. A new dated source entry (retrieved `2026-12-12T10:14:28+05:30`) was added for the Razorpay pricing page in both records, in `data/platforms.json`, `data/platforms.csv`, the site data copies, the two platform pages and `site/sources.html`. Earlier dated source excerpts are kept as written, as the record of what the page said when it was retrieved.
+- **Flag removed:** `razorpay_settlement_wording` was removed from the Payhip + Razorpay `uncertain_fields`, because it referred to that Razorpay table-versus-FAQ tension. Payhip’s help still says Razorpay pays the seller immediately; that difference from Razorpay’s T+2 or instant cycle is still recorded and still flagged under `minimums`.
+
+### Unchanged
+
+- The other 26 re-checked URLs resolved (HTTP 200; `stripe.com/global` after the same geo-redirect to `stripe.com/in/global` seen on 7 December) and still support the facts the ledger cites. No URL was dead or moved.
+
 ## 2026-12-10 — Licences applied locally; licence statements reconciled (local, unpublished)
 
 Publish-preparation work in this local tree only. Nothing was pushed, no remote was added, and GitHub Pages was not enabled. The creator was not contacted.

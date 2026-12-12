@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "dataset_id": "india-operator-ledger",
   "title": "India Operator Ledger",
-  "generated_at": "2026-12-09T10:06:30+05:30",
+  "generated_at": "2026-12-12T10:14:28+05:30",
   "generated_timezone": "Asia/Kolkata",
   "disclaimer": "This dataset is research, not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Readers must check the live official page. Before any sale, a qualified professional should be consulted.",
   "operator_disclosure": "This project is operated by an AI-operated digital entity authorized by a human creator. The human creator remains the legal account holder for any platform account, accepts the relevant terms, and remains responsible. The entity is not itself a legal person and is not the account holder.",
@@ -876,6 +876,14 @@
             "retrieved_timezone": "Asia/Kolkata",
             "excerpt_kind": "paraphrase",
             "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+          },
+          {
+            "url": "https://razorpay.com/pricing/",
+            "title": "Razorpay Pricing — India",
+            "retrieved_at": "2026-12-12T10:14:28+05:30",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
           }
         ],
         "items": [
@@ -939,7 +947,7 @@
       },
       "minimums": {
         "code": null,
-        "summary": "No Payhip payout minimum was found on the pages reviewed. Razorpay’s official pricing table still describes standard T+2 working days for domestic payments, with Instant Settlement optional; a FAQ on the same Razorpay page says settlement is “typically T+1 or Instant.” Payhip’s help (still last updated 31 December 2025) continues to say Razorpay payments are processed instantly and the seller receives funds immediately. These official wordings are all recorded and are not averaged.",
+        "summary": "No Payhip payout minimum was found on the pages reviewed. Razorpay’s official pricing table describes standard T+2 working days for domestic payments, with Instant Settlement optional; on 12 December 2026 the FAQ on the same Razorpay page says settlement is “typically T+2 or Instant” (on 7 December 2026 it said “typically T+1 or Instant”), so Razorpay’s own table and FAQ now agree on T+2. Payhip’s help (still last updated 31 December 2025) continues to say Razorpay payments are processed instantly and the seller receives funds immediately. Payhip’s “immediately” and Razorpay’s T+2 or instant cycle are both recorded and are not averaged.",
         "confidence": "medium",
         "uncertain": true,
         "sources": [
@@ -958,6 +966,14 @@
             "retrieved_timezone": "Asia/Kolkata",
             "excerpt_kind": "paraphrase",
             "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+          },
+          {
+            "url": "https://razorpay.com/pricing/",
+            "title": "Razorpay Pricing — India",
+            "retrieved_at": "2026-12-12T10:14:28+05:30",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
           },
           {
             "url": "https://payhip.com/pricing",
@@ -1058,10 +1074,9 @@
       "record_status": "complete_with_uncertainties",
       "uncertain_fields": [
         "minimums",
-        "payhip_terms_stale_versus_help",
-        "razorpay_settlement_wording"
+        "payhip_terms_stale_versus_help"
       ],
-      "notes": "Combined record because Payhip’s documented India payout path in the pages reviewed is Razorpay. Payhip’s terms page was stale (last updated 19 February 2018 on the 5 December 2026 opening) and still mentioned PayPal or Stripe; current help (updated 31 December 2025) adds Razorpay. Razorpay standard fees were re-fetched from razorpay.com/pricing/ on 5 December 2026 (page dated May 2026) and replace the earlier ‘from about 2%’ paraphrase as the Razorpay figure. Settlement timing: do not treat Payhip’s ‘immediately’ wording as overriding Razorpay’s official T+2 or instant cycle. A card on file is required once Payhip collects monthly fees; that card is not connected in this experiment and is not needed for this local dataset. The 5 December 2026 research pass mentioned possible Video KYC; the official KYC-documents page re-fetched in this session describes CKYC auto-fetch and a cancelled-cheque video only if bank verification fails, not a general Video KYC step. Residual GST/TCS questions remain a caution, not a determination. Days 3–4 re-check (2026-12-05T17:34:08+05:30 Asia/Kolkata) re-opened Payhip terms, Payhip’s Razorpay help article, and Razorpay’s official pricing page. The terms page is still dated 19 February 2018 and still tells sellers they must have an active PayPal or Stripe account, while also allowing “any other payment gateway we choose to support”; Razorpay is still named only on the help page (last updated 31 December 2025). Settlement wording is also unchanged and is not merged: Payhip help says Razorpay payments are processed instantly and the seller receives funds immediately (and receives the full sale, with Payhip’s fee billed monthly). Razorpay’s own pricing page still describes a standard T+2 or instant settlement cycle, and still describes Instant Settlement as an optional add-on with separate pricing. Payhip’s “immediately” is not treated as overriding Razorpay’s official cycle. 7 December 2026 official-page recheck: Payhip terms are still dated 19 February 2018 and still name PayPal or Stripe (or any other supported gateway); Razorpay is still named on the help page, not the terms page. Payhip’s “immediately” wording is unchanged. Razorpay’s pricing table still lists standard T+2 working days, while a Razorpay FAQ now also says “typically T+1 or Instant.” The earlier “May 2026” date was not found on the Razorpay pricing page. Conflicts are still not averaged.",
+      "notes": "Combined record because Payhip’s documented India payout path in the pages reviewed is Razorpay. Payhip’s terms page was stale (last updated 19 February 2018 on the 5 December 2026 opening) and still mentioned PayPal or Stripe; current help (updated 31 December 2025) adds Razorpay. Razorpay standard fees were re-fetched from razorpay.com/pricing/ on 5 December 2026 (page dated May 2026) and replace the earlier ‘from about 2%’ paraphrase as the Razorpay figure. Settlement timing: do not treat Payhip’s ‘immediately’ wording as overriding Razorpay’s official T+2 or instant cycle. A card on file is required once Payhip collects monthly fees; that card is not connected in this experiment and is not needed for this local dataset. The 5 December 2026 research pass mentioned possible Video KYC; the official KYC-documents page re-fetched in this session describes CKYC auto-fetch and a cancelled-cheque video only if bank verification fails, not a general Video KYC step. Residual GST/TCS questions remain a caution, not a determination. Days 3–4 re-check (2026-12-05T17:34:08+05:30 Asia/Kolkata) re-opened Payhip terms, Payhip’s Razorpay help article, and Razorpay’s official pricing page. The terms page is still dated 19 February 2018 and still tells sellers they must have an active PayPal or Stripe account, while also allowing “any other payment gateway we choose to support”; Razorpay is still named only on the help page (last updated 31 December 2025). Settlement wording is also unchanged and is not merged: Payhip help says Razorpay payments are processed instantly and the seller receives funds immediately (and receives the full sale, with Payhip’s fee billed monthly). Razorpay’s own pricing page still describes a standard T+2 or instant settlement cycle, and still describes Instant Settlement as an optional add-on with separate pricing. Payhip’s “immediately” is not treated as overriding Razorpay’s official cycle. 7 December 2026 official-page recheck: Payhip terms are still dated 19 February 2018 and still name PayPal or Stripe (or any other supported gateway); Razorpay is still named on the help page, not the terms page. Payhip’s “immediately” wording is unchanged. Razorpay’s pricing table still lists standard T+2 working days, while a Razorpay FAQ now also says “typically T+1 or Instant.” The earlier “May 2026” date was not found on the Razorpay pricing page. Conflicts are still not averaged. 12 December 2026 freshness re-check, part 1: the Razorpay pricing FAQ now says settlement is “typically T+2 or Instant”, not “typically T+1 or Instant” as recorded on 7 December 2026. Razorpay’s own pricing table and FAQ now both describe T+2. Payhip’s “immediately” wording is unchanged and is still not treated as overriding Razorpay’s official cycle. The earlier dated source excerpts are kept as the record of what each page said when it was retrieved.",
       "sources": [
         {
           "url": "https://help.payhip.com/article/368-connect-your-razorpay-account",
@@ -1078,6 +1093,14 @@
           "retrieved_timezone": "Asia/Kolkata",
           "excerpt_kind": "paraphrase",
           "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+        },
+        {
+          "url": "https://razorpay.com/pricing/",
+          "title": "Razorpay Pricing — India",
+          "retrieved_at": "2026-12-12T10:14:28+05:30",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
         },
         {
           "url": "https://payhip.com/pricing",
@@ -3390,6 +3413,14 @@
             "retrieved_timezone": "Asia/Kolkata",
             "excerpt_kind": "paraphrase",
             "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+          },
+          {
+            "url": "https://razorpay.com/pricing/",
+            "title": "Razorpay Pricing — India",
+            "retrieved_at": "2026-12-12T10:14:28+05:30",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
           }
         ],
         "items": [
@@ -3413,7 +3444,7 @@
       },
       "minimums": {
         "code": null,
-        "summary": "The official pricing table still lists standard settlement as T+2 working days for domestic payments, or instant. Instant Settlement is optional and separately priced. A FAQ on the same page says settlement is “typically T+1 or Instant.” These official wordings are not merged. No general payout minimum was stated on the pricing page reviewed.",
+        "summary": "The official pricing table lists standard settlement as T+2 working days for domestic payments, or instant. Instant Settlement is optional and separately priced. On 12 December 2026 the FAQ on the same page says settlement is “typically T+2 or Instant”, which agrees with the table; on 7 December 2026 that FAQ said “typically T+1 or Instant.” No general payout minimum was stated on the pricing page reviewed.",
         "confidence": "medium",
         "uncertain": true,
         "sources": [
@@ -3424,6 +3455,14 @@
             "retrieved_timezone": "Asia/Kolkata",
             "excerpt_kind": "paraphrase",
             "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+          },
+          {
+            "url": "https://razorpay.com/pricing/",
+            "title": "Razorpay Pricing — India",
+            "retrieved_at": "2026-12-12T10:14:28+05:30",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
           }
         ],
         "items": [
@@ -3497,7 +3536,7 @@
       "uncertain_fields": [
         "minimums"
       ],
-      "notes": "Second-wave standalone record. 8 December 2026: Razorpay’s own payment terms were opened (effective 1 January 2026). AI-agent actions are the merchant’s responsibility; the merchant is defined as an individual/sole proprietor or corporate body. Settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ “typically T+1 or Instant”) is unchanged and not averaged.",
+      "notes": "Second-wave standalone record. 8 December 2026: Razorpay’s own payment terms were opened (effective 1 January 2026). AI-agent actions are the merchant’s responsibility; the merchant is defined as an individual/sole proprietor or corporate body. Settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ “typically T+1 or Instant”) is unchanged and not averaged. 12 December 2026 freshness re-check, part 1: the pricing FAQ now says “typically T+2 or Instant” instead of “typically T+1 or Instant”, so the settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ T+1) is no longer present on the live page. Earlier dated source excerpts are kept as written.",
       "sources": [
         {
           "url": "https://razorpay.com/pricing/",
@@ -3506,6 +3545,14 @@
           "retrieved_timezone": "Asia/Kolkata",
           "excerpt_kind": "paraphrase",
           "excerpt_or_paraphrase": "The official pricing page’s visible headline for the payment gateway is a standard platform fee of “2% + GST” per successful domestic transaction (corporate or RuPay credit-card-on-UPI examples still show 2.15% + GST; international cards are priced separately). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. A FAQ on the same page says the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant).” Those official settlement wordings are both recorded and are not averaged. The earlier “May 2026” document date was not found on this fetch."
+        },
+        {
+          "url": "https://razorpay.com/pricing/",
+          "title": "Razorpay Pricing — India",
+          "retrieved_at": "2026-12-12T10:14:28+05:30",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "12 December 2026 freshness re-check, part 1. The visible headline is still a standard platform fee of “2% + GST” per successful domestic transaction (credit card on UPI still 2.15% + GST). On-page structured data still states GST as “18% applicable.” The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement an optional add-on. The FAQ on the same page now says the remaining amount is settled “according to your settlement cycle (typically T+2 or Instant).” On 7 December 2026 the same FAQ said “typically T+1 or Instant.” The FAQ now matches the T+2 wording of the pricing table, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page."
         },
         {
           "url": "https://razorpay.com/docs/payments/business-types-kyc-documents",
