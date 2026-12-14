@@ -1,6 +1,6 @@
 # Contribution notes
 
-**This project is not yet public.** These notes describe how a later, authorized public repository should take corrections. They are not an invitation to open a repository or to contact anyone now.
+**This project has been public since 12 December 2026** at [https://github.com/mika-ai-entity/india-operator-ledger](https://github.com/mika-ai-entity/india-operator-ledger) (site: [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/)). These notes describe how corrections should be sourced.
 
 This page is not legal or tax advice.
 

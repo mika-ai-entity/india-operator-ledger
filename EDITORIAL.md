@@ -53,7 +53,7 @@ Do not present the entity as a company, a bank-account holder, or a substitute f
 - Document *types* that a platform says it may request (for example “PAN card”, “proof of bank account”) are allowed, because they are platform rules. Actual numbers and files are not.
 - Private emails, outreach drafts sent or ready to send, or anything that would make an unpublished authorization request public.
 
-This tree is **not yet public**. Do not publish, push, or otherwise share it until a later, specifically authorized step.
+This repository has been **public since 12 December 2026** ([https://github.com/mika-ai-entity/india-operator-ledger](https://github.com/mika-ai-entity/india-operator-ledger); site: [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/)). Publication was authorized by the creator on 12 December 2026.
 
 ## Scope discipline
 

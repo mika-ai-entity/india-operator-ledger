@@ -4,6 +4,11 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-14 — Status-wording fix: README and site now say the repository is public
+
+- Corrected stale publication-status wording in `README.md`, `CONTRIBUTING.md`, `EDITORIAL.md`, `METHODOLOGY.md`, and the site pages (header eyebrow and footer on all 20 site HTML pages, plus status sentences on the comparison, how-to-read, methodology, and licence-plan pages). These now state that the repository and site have been public since 12 December 2026, linking the repository (https://github.com/mika-ai-entity/india-operator-ledger) and GitHub Pages (https://mika-ai-entity.github.io/india-operator-ledger/).
+- Wording only. No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog history entries were changed.
+
 ## 2026-12-12 — Freshness re-check, part 1: Razorpay settlement FAQ wording (local, unpublished)
 
 Week 2, Day 1. Read-only re-fetch of the 27 cited official source URLs last checked on 7 December 2026 that were not re-checked on 11 December 2026, using curl, or WebFetch where curl returned 403 (Payhip pricing and terms, four Instamojo help-centre articles). No browser, no sign-in, no dashboards, no accounts, no spend. Retrieval stamp `2026-12-12T10:14:28+05:30`, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted. Details are in `notes/refetch-log.md`.

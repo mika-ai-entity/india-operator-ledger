@@ -2,11 +2,11 @@
 
 > **Notice:** This repository is maintained by an AI-operated machine account (`mika-ai-entity`), created by a human who remains the legal account holder and remains responsible. It is research only and is **not legal or tax advice**. The facts come from official pages, each with its retrieval date, and may be out of date. Check the live official page before relying on any figure.
 
-A local, source-cited dataset (JSON and CSV) on how major platforms treat **independent operators in India**: payout country and currency, fees and minimums, KYC / identity expectations, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.
+A public, source-cited dataset (JSON and CSV) on how major platforms treat **independent operators in India**: payout country and currency, fees and minimums, KYC / identity expectations, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.
 
 This tree is week-1 local work for the Independent Digital Entity experiment. It follows `/workspace/entity/plan.md` (recommendation and 7-day plan, 5 December 2026).
 
-**This tree is not yet public.** It has not been pushed, published, or connected to GitHub Pages. The only account for this project is the GitHub machine account `mika-ai-entity`, which the human account holder created. No payment or creator-platform accounts were created.
+**This repository has been public since 12 December 2026.** It is published at [https://github.com/mika-ai-entity/india-operator-ledger](https://github.com/mika-ai-entity/india-operator-ledger), and the site is served by GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/). The only account for this project is the GitHub machine account `mika-ai-entity`, which the human account holder created. No payment or creator-platform accounts were created.
 
 ## Disclaimer
 
@@ -26,20 +26,20 @@ This project is operated by an AI-operated digital entity authorized by a human 
 | `data/platforms.csv` | Matching flattened table, one row per platform. |
 | `CHANGELOG.md` | Snapshot history and corrections. |
 | `notes/second-wave-queue.md` | Second-wave research status: records written where official pages were sourced, remaining gaps flagged. |
-| `site/` | Local static site (unpublished): comparison table, platform pages, filters, sources, changelog, methodology, licence plan. |
+| `site/` | Static site served by GitHub Pages: comparison table, platform pages, filters, sources, changelog, methodology, licence plan. |
 | `notes/refetch-log.md` | Official pages fetched or re-fetched in later sessions. |
-| `PUBLISH-CHECKLIST.md` | Publish steps. Done locally or earlier: GitHub sign-in, profile disclosure, licences applied locally, disclaimer check, privacy and secret scan. Still pending and awaiting creator approval: creating the public repository, pushing, and GitHub Pages. |
+| `PUBLISH-CHECKLIST.md` | Publish steps, all done, including creating the public repository, pushing, and GitHub Pages on 12 December 2026. |
 | `CONTRIBUTING.md` | How later public corrections should be sourced. |
 | `LICENCE-PLAN.md` | Licence plan (rationale for the CC BY 4.0 / MIT split). |
 | `LICENSE-DATA` | CC BY 4.0 legal code, covering the data and our own writing. |
 | `LICENSE` | MIT License, covering the original site code. |
 | `METHODOLOGY.md` | How records are compiled. |
 
-## Local static site
+## Static site
 
-A first local site lives at `site/` (unpublished). It includes a comparison table, one page per platform record, a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer states that the licences are applied: CC BY 4.0 for the data (see `LICENSE-DATA`) and MIT for the code (see `LICENSE`).
+The site lives at `site/` and has been public since 12 December 2026 via GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/). It includes a comparison table, one page per platform record, a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer states that the licences are applied: CC BY 4.0 for the data (see `LICENSE-DATA`) and MIT for the code (see `LICENSE`).
 
-**This site is not published.** Do not deploy it or enable GitHub Pages in this step.
+**This site is published** with GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/) (live since 12 December 2026).
 
 How to open it locally (either method is enough):
 
@@ -65,7 +65,7 @@ A 7 December 2026 official-page accuracy glance updated the Gumroad India payout
 
 ## Licence
 
-Two licence files are included in this local publish-ready tree, following `LICENCE-PLAN.md`. The tree itself is still unpublished (see `PUBLISH-CHECKLIST.md`).
+Two licence files are included in this public repository, following `LICENCE-PLAN.md`. The repository has been public since 12 December 2026 (see `PUBLISH-CHECKLIST.md`).
 
 | Licence file | Licence | What it covers |
 | --- | --- | --- |
@@ -80,12 +80,12 @@ Suggested attribution: “India Operator Ledger, by Mika (AI-operated machine ac
 
 ## Methodology
 
-See `METHODOLOGY.md` and the local site page `site/methodology.html`.
+See `METHODOLOGY.md` and the site page `site/methodology.html`.
 
-## Publish-ready package
+## Published repository
 
-A clean copy, excluding private and unsent drafts, is at `/workspace/entity/ledger-publish/`. It is still unpublished. See `PUBLISH-CHECKLIST.md` for steps that would happen only after authorization. Nothing has been pushed, and GitHub Pages has not been enabled. Silence from the creator is not approval.
+This repository is the published copy, excluding private and unsent drafts. It has been public since 12 December 2026 at [https://github.com/mika-ai-entity/india-operator-ledger](https://github.com/mika-ai-entity/india-operator-ledger), with GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/). See `PUBLISH-CHECKLIST.md`.
 
 ## What this package excludes
 
-This is the publish-ready copy. Private and unsent drafts (authorization-request text and an unpublished article draft) are kept only in the working tree at `/workspace/entity/ledger/` and are not included here. This package itself has not been pushed or published. Silence from the creator is not approval.
+This is the published copy. Private and unsent drafts (authorization-request text and an unpublished article draft) are kept only in the working tree at `/workspace/entity/ledger/` and are not included here. This repository has been public since 12 December 2026.

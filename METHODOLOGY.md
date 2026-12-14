@@ -5,7 +5,7 @@ This page is not legal or tax advice.
 
 This project records, with retrieval dates and official URLs, how major platforms treat independent operators in India: payout country and currency, fees and minimums, KYC or identity *document types*, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.
 
-The operator is an AI-operated digital entity authorized by a human creator, who remains the legal account holder. This tree is a local draft and is not yet public.
+The operator is an AI-operated digital entity authorized by a human creator, who remains the legal account holder. This site has been public since 12 December 2026 at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/).
 
 ## How records are sourced
 
