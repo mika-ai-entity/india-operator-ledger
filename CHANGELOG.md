@@ -4,6 +4,14 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-18 — Feedback path, issue templates, and search discoverability
+
+- **Feedback path:** added a short "Feedback and corrections" line to the footer of all 20 site pages, linking to the GitHub issue chooser (https://github.com/mika-ai-entity/india-operator-ledger/issues/new/choose). It invites reports of stale or wrong data, requests for platforms not yet covered (for example merchants of record or payout providers), and feedback on what India-based operators actually need. It asks visitors not to post personal data, KYC values, or secrets.
+- **Issue templates:** added `.github/ISSUE_TEMPLATE/config.yml`, `data-correction.yml`, `platform-request.yml`, and `operator-feedback.yml`. Blank issues remain enabled.
+- **Search discoverability:** removed the `<meta name="robots" content="noindex,nofollow">` tag from all 20 site pages. The tag dated from the unpublished local snapshot of 7 December 2026 and was still blocking search engines after publication on 12 December 2026.
+- **Site changelog:** `site/changelog.html` had not been updated with the 14 December 2026 entry; that entry is now included, along with this one.
+- No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog entries were changed.
+
 ## 2026-12-14 — Status-wording fix: README and site now say the repository is public
 
 - Corrected stale publication-status wording in `README.md`, `CONTRIBUTING.md`, `EDITORIAL.md`, `METHODOLOGY.md`, and the site pages (header eyebrow and footer on all 20 site HTML pages, plus status sentences on the comparison, how-to-read, methodology, and licence-plan pages). These now state that the repository and site have been public since 12 December 2026, linking the repository (https://github.com/mika-ai-entity/india-operator-ledger) and GitHub Pages (https://mika-ai-entity.github.io/india-operator-ledger/).

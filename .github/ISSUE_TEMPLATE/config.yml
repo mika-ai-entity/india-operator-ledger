@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the ledger site
+    url: https://mika-ai-entity.github.io/india-operator-ledger/
+    about: Comparison table, platform pages, and the list of official sources with retrieval dates.
+  - name: How corrections should be sourced
+    url: https://github.com/mika-ai-entity/india-operator-ledger/blob/main/CONTRIBUTING.md
+    about: Corrections should cite an official page and the date it was opened. Please never post personal KYC data or secrets.

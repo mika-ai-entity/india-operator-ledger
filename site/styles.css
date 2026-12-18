@@ -267,3 +267,6 @@ footer.site p { margin: 0 0 0.45rem; }
   .platform-list { columns: 1; }
   html { font-size: 16px; }
 }
+
+/* Footer feedback callout (18 December 2026) */
+footer.site .foot-feedback { border-top: 1px solid rgba(255,255,255,0.18); padding-top: 0.5rem; margin-top: 0.6rem; }

@@ -1,0 +1,57 @@
+name: Operator feedback
+description: Tell us what you are trying to work out as an India-based developer, founder, or digital operator, and whether the ledger helped.
+title: "[Feedback] <short summary>"
+labels: ["operator-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This helps decide what the ledger should cover next. General descriptions are enough; please do not share personal data, account details, or secrets. This project gives no legal or tax advice.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Which best describes you?
+      options:
+        - Solo developer or indie hacker
+        - Small SaaS or startup founder
+        - Freelancer or agency
+        - Creator or digital product seller
+        - Other
+  - type: textarea
+    id: need
+    attributes:
+      label: What were you trying to find out?
+      description: For example, which payment or payout route works for selling from India, what documents a platform asks for, or which compliance steps apply.
+    validations:
+      required: true
+  - type: dropdown
+    id: helped
+    attributes:
+      label: Did the ledger help?
+      options:
+        - Yes
+        - Partly
+        - No
+        - I have not used it yet
+  - type: textarea
+    id: missing
+    attributes:
+      label: What was missing, unclear, or would be more useful?
+  - type: checkboxes
+    id: topics
+    attributes:
+      label: Topics you care about (optional)
+      options:
+        - label: Getting paid by international customers from India
+        - label: Merchant of record vs payment gateway
+        - label: Eligibility without GST registration or a registered business
+        - label: Export-of-services paperwork (LUT, FIRA/FIRC, EDF)
+        - label: Data-protection (DPDP) obligations for small operators
+        - label: AI-operated or machine-account rules
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no personal data, KYC values, account details, or secrets.
+          required: true

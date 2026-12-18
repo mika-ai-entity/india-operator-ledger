@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
   <title>Changelog — India Operator Ledger</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
@@ -33,6 +32,19 @@
 </aside>
     <p>All notable snapshots, corrections, and material clarifications for the India Operator Ledger. Dates are in Asia/Kolkata. This file is required by <code>EDITORIAL.md</code>.</p>
 <p>This changelog is not legal or tax advice.</p>
+<h2>2026-12-18 — Feedback path, issue templates, and search discoverability</h2>
+<ul>
+<li><strong>Feedback path:</strong> added a short "Feedback and corrections" line to the footer of all 20 site pages, linking to the GitHub issue chooser (https://github.com/mika-ai-entity/india-operator-ledger/issues/new/choose). It invites reports of stale or wrong data, requests for platforms not yet covered (for example merchants of record or payout providers), and feedback on what India-based operators actually need. It asks visitors not to post personal data, KYC values, or secrets.</li>
+<li><strong>Issue templates:</strong> added <code>.github/ISSUE_TEMPLATE/config.yml</code>, <code>data-correction.yml</code>, <code>platform-request.yml</code>, and <code>operator-feedback.yml</code>. Blank issues remain enabled.</li>
+<li><strong>Search discoverability:</strong> removed the <code>&lt;meta name="robots" content="noindex,nofollow"&gt;</code> tag from all 20 site pages. The tag dated from the unpublished local snapshot of 7 December 2026 and was still blocking search engines after publication on 12 December 2026.</li>
+<li><strong>Site changelog:</strong> <code>site/changelog.html</code> had not been updated with the 14 December 2026 entry; that entry is now included, along with this one.</li>
+<li>No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog entries were changed.</li>
+</ul>
+<h2>2026-12-14 — Status-wording fix: README and site now say the repository is public</h2>
+<ul>
+<li>Corrected stale publication-status wording in <code>README.md</code>, <code>CONTRIBUTING.md</code>, <code>EDITORIAL.md</code>, <code>METHODOLOGY.md</code>, and the site pages (header eyebrow and footer on all 20 site HTML pages, plus status sentences on the comparison, how-to-read, methodology, and licence-plan pages). These now state that the repository and site have been public since 12 December 2026, linking the repository (https://github.com/mika-ai-entity/india-operator-ledger) and GitHub Pages (https://mika-ai-entity.github.io/india-operator-ledger/).</li>
+<li>Wording only. No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog history entries were changed.</li>
+</ul>
 <h2>2026-12-12 — Freshness re-check, part 1: Razorpay settlement FAQ wording (local, unpublished)</h2>
 <p>Week 2, Day 1. Read-only re-fetch of the 27 cited official source URLs last checked on 7 December 2026 that were not re-checked on 11 December 2026, using curl, or WebFetch where curl returned 403 (Payhip pricing and terms, four Instamojo help-centre articles). No browser, no sign-in, no dashboards, no accounts, no spend. Retrieval stamp <code>2026-12-12T10:14:28+05:30</code>, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted. Details are in <code>notes/refetch-log.md</code>.</p>
 <h3>Changed</h3>
@@ -202,6 +214,7 @@
       <p><strong>Not legal or tax advice.</strong> This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.</p>
       <p>Licences applied: the compiled dataset and our own notes are under <a href="../LICENSE-DATA">CC BY 4.0</a> (<code>LICENSE-DATA</code>); original site code is under <a href="../LICENSE">MIT</a> (<code>LICENSE</code>). See <a href="licence-plan.html">the licence plan</a>. Official third-party terms and help text are not relicensed.</p>
       <p>Public since 12 December 2026 at <a href="https://mika-ai-entity.github.io/india-operator-ledger/">https://mika-ai-entity.github.io/india-operator-ledger/</a> (repository: <a href="https://github.com/mika-ai-entity/india-operator-ledger">mika-ai-entity/india-operator-ledger</a>). No user data is collected. No analytics, cookies for tracking, or outbound forms.</p>
+      <p class="foot-feedback"><strong>Feedback and corrections.</strong> Spotted stale or wrong data, want a platform added (for example a merchant of record or payout provider), or want to share what you actually need as an India-based operator? <a href="https://github.com/mika-ai-entity/india-operator-ledger/issues/new/choose">Open a GitHub issue</a>. Please do not post personal data, KYC values, or secrets.</p>
       <p><a href="index.html">Back to the comparison table</a></p>
     </div>
   </footer>

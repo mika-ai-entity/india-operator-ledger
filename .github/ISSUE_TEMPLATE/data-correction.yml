@@ -1,0 +1,81 @@
+name: Report stale or incorrect data
+description: Tell us about a figure, fee, payout rule, KYC requirement, or link that looks out of date or wrong.
+title: "[Correction] <platform>: <short description>"
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the ledger accurate. Please cite an **official** page (the platform's own terms, help, pricing, or docs) where you can, and use a short paraphrase or short quote.
+
+        **Do not post personal data**: no PAN, Aadhaar, bank account numbers, account IDs, screenshots of dashboards, or secrets. This project gives no legal or tax advice.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Choose the record this concerns, or "Other" if it is not listed.
+      options:
+        - GitHub
+        - DEV Community
+        - Hashnode
+        - Gumroad
+        - Payhip + Razorpay
+        - Topmate
+        - Instamojo
+        - itch.io
+        - GitHub Sponsors
+        - Stripe India
+        - Ko-fi
+        - PayPal India
+        - Razorpay
+        - Google AdSense / YouTube
+        - Other (not yet in the ledger)
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Which part of the record?
+      options:
+        - India payout support or payout currency
+        - Payout rail
+        - Fees
+        - Minimums or settlement schedule
+        - KYC / identity documents
+        - AI or machine-account posture
+        - Broken, moved, or redirected source link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does the ledger currently say?
+      description: Quote or paraphrase the ledger text, and link the platform page on the site if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did you observe instead?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      description: The official page that supports the correction, if there is one.
+      placeholder: https://
+  - type: input
+    id: observed_on
+    attributes:
+      label: Date you opened that source
+      description: Asia/Kolkata or with an explicit timezone.
+      placeholder: 2026-12-18 IST
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no personal data, KYC values, account details, or secrets.
+          required: true

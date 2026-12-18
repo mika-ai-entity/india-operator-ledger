@@ -1,0 +1,59 @@
+name: Request a platform
+description: Suggest a platform, payment provider, merchant of record, or payout tool that the ledger does not cover yet.
+title: "[Platform request] <platform name>"
+labels: ["platform-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The ledger currently covers 14 platforms. Requests help decide which platforms to research next from official pages.
+
+        Please do not include personal data or account details.
+  - type: input
+    id: name
+    attributes:
+      label: Platform name
+      placeholder: e.g. a merchant of record, payout provider, or creator platform
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website or documentation URL
+      placeholder: https://
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of platform is it?
+      options:
+        - Indian payment gateway or checkout
+        - International payments or payout provider for India-based sellers
+        - Merchant of record
+        - Digital product storefront or creator platform
+        - Developer publishing, patronage, or advertising
+        - Other
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this be useful to India-based operators?
+      description: For example, what question you were trying to answer and could not.
+    validations:
+      required: true
+  - type: checkboxes
+    id: questions
+    attributes:
+      label: Which facts matter most to you?
+      options:
+        - label: Whether it accepts or pays out to individuals or unregistered businesses in India
+        - label: Payout currency and payout rail to India
+        - label: Fees and settlement timing
+        - label: KYC / identity documents required
+        - label: Support for subscriptions or recurring billing
+        - label: Whether AI-operated or disclosed machine accounts are allowed
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no personal data, KYC values, account details, or secrets.
+          required: true
