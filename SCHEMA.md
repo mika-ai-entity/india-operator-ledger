@@ -116,6 +116,7 @@ The staging files for the third wave used the label `indian_gateway_cross_border
 | Value | Meaning |
 | --- | --- |
 | `yes_direct_inr_bank` | Official pages describe payouts to an Indian bank account in INR. |
+| `yes_india_bank_payout` | Official pages describe payouts to an Indian bank account, but do not state that the currency credited is INR. Not a confirmed direct INR bank payout. |
 | `yes_via_third_party` | Payouts to India are described only via a third party (for example PayPal or Payoneer), not a direct INR bank rail. |
 | `yes_international_wire` | Official pages describe payouts to an Indian bank by international wire in a non-INR currency (for example USD or euros). This is not a direct INR bank rail and must not be coded as `yes_direct_inr_bank`. |
 | `no` | Official pages indicate India / INR bank payouts are not supported. |

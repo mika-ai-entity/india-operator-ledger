@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: minimums, payhip_terms_stale_versus_help. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: minimums and schedule, Payhip terms older than its help pages. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Payhip documents Razorpay for Indian sellers, with INR as the matching currency, and Razorpay settles to the seller’s Indian bank account.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -56,7 +56,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Payhip currency must match the Razorpay account, which is INR.</p>
-  <p class="meta">Coded value: <code>INR</code></p>
+  <p class="meta">Recorded as: INR</p>
   
   
   
@@ -68,7 +68,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>Collections and payouts for this combination run through the seller’s Razorpay account.</p>
-  <p class="meta">Coded value: <code>razorpay</code></p>
+  <p class="meta">Recorded as: Razorpay</p>
   
   
   
@@ -85,7 +85,7 @@
   <h3>Fees <span class="badge badge-high">high confidence</span></h3>
   <p>Two separate fees: Payhip Free plan 5% per transaction with no monthly subscription fee (billed monthly to a card once fees are due). Razorpay’s official standard domestic platform fee, rechecked 7 December 2026, is stated as 2% + GST per successful transaction (on-page structured data still states GST as “18% applicable”).</p>
   
-  <ul><li>Payhip Free: 5% per transaction; US$0/month. <span class="meta">(platform_commission, high)</span></li><li>Razorpay standard domestic platform fee: 2% per successful transaction, plus 18% GST on the platform fee. Corporate cards 2.15%; international cards priced separately. <span class="meta">(transaction_charge, high)</span></li><li>Payhip bills its fee monthly to a preferred card once fees need to be collected. That is a billing mechanism, not a subscription price. <span class="meta">(monthly_fee, high)</span></li></ul>
+  <ul><li>Payhip Free: 5% per transaction; US$0/month. <span class="meta">(platform commission; high confidence)</span></li><li>Razorpay standard domestic platform fee: 2% per successful transaction, plus 18% GST on the platform fee. Corporate cards 2.15%; international cards priced separately. <span class="meta">(transaction charge; high confidence)</span></li><li>Payhip bills its fee monthly to a preferred card once fees need to be collected. That is a billing mechanism, not a subscription price. <span class="meta">(monthly fee; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -105,7 +105,7 @@
   <h3>Minimums and schedule <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>No Payhip payout minimum was found on the pages reviewed. Razorpay’s official pricing table describes standard T+2 working days for domestic payments, with Instant Settlement optional; on 12 December 2026 the FAQ on the same Razorpay page says settlement is “typically T+2 or Instant” (on 7 December 2026 it said “typically T+1 or Instant”), so Razorpay’s own table and FAQ now agree on T+2. Payhip’s help (still last updated 31 December 2025) continues to say Razorpay payments are processed instantly and the seller receives funds immediately. Payhip’s “immediately” and Razorpay’s T+2 or instant cycle are both recorded and are not averaged.</p>
   
-  <ul><li>Razorpay official pricing: standard T+2 or instant settlement cycle. Payhip help: Razorpay pays the full sale to the seller immediately (meaning the Payhip commission is not deducted from the Razorpay settlement); confirm timing against Razorpay’s cycle. <span class="meta">(payout_schedule, medium)</span> <span class="badge badge-uncertain">Uncertain</span></li></ul>
+  <ul><li>Razorpay official pricing: standard T+2 or instant settlement cycle. Payhip help: Razorpay pays the full sale to the seller immediately (meaning the Payhip commission is not deducted from the Razorpay settlement); confirm timing against Razorpay’s cycle. <span class="meta">(payout schedule; medium confidence)</span> <span class="badge badge-uncertain">Uncertain</span></li></ul>
   
   
   <div class="source">
@@ -130,7 +130,7 @@
   <p>Payout KYC is Razorpay’s, on the legal account holder. For an individual or unregistered business: PAN (and mobile) if CKYC does not auto-fetch, address verification (Digilocker or Aadhaar / photo ID / passport if CKYC fails), and mandatory bank account number plus IFSC. Proprietorships need additional business proofs.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>pan</code>, <code>phone_otp</code>, <code>ckyc</code>, <code>proof_of_address</code>, <code>photo_id</code>, <code>bank_account_number_and_ifsc</code>, <code>video_of_cancelled_cheque_if_bank_verification_fails</code>, <code>business_registration_proof</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): PAN, phone OTP, CKYC, proof of address, photo ID, bank account number and IFSC, video of cancelled cheque if bank verification fails, business registration proof.</p>
   
   <div class="source">
     <p><a href="https://razorpay.com/docs/payments/business-types-kyc-documents" rel="nofollow noopener">Razorpay KYC documents for business types (2026 Master KYC guidelines)</a><br>
@@ -140,7 +140,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Payhip’s reviewed terms treat “you” as the seller and contain no AI-operator clause. Razorpay KYC is framed for individuals and legal businesses. Neither official set reviewed here affirmatively permits an AI as the seller.</p>
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
   
   
   

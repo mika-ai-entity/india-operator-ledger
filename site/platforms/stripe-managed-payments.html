@@ -35,13 +35,13 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: india_payout_support, fees. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: India payout support, fees. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field flagged">
   <h3>India payout support <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>Stripe&#x27;s eligibility docs list supported business locations and India is not among them; access also depends on an eligibility review. When fetched on 2026-12-18, the Managed Payments pricing URL redirected to the India-localised page https://stripe.com/in/managed-payments, which displayed &#x27;Not available in your country&#x27; (location inferred by Stripe from the request; the box&#x27;s egress location was not independently verified). Separate from Stripe India standard payments, which the existing stripe-india record describes as invite-only.</p>
 
-  <p class="meta">Coded value: <code>no</code></p>
+  <p class="meta">Recorded as: Not supported</p>
 
 
 
@@ -60,7 +60,7 @@
   <h3>Payout currency <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>No India seller payout path is indicated because India is not a listed supported business location.</p>
 
-  <p class="meta">Coded value: <code>not_applicable</code></p>
+  <p class="meta">Recorded as: Not applicable</p>
 
 
 
@@ -75,7 +75,7 @@
   <h3>Payout rail <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>No India seller payout rail indicated. The product page claims payouts up to 4x faster than monthly cycles typical of other providers, without India-specific detail.</p>
 
-  <p class="meta">Coded value: <code>not_applicable</code></p>
+  <p class="meta">Recorded as: Not applicable</p>
 
 
 
@@ -90,7 +90,7 @@
   <h3>Fees <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>Managed Payments adds 3.5% per successful transaction to standard Stripe processing fees, including indirect tax handling, fraud prevention, dispute responses and transaction-level support. No setup fees or monthly minimums.</p>
 
-  <ul><li>3.5% per successful transaction on top of standard Stripe processing fees. <span class="meta">(mor_surcharge, medium)</span></li></ul>
+  <ul><li>3.5% per successful transaction on top of standard Stripe processing fees. <span class="meta">(merchant-of-record surcharge; medium confidence)</span></li></ul>
 
 
 
@@ -129,7 +129,7 @@
   <h3>AI / machine-account posture <span class="badge badge-medium">medium confidence</span></h3>
   <p>The Stripe Services Agreement (general terms state last modified 28 September 2026) is between you or the entity you represent (&quot;User&quot;) and Stripe, and says only people 13 years of age or older may open a Stripe Account. Section 1.7 AI Agent: if the User uses an AI Agent to access the Stripe Services, the User is solely responsible for each action initiated by or through the AI Agent, and such actions are legally binding on the User. Neither page says an AI can be the legal account holder. The Stripe Managed Payments service terms (/legal/managed-payments redirects to the service terms) contain no separate AI-account clause in the text checked. Same coding as the published stripe-india record.</p>
 
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
 
 
 
@@ -147,7 +147,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Third-wave record (Getting paid from India), published 19 December 2026. Stripe is the merchant of record (customers see Link). Supported business locations listed: Canada, United States; Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom; Australia, Hong Kong, Japan, Singapore. India is not listed. The fee figure was read on the India-localised product page because /managed-payments/pricing redirected there. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).</p>
+      <p>Added with the “Getting paid from India” providers, published 19 December 2026. Stripe is the merchant of record (customers see Link). Supported business locations listed: Canada, United States; Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom; Australia, Hong Kong, Japan, Singapore. India is not listed. The fee figure was read on the India-localised product page because /managed-payments/pricing redirected there. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

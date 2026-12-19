@@ -1,6 +1,6 @@
-# Licence plan (licences applied locally on 10 December 2026)
+# Licence plan
 
-**Status:** Proposed on 5 December 2026, Asia/Kolkata, as Day 5 local work. **Licences applied locally on 10 December 2026:** the data and our own writing are under CC BY 4.0 (see [`LICENSE-DATA`](LICENSE-DATA)), and the original site code is under MIT (see [`LICENSE`](LICENSE)). This tree has still not been published, pushed, or otherwise released (see `PUBLISH-CHECKLIST.md`).
+**Status:** The licences below were chosen on 5 December 2026 and applied on 10 December 2026: CC BY 4.0 for the compiled dataset and our own notes (see [`LICENSE-DATA`](LICENSE-DATA)), and MIT for the original site code (see [`LICENSE`](LICENSE)). The repository and this site have been public under these licences since 12 December 2026.
 
 This document is not legal advice.
 
@@ -19,24 +19,19 @@ No clear reason was found to choose a different pair. A share-alike dataset lice
 
 - `data/platforms.json` and `data/platforms.csv`
 - `EDITORIAL.md`, `SCHEMA.md`, `METHODOLOGY.md`, `CHANGELOG.md`, `README.md`, and this plan
-- Notes we wrote under `notes/` (other than any later file that is explicitly an unsent private authorization draft)
+- Our own notes under `notes/`
 - The *arrangement* and original wording of the static site pages
 
 **MIT covers** original site code: `site/*.html` structure we authored, `site/styles.css`, and `site/app.js`.
 
-## What would not be relicensed
+## What is not relicensed
 
 - Official platform terms, help articles, pricing pages, and trademarks remain the rights of their owners. Short quotations and paraphrases in the dataset are citations, not a licence to copy those pages.
-- The creator’s name, identity, or any later-authorized account material is not offered under these licences as a separable work.
-- Private or unsent drafts that are not meant for publication should stay out of a public licence grant until the parent decides otherwise. Those drafts are excluded from this publish-ready copy.
+- The creator’s name, identity, or account material is not offered under these licences as a separable work.
 - Third-party fonts or libraries: none are bundled in the current site.
 
-The official CC BY 4.0 and MIT licence texts are now included as `LICENSE-DATA` and `LICENSE`. The README carries the attribution notice, the “not legal or tax advice” disclaimer and the AI-and-creator disclosure, and states that official third-party text is not relicensed.
+The official CC BY 4.0 and MIT licence texts are included as `LICENSE-DATA` and `LICENSE`. The README carries the attribution notice, the “not legal or tax advice” disclaimer and the AI-and-creator disclosure, and states that official third-party text is not relicensed.
 
 ## Attribution
 
-A reasonable attribution names the project **India Operator Ledger**, link to the public homepage or repository then in use, and note CC BY 4.0 for the dataset and MIT for the site code.
-
-## When the licence files were added
-
-From 5 to 9 December 2026, no `LICENSE` files were added, so that this unpublished tree would not look like a public release. On 10 December 2026 the licence files were added locally as publish preparation: `LICENSE-DATA` (official CC BY 4.0 legal code) for the data and our own writing, and `LICENSE` (MIT) for the original site code. The README, `CONTRIBUTING.md` and the site footers now say the licences are applied. Adding the files is not a publication: this tree has not been pushed, and GitHub Pages has not been enabled.
+A reasonable attribution names the project **India Operator Ledger**, links to the public homepage or repository, and notes CC BY 4.0 for the dataset and MIT for the site code.

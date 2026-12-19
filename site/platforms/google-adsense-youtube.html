@@ -37,7 +37,7 @@
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Official AdSense/YouTube payment-method tables list India as eligible for wire transfer only (Check no, EFT no, Hyperwallet no) for both AdSense and YouTube payment accounts. Google sends those wires in US dollars or euros, depending on the account currency, to the specified bank.</p>
-  <p class="meta">Coded value: <code>yes_international_wire</code></p>
+  <p class="meta">Recorded as: International wire (USD/EUR)</p>
   
   
   
@@ -53,7 +53,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Official wire-transfer help: Google sends earnings in US dollars or euros, depending on the account currency. Local conversion after the wire, if any, is not documented as an INR payout schedule on these pages.</p>
-  <p class="meta">Coded value: <code>mixed</code></p>
+  <p class="meta">Recorded as: Mixed (depends on account or route)</p>
   
   
   
@@ -65,7 +65,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>International wire transfer, once a month, to the bank details on the payments profile.</p>
-  <p class="meta">Coded value: <code>international_wire</code></p>
+  <p class="meta">Recorded as: International wire</p>
   
   
   
@@ -78,7 +78,7 @@
   <h3>Fees <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-high">high confidence</span></h3>
   <p>Official AdSense revenue-share help: for AdSense for Content, publishers receive 80% of the revenue after the advertiser platform takes its fee; the page’s example says publishers keep about 68% when Google Ads buys display ads. These percentages are stated as consistent regardless of geographic location, and other AdSense products may differ. Official YouTube partner earnings help: revenue share is in the partner’s specific agreement; stated module rates include 55% of net revenues from Watch Page ads, 45% of Shorts Creator Pool allocation, and 70% of net revenues from fan-funding features. Official wire-transfer FAQ: Google does not charge a fee to receive a wire; the recipient’s bank may charge fees. AdSense and YouTube revenue-share figures are recorded separately and are not averaged.</p>
   
-  <ul><li>AdSense for Content: publishers receive 80% of revenue after the advertiser platform’s fee (example: about 68% when bought through Google Ads). <span class="meta">(platform_commission, high)</span></li><li>YouTube modules stated on the official earnings overview: 55% Watch Page ads; 45% Shorts; 70% fan funding. The partner’s own agreement controls the specific share. <span class="meta">(platform_commission, high)</span></li><li>Google does not charge a fee to receive a wire transfer; the bank may charge fees. <span class="meta">(payout_fee, high)</span></li></ul>
+  <ul><li>AdSense for Content: publishers receive 80% of revenue after the advertiser platform’s fee (example: about 68% when bought through Google Ads). <span class="meta">(platform commission; high confidence)</span></li><li>YouTube modules stated on the official earnings overview: 55% Watch Page ads; 45% Shorts; 70% fan funding. The partner’s own agreement controls the specific share. <span class="meta">(platform commission; high confidence)</span></li><li>Google does not charge a fee to receive a wire transfer; the bank may charge fees. <span class="meta">(payout fee; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -98,7 +98,7 @@
   <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
   <p>Official payment-threshold table is by reporting currency, separately per payments account. USD: payment-method selection threshold $10; payment threshold $100. EUR: payment-method selection €10; payment threshold €70. INR is not listed. India payments are by international wire in USD or euros depending on account currency, so the applicable numeric threshold is the USD or EUR row, not an INR figure. Wire payouts are monthly once a payment method is set up.</p>
   
-  <ul><li>USD payment threshold $100 (payment-method selection $10). <span class="meta">(payout_minimum, high)</span></li><li>EUR payment threshold €70 (payment-method selection €10). INR is not in the threshold table. <span class="meta">(payout_minimum, high)</span></li><li>Monthly wire transfer. <span class="meta">(payout_schedule, high)</span></li></ul>
+  <ul><li>USD payment threshold $100 (payment-method selection $10). <span class="meta">(payout minimum; high confidence)</span></li><li>EUR payment threshold €70 (payment-method selection €10). INR is not in the threshold table. <span class="meta">(payout minimum; high confidence)</span></li><li>Monthly wire transfer. <span class="meta">(payout schedule; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -111,7 +111,7 @@
   <p>Official India wire-instructions table lists account holder name, bank name, IFSC, SWIFT BIC, and account number. Official US-tax FAQs: non-US beneficial owners submit W-8BEN (individual) or W-8BEN-E (entity); an example foreign TIN for India is PAN. Official YouTube US-tax help says US tax info is required for monetizing creators regardless of location, and gives a hypothetical India example of 15% withholding on US-viewer earnings with a treaty claim versus 30% without. A separate official non-US tax page lists India’s tax-residency-certificate name as “Certificate of Residence for the Purposes of Section 159 in Form 43”. Not tax advice.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>legal_name</code>, <code>bank_account_number_and_ifsc</code>, <code>tax_interview</code>, <code>pan</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): legal name, bank account number and IFSC, tax interview, PAN.</p>
   
   <div class="source">
     <p><a href="https://support.google.com/adsense/answer/10735961?hl=en" rel="nofollow noopener">FAQs about submitting US tax info in AdSense (official help)</a><br>
@@ -129,7 +129,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Official YouTube Partner Programme monetisation policies (page noting a 15 July 2025 update) require original, authentic content and disallow, among other things, AI-generated content made with generic or unoriginal templates that looks mass-produced and lacks the creator’s original, authentic insight. Channels that use AI-generated personas presenting themselves as a human expert advising on health, legal issues, finances, or politics will not be allowed to monetise. This is a monetisation-content rule, not a finding that an AI can be the legal AdSense or YouTube account holder. 9 December 2026: AdSense’s own policy set was opened. The AdSense Program policies page (last updated 4 August 2026) has no AI-content section and does not use the word “AI”. The Google Publisher Policies, which AdSense publishers must follow, say under inventory value: “Don’t place ads on automatically generated content without manual review or curation,” and prohibit Google-served ads on screens that violate the Spam policies for Google web search. Those Search spam policies define “scaled content abuse” and list “Using generative AI tools or other similar tools to generate many pages without adding value for users” as an example. Google’s Search guidance on generative AI content says such use may violate that policy and asks for manual review of AI-generated content. These are content and ad-placement rules; none of these pages says an AI can be the AdSense account holder.</p>
-  <p class="meta">Coded value: <code>disclosed_ai_content_allowed</code></p>
+  <p class="meta">Recorded as: Disclosed AI content allowed</p>
   
   
   
@@ -161,7 +161,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Second-wave combined record for Google’s publisher payout path. 8 December 2026 official-page pass filled previously thin fields: AdSense for Content revenue share (80% after advertiser-platform fee; about 68% example), YouTube module revenue shares, Google wire-transfer fee (none charged by Google; bank may charge), numeric USD/EUR payment thresholds (no INR row), and US tax-form / PAN / India tax-residency-certificate names. AdSense and YouTube revenue shares differ and are not averaged. YouTube monetisation AI rules remain content rules; they do not make an AI the account holder. 9 December 2026 pass: opened the AdSense Program policies, the Google Publisher Policies (inventory value and spam-policy requirement), the Search spam policies (scaled content abuse), and Google Search’s generative-AI content guidance. Recorded in the AI / content-posture field. No coded value changed.</p>
+      <p>Combined record for Google’s publisher payout path. 8 December 2026 official-page pass filled previously thin fields: AdSense for Content revenue share (80% after advertiser-platform fee; about 68% example), YouTube module revenue shares, Google wire-transfer fee (none charged by Google; bank may charge), numeric USD/EUR payment thresholds (no INR row), and US tax-form / PAN / India tax-residency-certificate names. AdSense and YouTube revenue shares differ and are not averaged. YouTube monetisation AI rules remain content rules; they do not make an AI the account holder. 9 December 2026 pass: opened the AdSense Program policies, the Google Publisher Policies (inventory value and spam-policy requirement), the Search spam policies (scaled content abuse), and Google Search’s generative-AI content guidance. Recorded in the AI / content-posture field. No coded value changed.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

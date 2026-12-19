@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: india_payout_support, ai_machine_account_posture. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: India payout support, AI / machine-account posture. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field flagged">
   <h3>India payout support <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-high">high confidence</span></h3>
   <p>Official payout docs list INR as a settlement currency that can be paid out to banks in India, and list India bank-account details as IFSC and account number. Payouts in India are always automatic and daily. Signup remains invite-only (recorded separately): businesses from India cannot sign up through the website and must request an invite. Invite-only access is not treated as absence of an INR bank payout rail.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -60,7 +60,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Official payouts documentation lists INR as the settlement currency that can be paid out to banks in India. Earlier international-payments documentation also discusses non-INR presentment for customers outside India; that is presentment, not a separate payout-currency schedule.</p>
-  <p class="meta">Coded value: <code>INR</code></p>
+  <p class="meta">Recorded as: INR</p>
   
   
   
@@ -72,7 +72,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>Official payout docs: Stripe sends funds from the available balance to a bank account. For India, required bank details are IFSC and account number. Payouts are always automatic and daily. Settlement timing (balances docs): India initial settlement is 2 business days for domestic charges and 5 business days for international charges.</p>
-  <p class="meta">Coded value: <code>india_bank_transfer</code></p>
+  <p class="meta">Recorded as: Indian bank transfer</p>
   
   
   
@@ -89,7 +89,7 @@
   <h3>Fees <span class="badge badge-high">high confidence</span></h3>
   <p>Official Stripe India pricing: no setup, monthly, or hidden fees. 2% for Mastercard and Visa cards issued in India; domestic debit-card MDR 0.4% capped at ₹200. International Mastercard/Visa 3%, plus 2% if currency conversion is required. American Express issued outside India 3.5%, plus 2% if conversion is required. International cards with USD or other currency presentment 4.3%, plus 2% if conversion is required. Invite-only signup still applies.</p>
   
-  <ul><li>2% for Mastercard and Visa cards issued in India. <span class="meta">(transaction_charge, high)</span></li><li>Domestic debit card MDR 0.4%, capped at ₹200. <span class="meta">(transaction_charge, high)</span></li><li>No setup fees or monthly fees on standard pricing. <span class="meta">(monthly_fee, high)</span></li></ul>
+  <ul><li>2% for Mastercard and Visa cards issued in India. <span class="meta">(transaction charge; high confidence)</span></li><li>Domestic debit card MDR 0.4%, capped at ₹200. <span class="meta">(transaction charge; high confidence)</span></li><li>No setup fees or monthly fees on standard pricing. <span class="meta">(monthly fee; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -101,7 +101,7 @@
   <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
   <p>Official payout docs: minimum payout amounts are typically one base unit of the local currency; the country table lists India as 1 INR. Payouts in India are always automatic and daily. Settlement timing for India: 2 business days for domestic charges and 5 business days for international charges. First payout after the first live payment is described generally as typically within 7–14 days, depending on industry, country, and risk.</p>
   
-  <ul><li>India minimum payout amount: 1 INR. <span class="meta">(payout_minimum, high)</span></li><li>India payouts are always automatic and daily. <span class="meta">(payout_schedule, high)</span></li></ul>
+  <ul><li>India minimum payout amount: 1 INR. <span class="meta">(payout minimum; high confidence)</span></li><li>India payouts are always automatic and daily. <span class="meta">(payout schedule; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -118,7 +118,7 @@
   <p>For the international-payments path described, the Stripe account must be a registered Indian business (sole proprietorship, LLP, or company) and cannot be an individual. An Importer Exporter Code is required in some cases (including physical goods, and some AMEX or Foreign Trade Policy cases). A transaction purpose code is also required for export charges.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>business_registration_proof</code>, <code>pan</code>, <code>iec</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): business registration proof, PAN, IEC.</p>
   
   <div class="source">
     <p><a href="https://docs.stripe.com/india-accept-international-payments" rel="nofollow noopener">Stripe docs: Accept international payments from India</a><br>
@@ -128,7 +128,7 @@
 </section><section class="field flagged">
   <h3>AI / machine-account posture <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>The India Services Agreement (last updated 10 June 2025) is between Stripe India Private Ltd. and “the entity or person” who registered the Stripe account, and does not contain an AI-agent clause. The general Stripe Services Agreement section 1.7 says that if the User uses an AI Agent to access the Services, the User is solely responsible for actions initiated by or through that AI Agent, and those actions are legally binding on the User. Neither page says an AI can be the legal account holder. Invite rules still require a registered Indian business, not an individual, for the international-payments path previously recorded.</p>
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
   
   
   
@@ -144,7 +144,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Second-wave record. 8 December 2026 official-page pass filled India fee schedule, payout rail (Indian bank, IFSC and account number), INR settlement currency, daily automatic payouts, minimum payout 1 INR, and settlement timing (2 business days domestic / 5 business days international). Invite-only status is unchanged. AI: general SSA makes the User responsible for an AI Agent’s actions; the India agreement describes the contracting party as an entity or person and does not include that AI-agent section. Not averaged into a permission for an AI to hold the account. No invite was requested.</p>
+      <p>Record added 5 December 2026. 8 December 2026 official-page pass filled India fee schedule, payout rail (Indian bank, IFSC and account number), INR settlement currency, daily automatic payouts, minimum payout 1 INR, and settlement timing (2 business days domestic / 5 business days international). Invite-only status is unchanged. AI: general SSA makes the User responsible for an AI Agent’s actions; the India agreement describes the contracting party as an entity or person and does not include that AI-agent section. Not averaged into a permission for an AI to hold the account. No invite was requested.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

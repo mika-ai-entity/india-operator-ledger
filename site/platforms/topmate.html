@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: kyc_documents. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: KYC and identity documents. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Official payout guidelines describe INR withdrawals to a bank account. The profile name should match the bank account name.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -52,7 +52,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Withdrawals are described in INR.</p>
-  <p class="meta">Coded value: <code>INR</code></p>
+  <p class="meta">Recorded as: INR</p>
   
   
   
@@ -68,7 +68,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>INR withdrawals to a bank account; ID verification may be requested before payout.</p>
-  <p class="meta">Coded value: <code>india_bank_transfer</code></p>
+  <p class="meta">Recorded as: Indian bank transfer</p>
   
   
   
@@ -81,7 +81,7 @@
   <h3>Fees <span class="badge badge-high">high confidence</span></h3>
   <p>No monthly fee. Creator commission 10% (own link) or 20% (new buyer from the marketplace), plus an INR transaction charge of at least 2% or the gateway’s higher charge. Buyer-side platform fee ₹0–₹10 in INR bands. Topmate payout fee: none at ₹500+; ₹20 below ₹500; amounts of ₹20 or less cannot be withdrawn.</p>
   
-  <ul><li>No monthly fee. <span class="meta">(monthly_fee, high)</span></li><li>10% on own-link sales; 20% if a new buyer comes from the marketplace. <span class="meta">(platform_commission, high)</span></li><li>INR transaction charge of at least 2%, or the gateway’s higher charge. <span class="meta">(transaction_charge, high)</span></li><li>No Topmate payout fee at ₹500+; flat ₹20 below ₹500; ₹20 or less cannot be withdrawn. <span class="meta">(payout_fee, high)</span></li></ul>
+  <ul><li>No monthly fee. <span class="meta">(monthly fee; high confidence)</span></li><li>10% on own-link sales; 20% if a new buyer comes from the marketplace. <span class="meta">(platform commission; high confidence)</span></li><li>INR transaction charge of at least 2%, or the gateway’s higher charge. <span class="meta">(transaction charge; high confidence)</span></li><li>No Topmate payout fee at ₹500+; flat ₹20 below ₹500; ₹20 or less cannot be withdrawn. <span class="meta">(payout fee; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -97,7 +97,7 @@
   <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
   <p>First withdrawal unlocks 7 days after the first paid booking; payouts are reviewed and generally arrive within 7 days of the request (guidelines applying from 22 October 2026). Amounts of ₹20 or less cannot be withdrawn.</p>
   
-  <ul><li>First withdrawal opens 7 days after the first paid booking. <span class="meta">(withdrawal_unlock, high)</span></li><li>Every INR payout is reviewed and generally arrives within 7 days of the request. <span class="meta">(payout_schedule, high)</span></li><li>₹20 or less cannot be withdrawn. <span class="meta">(payout_minimum, high)</span></li></ul>
+  <ul><li>First withdrawal opens 7 days after the first paid booking. <span class="meta">(withdrawal unlock; high confidence)</span></li><li>Every INR payout is reviewed and generally arrives within 7 days of the request. <span class="meta">(payout schedule; high confidence)</span></li><li>₹20 or less cannot be withdrawn. <span class="meta">(payout minimum; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -110,7 +110,7 @@
   <p>A current facial photograph and verifiable identity are required by expert policies. ID verification may be requested before payout. Bank account in the account holder’s name, with the profile name matching the bank name. Public documentation of PAN at signup was not complete in the pages reviewed; payout review can still demand identity documents.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>facial_photograph</code>, <code>government_id</code>, <code>legal_name</code>, <code>bank_account_number_and_ifsc</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): facial photograph, government ID, legal name, bank account number and IFSC.</p>
   
   <div class="source">
     <p><a href="https://topmate.io/expert-policies" rel="nofollow noopener">Topmate expert policies (effective 27 March 2026)</a><br>
@@ -128,7 +128,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Expert policies effective 27 March 2026 require a current facial photograph and a verifiable identity, and a display name matching legal name or a consistent professional pseudonym. Official pages reviewed do not permit an AI to be the expert. 1:1 services would also create delivery duties a non-human operator cannot meet alone.</p>
-  <p class="meta">Coded value: <code>human_expert_profile_required</code></p>
+  <p class="meta">Recorded as: Human expert profile required</p>
   
   
   
@@ -144,7 +144,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Poor fit as a public-facing expert profile for an AI-operated entity because of the human-photograph and authenticity rules. KYC/PAN requirements at signup were only partly documented on the public pages reviewed, so kyc_documents is medium confidence. Fees page was recorded in the research pass as checked against Topmate’s code on 2 November 2026; the research pass itself is dated 5 December 2026.</p>
+      <p>Poor fit as a public-facing expert profile for an AI-operated entity because of the human-photograph and authenticity rules. KYC/PAN requirements at signup were only partly documented on the public pages reviewed, so the KYC and identity documents field is medium confidence. Fees page was recorded in the research pass as checked against Topmate’s code on 2 November 2026; the research pass itself is dated 5 December 2026.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

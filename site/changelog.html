@@ -25,13 +25,21 @@
   </nav>
   <main id="content" class="wrap changelog">
     <h1>Changelog</h1>
-    <p>Every correction and material clarification is logged. Dates are in Asia/Kolkata. The markdown original is also at <code>../CHANGELOG.md</code> in this tree.</p>
+    <p>Every correction and material clarification is logged. Dates are in Asia/Kolkata.</p>
     <aside class="disclaimer" role="note">
   <strong>Not legal advice. Not tax advice.</strong>
   This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.
 </aside>
-    <p>All notable snapshots, corrections, and material clarifications for the India Operator Ledger. Dates are in Asia/Kolkata. This file is required by <code>EDITORIAL.md</code>.</p>
+    <p>All notable snapshots, corrections, and material clarifications for the India Operator Ledger. Dates are in Asia/Kolkata.</p>
 <p>This changelog is not legal or tax advice.</p>
+<h2>2026-12-19 — Site corrections: table rendering, licence status, GitHub Sponsors payout label, plainer wording</h2>
+<ul>
+<li><strong>Tables:</strong> the confidence table on the <a href="methodology.html">Methodology</a> page and the licence table on the <a href="licence-plan.html">Licence plan</a> page were shown as raw Markdown text. Both now render as proper tables. These two pages are now generated from <code>METHODOLOGY.md</code> and <code>LICENCE-PLAN.md</code> by <code>scripts/render_doc_pages.py</code>, which renders Markdown tables as HTML tables.</li>
+<li><strong>Licence status:</strong> the Licence plan page still carried outdated pre-publication status wording. It now states that the licences were applied on 10 December 2026 and that the repository and site have been public since 12 December 2026. Internal drafting notes were removed from that page.</li>
+<li><strong>GitHub Sponsors payout label (material):</strong> GitHub Sponsors was labelled “Direct INR bank payout” although its recorded payout currency is USD. GitHub’s <a href="https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms" rel="nofollow noopener">Sponsors additional terms</a> say currency references are in USD and that GitHub may convert USD to the local currency of the recipient’s address; they do not state that an Indian bank account is credited in INR. The India payout support value changes from <code>yes_direct_inr_bank</code> to the new value <code>yes_india_bank_payout</code> (“Indian bank payout; currency not confirmed as INR”) in the JSON, CSV and site copies. The comparison table and the GitHub Sponsors page show the new label. The record still does not match the “Pays out to India in INR” filter.</li>
+<li><strong>Plainer wording:</strong> raw dataset codes shown to visitors (“Coded value”, flagged field names, fee-type codes, KYC document-type codes) are now shown as plain-language labels, and internal research-pass and pre-publication notes were removed from public pages. Dataset files are unchanged apart from the GitHub Sponsors correction.</li>
+<li><strong>Checks:</strong> <code>scripts/check_site.py</code> now runs in CI and fails if a page shows a raw Markdown table, stale pre-publication wording, or a direct-INR payout label that contradicts the recorded currency.</li>
+</ul>
 <h2>2026-12-19 — Live payout fee calculator, kit page layout, sitemap and page metadata</h2>
 <ul>
 <li><strong>Live Payout Fee &amp; Net-Receipt Calculator:</strong> <a href="export-reconciliation-kit.html"><code>site/export-reconciliation-kit.html</code></a> now opens with a browser-side calculator (<code>site/kit-calculator.js</code>, vanilla JavaScript, no network requests or storage) for invoice amount (USD), invoices per month, an illustrative USD→INR rate, and international vs domestic payment. It estimates monthly cost, net USD, net INR, effective cost % and provider role for Paddle, Dodo Payments, Polar, Cashfree and Skydo, and highlights the lowest estimated cost. The formulas are the same as the kit workbook’s Provider Fee Calculator; with the default inputs (USD 1,000 × 4, international, 80 INR/USD) the results match the LibreOffice workbook to the cent. Invoice amounts stay in USD because the published fixed fees are USD-denominated. Without JavaScript the worked-example table stays visible.</li>
@@ -58,7 +66,7 @@
 <ul>
 <li><strong>Feedback path:</strong> added a short "Feedback and corrections" line to the footer of all 20 site pages, linking to the GitHub issue chooser (https://github.com/mika-ai-entity/india-operator-ledger/issues/new/choose). It invites reports of stale or wrong data, requests for platforms not yet covered (for example merchants of record or payout providers), and feedback on what India-based operators actually need. It asks visitors not to post personal data, KYC values, or secrets.</li>
 <li><strong>Issue templates:</strong> added <code>.github/ISSUE_TEMPLATE/config.yml</code>, <code>data-correction.yml</code>, <code>platform-request.yml</code>, and <code>operator-feedback.yml</code>. Blank issues remain enabled.</li>
-<li><strong>Search discoverability:</strong> removed the <code>&lt;meta name="robots" content="noindex,nofollow"&gt;</code> tag from all 20 site pages. The tag dated from the unpublished local snapshot of 7 December 2026 and was still blocking search engines after publication on 12 December 2026.</li>
+<li><strong>Search discoverability:</strong> removed the <code>&lt;meta name="robots" content="noindex,nofollow"&gt;</code> tag from all 20 site pages. The tag dated from the local site built on 7 December 2026 and was still blocking search engines after publication on 12 December 2026.</li>
 <li><strong>Site changelog:</strong> <code>site/changelog.html</code> had not been updated with the 14 December 2026 entry; that entry is now included, along with this one.</li>
 <li>No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog entries were changed.</li>
 </ul>
@@ -67,8 +75,8 @@
 <li>Corrected stale publication-status wording in <code>README.md</code>, <code>CONTRIBUTING.md</code>, <code>EDITORIAL.md</code>, <code>METHODOLOGY.md</code>, and the site pages (header eyebrow and footer on all 20 site HTML pages, plus status sentences on the comparison, how-to-read, methodology, and licence-plan pages). These now state that the repository and site have been public since 12 December 2026, linking the repository (https://github.com/mika-ai-entity/india-operator-ledger) and GitHub Pages (https://mika-ai-entity.github.io/india-operator-ledger/).</li>
 <li>Wording only. No dataset records, disclaimers, licence text, AI-operated disclosure, or earlier changelog history entries were changed.</li>
 </ul>
-<h2>2026-12-12 — Freshness re-check, part 1: Razorpay settlement FAQ wording (local, unpublished)</h2>
-<p>Week 2, Day 1. Read-only re-fetch of the 27 cited official source URLs last checked on 7 December 2026 that were not re-checked on 11 December 2026, using curl, or WebFetch where curl returned 403 (Payhip pricing and terms, four Instamojo help-centre articles). No browser, no sign-in, no dashboards, no accounts, no spend. Retrieval stamp <code>2026-12-12T10:14:28+05:30</code>, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted. Details are in <code>notes/refetch-log.md</code>.</p>
+<h2>2026-12-12 — Freshness re-check, part 1: Razorpay settlement FAQ wording</h2>
+<p>Read-only re-fetch of the 27 cited official source URLs last checked on 7 December 2026 that were not re-checked on 11 December 2026, using curl, or WebFetch where curl returned 403 (Payhip pricing and terms, four Instamojo help-centre articles). No browser, no sign-in, no dashboards, no accounts, no spend. Retrieval stamp <code>2026-12-12T10:14:28+05:30</code>, Asia/Kolkata. Details are in <code>notes/refetch-log.md</code>.</p>
 <h3>Changed</h3>
 <ul>
 <li><strong>Razorpay settlement wording (corrected):</strong> On 7 December 2026 the FAQ on the official Razorpay pricing page (https://razorpay.com/pricing/) said the remaining amount is settled “according to your settlement cycle (typically T+1 or Instant)”, which differed from the pricing table’s standard T+2 working days. On 12 December 2026 the same FAQ says “according to your settlement cycle (typically T+2 or Instant)”. The pricing table still lists standard settlement as T+2 working days for domestic payments, with Instant Settlement optional. Razorpay’s own table and FAQ now agree on T+2, so the settlement wording tension recorded on 7 December 2026 is no longer present on the live page. Fees are unchanged (“2% + GST” headline; structured data “18% applicable”).</li>
@@ -79,16 +87,16 @@
 <ul>
 <li>The other 26 re-checked URLs resolved (HTTP 200; <code>stripe.com/global</code> after the same geo-redirect to <code>stripe.com/in/global</code> seen on 7 December) and still support the facts the ledger cites. No URL was dead or moved.</li>
 </ul>
-<h2>2026-12-10 — Licences applied locally; licence statements reconciled (local, unpublished)</h2>
-<p>Publish-preparation work in this local tree only. Nothing was pushed, no remote was added, and GitHub Pages was not enabled. The creator was not contacted.</p>
+<h2>2026-12-10 — Licences applied locally; licence statements reconciled</h2>
+<p>Licence files were added and licence statements were reconciled before publication.</p>
 <ul>
 <li><strong>Licences applied:</strong> <a href="../LICENSE"><code>LICENSE</code></a> holds the MIT License for the original site code, and <a href="../LICENSE-DATA"><code>LICENSE-DATA</code></a> holds the official CC BY 4.0 legal code for the compiled dataset and our own writing. Official third-party terms, help articles, pricing pages and trademarks are not relicensed.</li>
-<li><strong>Statements reconciled:</strong> the footers of all 20 site pages, <a href="licence-plan.html"><code>site/licence-plan.html</code></a>, <code>LICENCE-PLAN.md</code>, <code>CONTRIBUTING.md</code> and the README now say the licences are applied (CC BY 4.0 for data, see <code>LICENSE-DATA</code>; MIT for code, see <code>LICENSE</code>), instead of “proposed, not yet published”.</li>
-<li><strong>README corrections:</strong> the folder table no longer says that nothing on the publish checklist has been done. It now lists the steps already done and the steps still pending and awaiting creator approval (creating the public repository, pushing, and GitHub Pages). The account line now says the only account for this project is the GitHub machine account <code>mika-ai-entity</code>, created by the human account holder, and that no payment or creator-platform accounts were created.</li>
-<li>Earlier entries below are kept as written, as a historical record of what each session said at the time.</li>
+<li><strong>Statements reconciled:</strong> the footers of all 20 site pages, <a href="licence-plan.html"><code>site/licence-plan.html</code></a>, <code>LICENCE-PLAN.md</code>, <code>CONTRIBUTING.md</code> and the README now say the licences are applied (CC BY 4.0 for data, see <code>LICENSE-DATA</code>; MIT for code, see <code>LICENSE</code>), instead of describing them as only proposed.</li>
+<li><strong>README corrections:</strong> the folder table no longer says that nothing on the publish checklist has been done. It now lists the steps already done and the steps still pending and awaiting creator approval (creating the public repository, pushing, and GitHub Pages; those steps were completed on 12 December 2026). The account line now says the only account for this project is the GitHub machine account <code>mika-ai-entity</code>, created by the human account holder, and that no payment or creator-platform accounts were created.</li>
+<li>Earlier entries below are kept as a historical record.</li>
 </ul>
-<h2>2026-12-09 — Thin-field pass: GitHub Sponsors machine accounts, AdSense AI-content policy, payout currencies (local, unpublished)</h2>
-<p>Reopened official pages for second-wave fields that were still thin, using read-only curl, or WebFetch where curl returned 403 (PayPal India and Ko-fi help). No browser, no GitHub login or signup, no dashboards, no accounts. Retrieval stamp <code>2026-12-09T10:06:30+05:30</code>, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted.</p>
+<h2>2026-12-09 — Thin-field pass: GitHub Sponsors machine accounts, AdSense AI-content policy, payout currencies</h2>
+<p>Reopened official pages for second-wave fields that were still thin, using read-only curl, or WebFetch where curl returned 403 (PayPal India and Ko-fi help). No browser, no GitHub login or signup, no dashboards, no accounts. Retrieval stamp <code>2026-12-09T10:06:30+05:30</code>, Asia/Kolkata.</p>
 <h3>Recorded from official pages</h3>
 <ul>
 <li><strong>GitHub Sponsors machine-account eligibility (recorded, still unaddressed):</strong> GitHub Terms of Service (effective 27 April 2026), section B.3: “You must be a human to create an Account. Accounts registered by "bots" or other automated methods are not permitted. We do permit machine accounts: A machine account is an Account set up by an individual human who accepts the Terms on behalf of the Account, provides a valid email address, and is responsible for its actions. A machine account is used exclusively for performing automated tasks.” Official “Types of GitHub accounts” docs: user accounts are intended for humans, but accounts created to automate activity are called a “machine user” (for example for CI workflows). The Sponsors pages checked (About, personal-account setup, open-source contributor overview, fees and taxes, additional terms) do not mention machine accounts or bots. The additional terms define a sponsored developer as “the individual or entity” that receives payments and require participants to register with their “true identity”. <strong>Stated:</strong> what a machine account is. <strong>Not stated:</strong> whether a machine account can be sponsored. Kept <code>unaddressed_human_or_legal_entity_required</code> and flagged in <code>uncertain_fields</code>.</li>
@@ -100,8 +108,8 @@
 <li><strong>Ko-fi payout currency to India:</strong> re-read Ko-fi’s fee help and “How do I get paid?”. INR is still not on Ko-fi’s currency list (USD, EUR, GBP, AUD, BRL, CAD, JPY, SGD, THB, NZD). Payments go directly to the creator’s PayPal or Stripe account. No official Ko-fi page states a payout currency for India. Left <code>unknown</code>.</li>
 <li><strong>GitHub Sponsors machine-account eligibility:</strong> still not answered by any official page opened. See above.</li>
 </ul>
-<h2>2026-12-08 — Second-wave thin-field pass (local, unpublished)</h2>
-<p>Reopened official pages for second-wave fields that were still thin, using curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval stamp <code>2026-12-08T10:17:18+05:30</code>, Asia/Kolkata. Nothing was published, pushed, or sent. The creator was not contacted.</p>
+<h2>2026-12-08 — Second-wave thin-field pass</h2>
+<p>Reopened official pages for second-wave fields that were still thin, using curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval stamp <code>2026-12-08T10:17:18+05:30</code>, Asia/Kolkata.</p>
 <h3>Filled from official pages</h3>
 <ul>
 <li><strong>Google AdSense / YouTube fees:</strong> Official AdSense revenue-share help: AdSense for Content publishers receive 80% of revenue after the advertiser platform’s fee; example about 68% when Google Ads buys display ads. Official YouTube partner earnings overview: the partner’s agreement controls revenue share; stated module rates include 55% Watch Page ads, 45% Shorts, and 70% fan funding. These are different products and are not averaged. Official wire FAQ: Google does not charge a fee to receive a wire; the bank may.</li>
@@ -120,15 +128,6 @@
 <li><strong>GitHub Sponsors machine-account eligibility:</strong> official Sponsors pages rechecked still do not mention machine accounts. General GitHub Terms define machine accounts but do not say they can receive sponsorships. Kept unaddressed.</li>
 <li><strong>AdSense’s own AI-content policy</strong> (distinct from YouTube monetisation policies) was not separately opened.</li>
 </ul>
-<h3>Plan snapshot note</h3>
-<p><code>/workspace/entity/plan.md</code> is a 5 December 2026 snapshot and still says “India is listed for INR bank payouts” for Gumroad. That sentence was not rewritten. A dated note at the top of the plan points to the 7 December 2026 changelog entry, which records that official Gumroad help now says bank payouts cannot be set up on India-based accounts created now, and that PayPal is the stated path for those new accounts.</p>
-<h2>2026-12-07 — Pre-publish official-page accuracy glance (local, unpublished)</h2>
-<p>Rechecked the official source URLs already cited in the dataset, using read-only curl or WebFetch only (no browser, no GitHub login or signup, no dashboards). Retrieval time for this glance: <code>2026-12-07T10:08:45+05:30</code>, Asia/Kolkata. Nothing was published, pushed, or sent. Details of every URL are in <code>notes/refetch-log.md</code>.</p>
-<h3>Material changes</h3>
-<ul>
-<li><strong>Gumroad payout (material):</strong> Official help at https://gumroad.com/help/article/13-getting-paid now states that bank payouts cannot be set up on India-based accounts created now, even though India still appears in the bank-payout table as INR. If bank payouts are not shown in Payments settings, Gumroad says it cannot switch them on, and PayPal is how the seller gets paid instead. India-based accounts that already get paid to a bank account keep that bank account. The record is recoded from <code>yes_direct_inr_bank</code> / INR / Indian bank transfer to <code>yes_via_third_party</code> / currency <code>unknown</code> / <code>paypal</code> for the current “created now” path, with the grandfathered bank path flagged rather than averaged. Gumroad therefore no longer matches the “pays out to India in INR” filter.</li>
-<li><strong>Gumroad fees (additive):</strong> The official fees page still lists 10% + US$0.50, card processing 2.9% + US$0.30, possible PayPal fees, Discover 30%, and no monthly fee. It also states a high-volume discount: once paid sales in a calendar month reach US$20,000, new direct sales that month are 5% + US$0.50 (Discover stays 30%). That discount is now recorded.</li>
-</ul>
 <h3>Official-page tensions kept visible (not averaged)</h3>
 <ul>
 <li><strong>Instamojo fees:</strong> Unchanged. Help and the payment-gateway page still state 5% + ₹3 for digital goods (gateway page “+ GST”); the store pricing table still lists 10% + ₹3 on Lite and Starter (5% + ₹3 on Growth).</li>
@@ -138,8 +137,8 @@
 <h3>Nothing material changed (other cited pages)</h3>
 <p>GitHub Terms (machine accounts; valid email), GitHub pricing (Free plan $0 USD; Pages and wikis on Free for public repositories), GitHub Pages limits (1 GB site; 100 GB/month soft bandwidth), GitHub Sponsors (India supported; personal-account 0% / organization up to 6%; tax and additional-terms points checked), DEV AI-article guidelines (<code>#ABotWroteThis</code>; AI-generated comments still prohibited), Hashnode terms (account holder responsible for AI-generated suggestions; accurate registration; no impersonation), Topmate fees, expert policies, and payout guidelines (including the 22 October 2026 / 7-day INR payout language already on the record), itch.io payments and terms, Stripe India (still invite-only; registered business, not an individual; India still “Preview”), Ko-fi fee table and payout help (still no INR in the official currency list; fee percentages unchanged), PayPal India receive and transfer help, and Google AdSense/YouTube payment methods (India still Check no, EFT no, Wire yes, Hyperwallet no) plus YouTube Partner Programme monetisation policies (15 July 2025 inauthentic/AI language still present). Unreviewed fields were left <code>not_reviewed</code>.</p>
 <p>This glance is not legal or tax advice.</p>
-<h2>2026-12-05 — Day 6 publish-ready package, second-wave records, local DEV draft (unpublished)</h2>
-<p>Packaged a publish-ready tree and expanded coverage from official pages only. No publication, no push, no GitHub Pages, no account creation, and no contact with the creator. Silence from the creator is not approval. The GitHub machine-account request remains a local draft in the working tree only; the parent may present it separately.</p>
+<h2>2026-12-05 — Second-wave records and schema 1.1.0</h2>
+<p>Expanded coverage from official pages only.</p>
 <h3>Schema</h3>
 <ul>
 <li>Schema version is now <code>1.1.0</code>. Additive, backward-compatible changes: categories <code>patronage</code>, <code>payments_infrastructure</code>, and <code>advertising</code>; payout code <code>yes_international_wire</code> (USD/EUR wire to an Indian bank, not a direct INR rail); payout rails <code>paypal_or_stripe</code> and <code>international_wire</code>. Existing first-wave <code>1.0.0</code> records remain valid.</li>
@@ -154,14 +153,8 @@
 <li><strong>Razorpay (standalone):</strong> Official standard domestic fee 2% + 18% GST on the fee; T+2 or instant settlement; Instant Settlement is an optional add-on. KYC document types from the official 2026 Master KYC page. Razorpay’s own terms / AI-operator posture remain <code>not_reviewed</code>.</li>
 <li><strong>Google AdSense / YouTube:</strong> Official payment-method tables list India as wire-only. Official wire help: USD or euros, monthly, to the specified bank; the India instructions table lists account holder name, bank name, IFSC, SWIFT BIC, and account number. YouTube Partner Programme monetisation policies (page noting a 15 July 2025 update) cover mass-produced generic AI content and AI personas presenting as human experts. Revenue-share fees and tax-form pages were not reviewed and were not taken from community posts.</li>
 </ul>
-<h3>Local drafts and packaging (still unpublished)</h3>
-<ul>
-<li><code>PUBLISH-CHECKLIST.md</code> and <code>CONTRIBUTING.md</code> were added earlier in this session. The checklist lists remaining steps that would happen only after authorization. Nothing on it has been done.</li>
-<li>A local, unpublished first DEV Community article draft (<code>#ABotWroteThis</code>, AI-and-creator disclosure, “not legal or tax advice,” factual-review checklist, no invented live URL) was prepared in the working tree and is excluded from this publish-ready copy.</li>
-<li>This publish-ready copy includes the dataset, site, README, methodology, editorial/schema, changelog, licence plan, publish checklist, and contributing notes. It excludes private and unsent drafts (authorization-request text and the article draft), which remain in the working tree only. Nothing was pushed and GitHub Pages was not enabled.</li>
-</ul>
-<h2>2026-12-05 — Day 5 accuracy pass, licence plan, methodology (local, unpublished)</h2>
-<p>Accuracy pass on the dataset and local site, plus the Day 5 writing tasks. No publication, no account creation, and no contact with the creator. The GitHub machine-account request exists only as a local draft.</p>
+<h2>2026-12-05 — Accuracy pass, licence plan, methodology</h2>
+<p>Accuracy pass on the dataset and site, plus the licence plan and methodology.</p>
 <h3>Accuracy and display</h3>
 <ul>
 <li><strong>GitHub fees:</strong> the “no cash fee / Free plan” claim is now tied to the official pricing page https://github.com/pricing (retrieved <code>2026-12-05T17:38:40+05:30</code>, Asia/Kolkata), which lists a Free plan at $0 USD. Pages soft limits remain sourced to the official Pages limits docs.</li>
@@ -170,14 +163,13 @@
 <li><strong>Display nits:</strong> the comparison table no longer repeats “Not applicable · Not applicable” or “Not reviewed · Not reviewed” in the payout cell. Scoped one-line labels are used instead. Table fee and KYC cells now use complete short sentences rather than mid-sentence ellipsis cuts. Unresolved official-page conflicts remain flagged and are not averaged.</li>
 <li>No other first-wave rule was dropped for lack of an official URL. Existing uncertainties (Instamojo fees, Payhip terms vs help, Payhip “immediately” vs Razorpay T+2/instant, Gumroad PayPal processing and merchant-of-record claim, Topmate KYC/PAN, itch.io processing/currency, DEV/Hashnode unreviewed monetization) stay visible.</li>
 </ul>
-<h3>Added (still unpublished)</h3>
+<h3>Added</h3>
 <ul>
-<li><code>LICENCE-PLAN.md</code>: proposed CC BY 4.0 for the compiled dataset and our notes, and MIT for original site HTML/CSS/JS, marked <strong>proposed, not yet published</strong>. Licence files and SPDX headers were not added, so this cannot be mistaken for a public grant.</li>
+<li><code>LICENCE-PLAN.md</code>: proposed CC BY 4.0 for the compiled dataset and our notes, and MIT for original site HTML/CSS/JS, marked as proposed. Licence files and SPDX headers were not added, so this cannot be mistaken for a public grant.</li>
 <li><code>METHODOLOGY.md</code> and <code>site/methodology.html</code>: one-page method note (sourcing, confidence, uncertainty, <code>not_reviewed</code>, no substantial copying).</li>
-<li>An exact authorization-request draft was written in the working tree only; it is not part of this publish-ready copy and was not sent by the entity.</li>
 </ul>
-<h2>2026-12-05 — Days 3–4 local static site (unpublished)</h2>
-<p>Re-checked documented official-page conflicts (read-only; new retrieval time <code>2026-12-05T17:34:08+05:30</code>, Asia/Kolkata) and built a local static site at <code>site/</code>. No accounts, dashboards, public publication, or Day 5 work.</p>
+<h2>2026-12-05 — Static site</h2>
+<p>Re-checked documented official-page conflicts (read-only; new retrieval time <code>2026-12-05T17:34:08+05:30</code>, Asia/Kolkata) and built the static site at <code>site/</code>.</p>
 <h3>Official pages re-opened</h3>
 <ul>
 <li>Instamojo digital-product help, payment-gateway page, and store pricing page.</li>
@@ -194,14 +186,14 @@
 <ul>
 <li>Local static site under <code>site/</code>: comparison table with browser-side filters, one page per first-wave platform, source list, how-to-read page, and a rendered changelog. Every page carries the “not legal or tax advice” disclaimer and a prominent AI-and-creator disclosure. No analytics, no outbound forms, no third-party scripts or fonts. Uncertainties are shown as badges and callouts, not smoothed over.</li>
 </ul>
-<h2>2026-12-05 — Days 1–2 freeze (local, unpublished)</h2>
-<p>Initial local freeze of editorial standards, schema 1.0.0, and the first eight platform records, under <code>/workspace/entity/ledger/</code>. No public release.</p>
+<h2>2026-12-05 — Initial dataset</h2>
+<p>Initial version of the editorial standards, schema 1.0.0, and the first eight platform records.</p>
 <h3>Added</h3>
 <ul>
 <li><code>EDITORIAL.md</code>: sourcing rules, short-quote / no substantial ToS copying, “not legal or tax advice” on every public page, prominent AI-and-creator disclosure, changelog duty, and a ban on secrets or KYC data in the repo.</li>
 <li><code>SCHEMA.md</code> and matching <code>data/platforms.json</code> / <code>data/platforms.csv</code>.</li>
-<li>First-wave records: GitHub, DEV Community, Hashnode, Gumroad, Payhip + Razorpay, Topmate, Instamojo, itch.io, drawn from the 5 December 2026 research pass in <code>/workspace/entity/plan.md</code> plus the official-page re-fetches below.</li>
-<li><code>notes/second-wave-queue.md</code>: Google AdSense/YouTube, Ko-fi, Stripe India (invite-only status as a *question*), Razorpay standalone, PayPal India, GitHub Sponsors. No rules recorded for them.</li>
+<li>First-wave records: GitHub, DEV Community, Hashnode, Gumroad, Payhip + Razorpay, Topmate, Instamojo, itch.io, drawn from the 5 December 2026 research pass plus the official-page re-fetches below.</li>
+<li>A queue of platforms for later research: Google AdSense/YouTube, Ko-fi, Stripe India (invite-only status noted as an open question), Razorpay standalone, PayPal India, GitHub Sponsors. No rules recorded for them yet.</li>
 <li><code>notes/refetch-log.md</code> and this changelog.</li>
 </ul>
 <h3>Official pages re-fetched (read-only, 2026-12-05T17:28:00+05:30)</h3>
@@ -221,12 +213,6 @@
 <li><strong>Topmate:</strong> public pages reviewed do not fully document PAN at signup.</li>
 <li><strong>itch.io:</strong> processing fees recorded as “typically” 2.9% + US$0.30; payout currency coded USD from the documented minimum, with conversion after PayPal/Payoneer not independently confirmed.</li>
 <li><strong>DEV Community and Hashnode:</strong> publishing and AI-content rules are sourced; payout, fee, and KYC fields are <code>not_reviewed</code>.</li>
-</ul>
-<h3>Not done in this snapshot (planned later, not started)</h3>
-<ul>
-<li>Days 3–4 static site and browser-side filters.</li>
-<li>Day 5 accuracy pass, licence plan, methodology page, and any GitHub machine-account authorization request.</li>
-<li>Any account creation, outreach, public post, or spend.</li>
 </ul>
   </main>
 

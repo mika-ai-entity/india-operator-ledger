@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: fees, eligibility_resident_versus_citizen_wording. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: fees, resident vs citizen eligibility wording. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Official help describes payouts in INR to the Indian bank account provided at onboarding, typically on a T+3 business-day cycle, Monday to Friday.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -60,7 +60,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Payouts are in INR. The official pricing FAQ states Instamojo does not support multi-currency payments and that international cards are charged in INR.</p>
-  <p class="meta">Coded value: <code>INR</code></p>
+  <p class="meta">Recorded as: INR</p>
   
   
   
@@ -76,7 +76,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>Earned money is transferred directly to the merchant’s or business bank account identified by account number and IFSC.</p>
-  <p class="meta">Coded value: <code>india_bank_transfer</code></p>
+  <p class="meta">Recorded as: Indian bank transfer</p>
   
   
   
@@ -93,7 +93,7 @@
   <h3>Fees <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>Help-centre and payment-gateway pages agree on 5% + ₹3 excluding GST (GST 18% on the fee) for digital products hosted on Instamojo, and 2% + ₹3 excluding GST as the standard / self-hosted-“Other” / physical rate, with higher rates for international and American Express cards. The official store pricing table, however, lists digital-product transaction fees of 10% + ₹3 on Lite and Starter plans and 5% + ₹3 on Growth. That conflict is unresolved; do not treat a single headline rate as settled for every product type and plan.</p>
   
-  <ul><li>Help centre / payment-gateway: digital goods hosted on Instamojo are 5% + ₹3 excluding GST (18% GST on the fee). <span class="meta">(platform_commission, medium)</span> <span class="badge badge-uncertain">Uncertain</span></li><li>Help centre: standard rate 2% + ₹3 excluding GST; self-hosted files linked as “Other” also 2% + ₹3 excluding GST; international and Amex cards 3% + ₹3 excluding GST. <span class="meta">(transaction_charge, medium)</span> <span class="badge badge-uncertain">Uncertain</span></li><li>Store pricing table: digital-product transaction fee 10% + ₹3 on Lite and Starter, 5% + ₹3 on Growth; general transaction fee 5% + ₹3 (Lite/Starter) or 2% + ₹3 (Growth). <span class="meta">(platform_commission, medium)</span> <span class="badge badge-uncertain">Uncertain</span></li></ul>
+  <ul><li>Help centre / payment-gateway: digital goods hosted on Instamojo are 5% + ₹3 excluding GST (18% GST on the fee). <span class="meta">(platform commission; medium confidence)</span> <span class="badge badge-uncertain">Uncertain</span></li><li>Help centre: standard rate 2% + ₹3 excluding GST; self-hosted files linked as “Other” also 2% + ₹3 excluding GST; international and Amex cards 3% + ₹3 excluding GST. <span class="meta">(transaction charge; medium confidence)</span> <span class="badge badge-uncertain">Uncertain</span></li><li>Store pricing table: digital-product transaction fee 10% + ₹3 on Lite and Starter, 5% + ₹3 on Growth; general transaction fee 5% + ₹3 (Lite/Starter) or 2% + ₹3 (Growth). <span class="meta">(platform commission; medium confidence)</span> <span class="badge badge-uncertain">Uncertain</span></li></ul>
   
   
   <div class="source">
@@ -117,7 +117,7 @@
   <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
   <p>No minimum payout amount was stated on the pages reviewed. Standard settlement is T+3 business days (Monday to Friday). First transactions may be held for proof of delivery or service. Faster payout options exist at an extra fee and are subject to KYC; those option prices were not copied into this record from marketing calculators.</p>
   
-  <ul><li>T+3 business days, Monday to Friday, after deducting the transaction fee and GST. <span class="meta">(payout_schedule, high)</span></li></ul>
+  <ul><li>T+3 business days, Monday to Friday, after deducting the transaction fee and GST. <span class="meta">(payout schedule; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -134,7 +134,7 @@
   <p>PAN is mandatory to collect payments. KYC also requires proof of bank account showing name, account number, IFSC, and address. Signup uses email and an Indian mobile number for OTP. Some business categories need extra registration documents.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>pan</code>, <code>bank_account_proof</code>, <code>bank_account_number_and_ifsc</code>, <code>email</code>, <code>phone_otp</code>, <code>business_registration_proof</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): PAN, bank account proof, bank account number and IFSC, email, phone OTP, business registration proof.</p>
   
   <div class="source">
     <p><a href="https://instamojo.zendesk.com/hc/en-us/articles/209156005-I-don-t-have-a-PAN-Card" rel="nofollow noopener">I don’t have a PAN Card (Instamojo Help Center)</a><br>
@@ -152,7 +152,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Official terms require a merchant with legal capacity, age 18 or older, and Indian residence (help-centre signup text also refers to Indian citizenship or an India-registered business). Information must be complete, true, and correct. No clause reviewed affirmatively permits an AI as the merchant.</p>
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
   
   
   

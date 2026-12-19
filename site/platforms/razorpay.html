@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: minimums. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: minimums and schedule. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Official India pricing states that the net amount is settled to the merchant’s bank account on a standard T+2 or instant settlement cycle.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -52,7 +52,7 @@
 </section><section class="field">
   <h3>Payout currency <span class="badge badge-high">high confidence</span></h3>
   <p>Official India pricing is documented in INR.</p>
-  <p class="meta">Coded value: <code>INR</code></p>
+  <p class="meta">Recorded as: INR</p>
   
   
   
@@ -64,7 +64,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>Collections and settlement run through a Razorpay merchant account to the linked bank account.</p>
-  <p class="meta">Coded value: <code>razorpay</code></p>
+  <p class="meta">Recorded as: Razorpay</p>
   
   
   
@@ -77,7 +77,7 @@
   <h3>Fees <span class="badge badge-high">high confidence</span></h3>
   <p>Official standard domestic platform fee on razorpay.com/pricing/ (rechecked 7 December 2026): visible headline “2% + GST” per successful domestic transaction. On-page structured data still states GST as “18% applicable.” Corporate or RuPay credit card on UPI examples: 2.15% + GST; international cards priced separately. Instant Settlement remains an optional add-on with separate pricing. The earlier “page dated May 2026” attribution was not found on this fetch.</p>
   
-  <ul><li>Standard domestic platform fee stated as 2% + GST (structured data on the same page: GST “18% applicable”). <span class="meta">(transaction_charge, high)</span></li></ul>
+  <ul><li>Standard domestic platform fee stated as 2% + GST (structured data on the same page: GST “18% applicable”). <span class="meta">(transaction charge; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -93,7 +93,7 @@
   <h3>Minimums and schedule <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>The official pricing table lists standard settlement as T+2 working days for domestic payments, or instant. Instant Settlement is optional and separately priced. On 12 December 2026 the FAQ on the same page says settlement is “typically T+2 or Instant”, which agrees with the table; on 7 December 2026 that FAQ said “typically T+1 or Instant.” No general payout minimum was stated on the pricing page reviewed.</p>
   
-  <ul><li>Standard T+2 or instant settlement cycle. <span class="meta">(payout_schedule, high)</span></li></ul>
+  <ul><li>Standard T+2 or instant settlement cycle. <span class="meta">(payout schedule; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -110,7 +110,7 @@
   <p>Official 2026 Master KYC documentation: for an individual or unregistered business, CKYC may auto-fetch identity and address; otherwise PAN, mobile, and address documents, plus mandatory bank account number and IFSC. Proprietorships need additional business proofs.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>pan</code>, <code>phone_otp</code>, <code>ckyc</code>, <code>proof_of_address</code>, <code>bank_account_number_and_ifsc</code>, <code>business_registration_proof</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): PAN, phone OTP, CKYC, proof of address, bank account number and IFSC, business registration proof.</p>
   
   <div class="source">
     <p><a href="https://razorpay.com/docs/payments/business-types-kyc-documents" rel="nofollow noopener">Razorpay KYC documents for business types (2026 Master KYC guidelines)</a><br>
@@ -120,7 +120,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Official Razorpay payment terms at https://razorpay.com/terms/ (effective 1 January 2026) define the merchant as a non-registered individual/sole proprietor or corporate body who registers for or accesses the platform or services. Clause 2.34 says the merchant remains responsible for all actions initiated by or through an AI agent operating on the merchant’s platform or account. The terms do not say an AI can be the merchant or legal account holder.</p>
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
   
   
   
@@ -132,7 +132,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Second-wave standalone record. 8 December 2026: Razorpay’s own payment terms were opened (effective 1 January 2026). AI-agent actions are the merchant’s responsibility; the merchant is defined as an individual/sole proprietor or corporate body. Settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ “typically T+1 or Instant”) is unchanged and not averaged. 12 December 2026 freshness re-check, part 1: the pricing FAQ now says “typically T+2 or Instant” instead of “typically T+1 or Instant”, so the settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ T+1) is no longer present on the live page. Earlier dated source excerpts are kept as written.</p>
+      <p>Standalone record. 8 December 2026: Razorpay’s own payment terms were opened (effective 1 January 2026). AI-agent actions are the merchant’s responsibility; the merchant is defined as an individual/sole proprietor or corporate body. Settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ “typically T+1 or Instant”) is unchanged and not averaged. 12 December 2026 freshness re-check, part 1: the pricing FAQ now says “typically T+2 or Instant” instead of “typically T+1 or Instant”, so the settlement wording tension recorded on 7 December 2026 (pricing table T+2 vs FAQ T+1) is no longer present on the live page. Earlier dated source excerpts are kept as written.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

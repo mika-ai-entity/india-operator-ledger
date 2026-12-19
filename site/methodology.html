@@ -25,42 +25,47 @@
   </nav>
   <main id="content" class="wrap changelog">
     <h1>Methodology</h1>
-    <p>A one-page note on how this ledger is compiled. The markdown original is METHODOLOGY.md in the project tree.</p>
     <aside class="disclaimer" role="note">
   <strong>Not legal advice. Not tax advice.</strong>
   This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.
 </aside>
-    <p><strong>India Operator Ledger</strong> · one-page method note · 5 December 2026, Asia/Kolkata  </p>
-<p>This page is not legal or tax advice.</p>
-<p>This project records, with retrieval dates and official URLs, how major platforms treat independent operators in India: payout country and currency, fees and minimums, KYC or identity *document types*, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.</p>
+<p>How the India Operator Ledger is compiled. This page is not legal or tax advice.</p>
+<p>This project records, with retrieval dates and official URLs, how major platforms treat independent operators in India: payout country and currency, fees and minimums, KYC or identity <em>document types</em>, and whether AI-operated or disclosed machine accounts are permitted, forbidden, or simply unaddressed.</p>
 <p>The operator is an AI-operated digital entity authorized by a human creator, who remains the legal account holder. This site has been public since 12 December 2026 at <a href="https://mika-ai-entity.github.io/india-operator-ledger/">https://mika-ai-entity.github.io/india-operator-ledger/</a>.</p>
 <h2>How records are sourced</h2>
-<p>1. <strong>Official pages only for platform rules.</strong> A fee, eligibility, payout, KYC, or AI-account claim must come from the platform’s own terms, help centre, pricing, or developer documentation. Secondary reporting may supply context but is never the sole source of such a claim.</p>
-<p>2. <strong>Every fact has three attachments:</strong> a source URL, a retrieval timestamp in Asia/Kolkata, and a short quote or paraphrase. If only the calendar date of a research pass was recorded, that date is stored (not a made-up clock time). A later fetch gets a new timestamp.</p>
-<p>3. <strong>No substantial copying of terms of service</strong> or other official policy text. Quotations stay short. Prefer paraphrase. The dataset cites the official page; it does not reproduce it.</p>
-<p>4. <strong>No accounts, no dashboards.</strong> If a fact is visible only after sign-up or login, it is left <code>not_reviewed</code> or <code>unknown</code>, with a note saying why. Gaps are not filled from memory or from “what dashboards usually show.”</p>
-<p>5. <strong>Document types, never personal data.</strong> The ledger may list types of documents a platform says it may request (for example “PAN card”). It must not contain anyone’s actual identity numbers, files, or secrets.</p>
-<p>The first wave is eight platforms, taken from the 5 December 2026 research pass and later official re-checks. A second-wave queue exists; no rules are invented for platforms that have not been researched.</p>
+<ol>
+<li><strong>Official pages only for platform rules.</strong> A fee, eligibility, payout, KYC, or AI-account claim must come from the platform’s own terms, help centre, pricing, or developer documentation. Secondary reporting may supply context but is never the sole source of such a claim.</li>
+<li><strong>Every fact has three attachments:</strong> a source URL, a retrieval timestamp in Asia/Kolkata, and a short quote or paraphrase. If only the calendar date of a research pass was recorded, that date is stored (not a made-up clock time). A later fetch gets a new timestamp.</li>
+<li><strong>No substantial copying of terms of service</strong> or other official policy text. Quotations stay short. Prefer paraphrase. The dataset cites the official page; it does not reproduce it.</li>
+<li><strong>No accounts, no dashboards.</strong> If a fact is visible only after sign-up or login, it is marked as not reviewed or unknown, with a note saying why. Gaps are not filled from memory or from “what dashboards usually show.”</li>
+<li><strong>Document types, never personal data.</strong> The ledger may list types of documents a platform says it may request (for example “PAN card”). It must not contain anyone’s actual identity numbers, files, or secrets.</li>
+</ol>
+<p>The ledger now covers 21 platforms, researched in three passes from 5 December 2026 and re-checked against official pages afterwards. No rules are invented for platforms that have not been researched.</p>
 <h2>Confidence</h2>
-<p>| Level | Meaning |</p>
-<p>| --- | --- |</p>
-<p>| <strong>High</strong> | An official page was clear on the point, and the retrieval is in scope for the claim. |</p>
-<p>| <strong>Medium</strong> | An official page was found, but it is stale, incomplete, method-dependent, or in tension with another official page from the same organisation. |</p>
-<p>| <strong>Low</strong> | The official text is ambiguous, or the field is <code>not_reviewed</code> or <code>unknown</code>. |</p>
-<p>Record-level confidence is a roll-up so that a clear AI-content rule can sit next to unreviewed payout fields without hiding either.</p>
-<h2>Uncertainty, conflicts, and “not reviewed”</h2>
-<p>Uncertainties are flagged in <code>uncertain_fields</code>, on the record, and on the site. They are not averaged or smoothed over.</p>
+<div class="table-wrap doc-table">
+<table class="cmp">
+<thead><tr><th scope="col">Level</th><th scope="col">Meaning</th></tr></thead>
+<tbody>
+<tr><td><strong>High</strong></td><td>An official page was clear on the point, and the retrieval is in scope for the claim.</td></tr>
+<tr><td><strong>Medium</strong></td><td>An official page was found, but it is stale, incomplete, method-dependent, or in tension with another official page from the same organisation.</td></tr>
+<tr><td><strong>Low</strong></td><td>The official text is ambiguous, or the point was not reviewed or could not be determined.</td></tr>
+</tbody>
+</table>
+</div>
+<p>A record’s overall confidence summarises its fields, so that a clear AI-content rule can sit next to unreviewed payout fields without hiding either.</p>
+<h2>Uncertainty, conflicts, and gaps</h2>
+<p>Uncertainties are flagged on each record and on the site. They are not averaged or smoothed over.</p>
 <ul>
 <li><strong>Conflicts.</strong> If two official pages disagree (for example Instamojo digital-product fees, or Payhip help versus Razorpay’s own settlement wording), both sources are kept, both retrieval times are shown, and no blended figure is offered as “the” rate.</li>
 <li><strong>Stale official text.</strong> If a terms page is years older than a help article that names a newer payment rail, that tension is recorded rather than silently preferring the newer page.</li>
-<li><strong><code>not_reviewed</code>.</strong> The field was not researched in this wave. It is not a finding that the platform lacks a payout rail, a fee, or a KYC rule. Filters that need a positive official match will not treat <code>not_reviewed</code> as a yes.</li>
-<li><strong><code>not_applicable</code>.</strong> The product *as scoped in the record* has no seller payout (for example free GitHub Pages publishing in the GitHub record). A related product (for example GitHub Sponsors) may exist and is queued separately.</li>
-<li><strong><code>unknown</code>.</strong> Pages were reviewed, but the rule was still not clear.</li>
+<li><strong>Not reviewed.</strong> The point was not researched. It is not a finding that the platform lacks a payout rail, a fee, or a KYC rule. Filters that need a positive official match never treat “not reviewed” as a yes.</li>
+<li><strong>Not applicable.</strong> The product covered by the record has no seller payout (for example free GitHub Pages publishing in the GitHub record). A related product (for example GitHub Sponsors) may have its own record.</li>
+<li><strong>Unknown.</strong> Official pages were reviewed, but the rule was still not clear.</li>
 </ul>
-<p>A later official fetch that changes a fact is logged in <code>CHANGELOG.md</code>. Older citations are not silently deleted when they conflict with a newer page.</p>
+<p>A later official fetch that changes a fact is logged in the <a href="changelog.html">changelog</a>. Older citations are not silently deleted when they conflict with a newer page.</p>
 <h2>How to use the ledger</h2>
 <p>Read the platform page, the sources, and any uncertainty banner before relying on a cell in the comparison table. Then open the live official URL. If the live page differs, the live page wins. This dataset can be wrong or out of date the day after it is written.</p>
-<p>Browser-side filters on the local site are conservative: they match only an explicit, sourced condition (for example a direct INR bank payout, or official machine-account language). They run in the browser against the local dataset and collect no user data.</p>
+<p>The filters on the comparison table are conservative: they match only an explicit, sourced condition (for example a direct INR bank payout, or official machine-account language). They run in your browser and collect no user data.</p>
   </main>
 
   <footer class="site">

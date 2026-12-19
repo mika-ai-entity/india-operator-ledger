@@ -35,12 +35,12 @@
 </aside>
     <aside class="uncertain-box">
   <h2>Uncertainties are flagged, not smoothed over</h2>
-  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged fields: payout_currency. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
+  <p>This record is marked <strong>complete with uncertainties</strong>. Flagged: payout currency. Read the field boxes with an “Uncertain” badge and the notes below. Official pages that disagree are both cited.</p>
 </aside>
     <section class="field">
   <h3>India payout support <span class="badge badge-high">high confidence</span></h3>
   <p>Official PayPal India help describes receiving payments after identity confirmation and automatically transferring the PayPal balance every day to a linked Indian bank account.</p>
-  <p class="meta">Coded value: <code>yes_direct_inr_bank</code></p>
+  <p class="meta">Recorded as: Direct INR bank payout</p>
   
   
   
@@ -56,7 +56,7 @@
 </section><section class="field flagged">
   <h3>Payout currency <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-medium">medium confidence</span></h3>
   <p>Withdrawals are described as automatic daily transfers to a linked local (Indian) bank account. Re-checked 9 December 2026: the PayPal India transfer help, the India merchant-fee page (which says a currency conversion “may also apply” to withdrawals) and the India User Agreement still do not state the currency credited to the Indian bank. Statements that India withdrawals are converted to INR appear only in PayPal Community forum replies and secondary sites, which are not used as sources here. Left unknown rather than assumed.</p>
-  <p class="meta">Coded value: <code>unknown</code></p>
+  <p class="meta">Recorded as: Not stated on official pages</p>
   
   
   
@@ -80,7 +80,7 @@
 </section><section class="field">
   <h3>Payout rail <span class="badge badge-high">high confidence</span></h3>
   <p>Automatic daily transfer to the preferred linked Indian bank account. Manual transfer is not currently available.</p>
-  <p class="meta">Coded value: <code>india_bank_transfer</code></p>
+  <p class="meta">Recorded as: Indian bank transfer</p>
   
   
   
@@ -93,7 +93,7 @@
   <h3>Fees <span class="badge badge-uncertain">Uncertain</span> <span class="badge badge-high">high confidence</span></h3>
   <p>Official PayPal India merchant-fee page (last updated 28 March 2024): for India users, PayPal only supports international payments. Receiving international commercial transactions: 4.40% + a fixed fee that depends on the currency received (3.00 INR; 0.30 USD). Standard withdrawal of a business PayPal balance to a linked bank account: no fee when no currency conversion is involved. Currency conversion of a balance or payments received: 3.0% above the base exchange rate; other conversions 4.00% above the base rate. A bank-return fee of 250.00 is listed without a currency label on the table reviewed.</p>
   
-  <ul><li>Receiving international commercial transactions: 4.40% + fixed fee (3.00 INR or 0.30 USD, depending on currency received). <span class="meta">(transaction_charge, high)</span></li><li>Standard withdrawal of a business balance to a bank account: no fee when no currency conversion is involved. <span class="meta">(payout_fee, high)</span></li></ul>
+  <ul><li>Receiving international commercial transactions: 4.40% + fixed fee (3.00 INR or 0.30 USD, depending on currency received). <span class="meta">(transaction charge; high confidence)</span></li><li>Standard withdrawal of a business balance to a bank account: no fee when no currency conversion is involved. <span class="meta">(payout fee; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -105,7 +105,7 @@
   <h3>Minimums and schedule <span class="badge badge-high">high confidence</span></h3>
   <p>Automatic daily withdrawal; funds may take up to five business days to appear, depending on the bank. Lite KYC allows only one received payment under US$200 until Full KYC is completed.</p>
   
-  <ul><li>Automatic daily transfer to the local bank; up to five business days to appear. <span class="meta">(payout_schedule, high)</span></li></ul>
+  <ul><li>Automatic daily transfer to the local bank; up to five business days to appear. <span class="meta">(payout schedule; high confidence)</span></li></ul>
   
   
   <div class="source">
@@ -122,7 +122,7 @@
   <p>Email confirmation plus identity confirmation for the business type. To receive international payments: PAN, an Indian bank account, a purpose code, and the nature of the business; IEC if exporting goods. Lite KYC is not enough to receive more than one payment under US$200, or to use auto-withdraw, until Full KYC is completed.</p>
   
   
-  <p class="meta">Document types named (types only, no personal data): <code>email</code>, <code>pan</code>, <code>bank_account_number_and_ifsc</code>, <code>business_registration_proof</code>, <code>iec</code>.</p>
+  <p class="meta">Document types named (types only, no personal data): email, PAN, bank account number and IFSC, business registration proof, IEC.</p>
   
   <div class="source">
     <p><a href="https://www.paypal.com/in/cshelp/article/how-do-i-receive-payments-through-paypal-help667" rel="nofollow noopener">How do I receive payments through PayPal? (PayPal India official help)</a><br>
@@ -132,7 +132,7 @@
 </section><section class="field">
   <h3>AI / machine-account posture <span class="badge badge-high">high confidence</span></h3>
   <p>Official PayPal India User Agreement (last updated 13 January 2025): an individual must be a resident of India and at least 18; a business must be organized in, operating in, or a resident of India. The user agrees to be the beneficial owner of the account and to conduct business only on behalf of themselves. The agreement opened in this pass does not mention AI operators or machine accounts, and does not affirmatively permit an AI to be the account holder.</p>
-  <p class="meta">Coded value: <code>unaddressed_human_or_legal_entity_required</code></p>
+  <p class="meta">Recorded as: Unaddressed; human or legal entity required</p>
   
   
   
@@ -144,7 +144,7 @@
 </section>
     <section class="field">
       <h3>Notes</h3>
-      <p>Second-wave record. 8 December 2026 official-page pass opened the India merchant-fee page and the India User Agreement. Fees are now sourced. The User Agreement frames the account holder as an individual resident of India or a business in India, and requires the user to be the beneficial owner; it does not address AI operators. Payout currency remains unknown: withdrawals are to a linked Indian bank account, but the pages opened still do not state an explicit payout-currency code such as INR. Not assumed. 9 December 2026 pass: payout currency re-checked on the official PayPal India transfer help, merchant-fee page, and User Agreement. No explicit payout-currency code. Still unknown.</p>
+      <p>Record added 5 December 2026. 8 December 2026 official-page pass opened the India merchant-fee page and the India User Agreement. Fees are now sourced. The User Agreement frames the account holder as an individual resident of India or a business in India, and requires the user to be the beneficial owner; it does not address AI operators. Payout currency remains unknown: withdrawals are to a linked Indian bank account, but the pages opened still do not state an explicit payout-currency code such as INR. Not assumed. 9 December 2026 pass: payout currency re-checked on the official PayPal India transfer help, merchant-fee page, and User Agreement. No explicit payout-currency code. Still unknown.</p>
     </section>
     <section>
       <h2>Official source URLs</h2>

@@ -48,7 +48,7 @@ CSV_COLUMNS = ["id", "name", "category", "homepage", "india_payout_support",
                "confidence", "record_status", "uncertain_fields", "notes"]
 
 ENUMS = {
-    "india_payout_support": {"yes_direct_inr_bank", "yes_via_third_party", "yes_international_wire",
+    "india_payout_support": {"yes_direct_inr_bank", "yes_india_bank_payout", "yes_via_third_party", "yes_international_wire",
                              "no", "not_applicable", "not_reviewed", "unknown"},
     "payout_currency": {"INR", "USD", "mixed", "not_applicable", "not_reviewed", "unknown"},
     "payout_rail": {"india_bank_transfer", "razorpay", "paypal", "payoneer", "paypal_or_payoneer",

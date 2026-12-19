@@ -4,6 +4,14 @@ All notable snapshots, corrections, and material clarifications for the India Op
 
 This changelog is not legal or tax advice.
 
+## 2026-12-19 — Site corrections: table rendering, licence status, GitHub Sponsors payout label, plainer wording
+
+- **Tables:** the confidence table on the Methodology page and the licence table on the Licence plan page were shown as raw Markdown text. Both now render as proper tables. These two pages are now generated from `METHODOLOGY.md` and `LICENCE-PLAN.md` by `scripts/render_doc_pages.py`.
+- **Licence status:** `LICENCE-PLAN.md` and the Licence plan page no longer carry outdated pre-publication status wording; they state that the repository and site have been public since 12 December 2026.
+- **GitHub Sponsors payout label (material):** GitHub Sponsors was labelled “Direct INR bank payout” although its recorded payout currency is USD. GitHub’s Sponsors additional terms say currency references are in USD and that GitHub may convert USD to the local currency of the recipient’s address. India payout support changes from `yes_direct_inr_bank` to the new value `yes_india_bank_payout` (“Indian bank payout; currency not confirmed as INR”). `SCHEMA.md` documents the new value.
+- **Plainer wording:** raw dataset codes shown to visitors are now plain-language labels, and internal research-pass and pre-publication notes were removed from public pages.
+- **Checks:** `scripts/check_site.py` runs in CI and fails on raw Markdown tables, stale pre-publication wording, or contradictory direct-INR payout labels.
+
 ## 2026-12-19 — Live payout fee calculator, kit page layout, sitemap and page metadata
 
 - **Live Payout Fee & Net-Receipt Calculator:** `site/export-reconciliation-kit.html` now opens with a browser-side calculator (`site/kit-calculator.js`, vanilla JavaScript, no network requests or storage) for invoice amount (USD), invoices per month, an illustrative USD→INR rate, and international vs domestic payment. It estimates monthly cost, net USD, net INR, effective cost % and provider role for Paddle, Dodo Payments, Polar, Cashfree and Skydo, and highlights the lowest estimated cost. The formulas are the same as the kit workbook’s Provider Fee Calculator; with the default inputs (USD 1,000 × 4, international, 80 INR/USD) the results match the LibreOffice workbook to the cent. Invoice amounts stay in USD because the published fixed fees are USD-denominated. Without JavaScript the worked-example table stays visible.

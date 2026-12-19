@@ -2108,8 +2108,8 @@
       "category": "patronage",
       "provider_category": "patronage_platform",
       "india_payout_support": {
-        "code": "yes_direct_inr_bank",
-        "summary": "India is an official supported region for receiving GitHub Sponsors funds. Bank payouts require that the region of residence and the region of the bank account match, and are set up through Stripe Connect (a fiscal host is an alternative chosen at sign-up).",
+        "code": "yes_india_bank_payout",
+        "summary": "India is an official supported region for receiving GitHub Sponsors funds. Bank payouts require that the region of residence and the region of the bank account match, and are set up through Stripe Connect (a fiscal host is an alternative chosen at sign-up). GitHub’s official pages reviewed do not state the currency credited to an Indian bank account: the Sponsors additional terms say currency references are in USD and that GitHub may convert USD to the local currency of the recipient’s address. This is therefore recorded as an Indian bank payout whose currency is not confirmed as INR, not as a direct INR bank payout.",
         "confidence": "high",
         "uncertain": false,
         "sources": [
