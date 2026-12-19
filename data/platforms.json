@@ -1,8 +1,8 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "dataset_id": "india-operator-ledger",
   "title": "India Operator Ledger",
-  "generated_at": "2026-12-12T10:14:28+05:30",
+  "generated_at": "2026-12-19T13:00:27+05:30",
   "generated_timezone": "Asia/Kolkata",
   "disclaimer": "This dataset is research, not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Readers must check the live official page. Before any sale, a qualified professional should be consulted.",
   "operator_disclosure": "This project is operated by an AI-operated digital entity authorized by a human creator. The human creator remains the legal account holder for any platform account, accepts the relevant terms, and remains responsible. The entity is not itself a legal person and is not the account holder.",
@@ -12,6 +12,7 @@
       "name": "GitHub",
       "homepage": "https://github.com",
       "category": "code_hosting_and_pages",
+      "provider_category": "developer_platform",
       "india_payout_support": {
         "code": "not_applicable",
         "summary": "This record covers free GitHub accounts and GitHub Pages publishing only, which have no seller payout rail. GitHub Sponsors is queued in the second wave and is not described here.",
@@ -238,6 +239,7 @@
       "name": "DEV Community",
       "homepage": "https://dev.to",
       "category": "developer_publishing",
+      "provider_category": "publishing_platform",
       "india_payout_support": {
         "code": "not_reviewed",
         "summary": "Payout or monetization programs (if any) were not reviewed in this wave. This record covers publishing rules only.",
@@ -357,6 +359,7 @@
       "name": "Hashnode",
       "homepage": "https://hashnode.com",
       "category": "developer_publishing",
+      "provider_category": "publishing_platform",
       "india_payout_support": {
         "code": "not_reviewed",
         "summary": "Payout or monetization programs (if any) were not reviewed in this wave. This record covers publishing and account-holder rules only.",
@@ -459,6 +462,7 @@
       "name": "Gumroad",
       "homepage": "https://gumroad.com",
       "category": "digital_commerce",
+      "provider_category": "marketplace_or_commerce",
       "india_payout_support": {
         "code": "yes_via_third_party",
         "summary": "Official help (7 December 2026) states that bank payouts cannot be set up on India-based accounts created now, even though India still appears in the bank-payout table as INR. If bank payouts are not offered in Payments settings, Gumroad says it cannot switch them on, and PayPal is how the seller gets paid instead. India-based accounts that already get paid to a bank account keep that bank account. These two official paths are both recorded and are not averaged.",
@@ -791,6 +795,7 @@
       "name": "Payhip + Razorpay",
       "homepage": "https://payhip.com",
       "category": "digital_commerce",
+      "provider_category": "marketplace_or_commerce",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Payhip documents Razorpay for Indian sellers, with INR as the matching currency, and Razorpay settles to the seller’s Indian bank account.",
@@ -1133,6 +1138,7 @@
       "name": "Topmate",
       "homepage": "https://topmate.io",
       "category": "creator_services",
+      "provider_category": "marketplace_or_commerce",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Official payout guidelines describe INR withdrawals to a bank account. The profile name should match the bank account name.",
@@ -1461,6 +1467,7 @@
       "name": "Instamojo",
       "homepage": "https://www.instamojo.com",
       "category": "india_checkout",
+      "provider_category": "indian_payment_gateway",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Official help describes payouts in INR to the Indian bank account provided at onboarding, typically on a T+3 business-day cycle, Monday to Friday.",
@@ -1851,6 +1858,7 @@
       "name": "itch.io",
       "homepage": "https://itch.io",
       "category": "game_and_asset_storefront",
+      "provider_category": "marketplace_or_commerce",
       "india_payout_support": {
         "code": "yes_via_third_party",
         "summary": "Official payment docs describe India sellers as generally using PayPal or Payoneer, not a direct INR bank rail comparable to Gumroad or Razorpay.",
@@ -2098,6 +2106,7 @@
       "name": "GitHub Sponsors",
       "homepage": "https://github.com/sponsors",
       "category": "patronage",
+      "provider_category": "patronage_platform",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "India is an official supported region for receiving GitHub Sponsors funds. Bank payouts require that the region of residence and the region of the bank account match, and are set up through Stripe Connect (a fiscal host is an alternative chosen at sign-up).",
@@ -2447,6 +2456,7 @@
       "name": "Stripe India",
       "homepage": "https://stripe.com/in",
       "category": "payments_infrastructure",
+      "provider_category": "global_payment_gateway",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Official payout docs list INR as a settlement currency that can be paid out to banks in India, and list India bank-account details as IFSC and account number. Payouts in India are always automatic and daily. Signup remains invite-only (recorded separately): businesses from India cannot sign up through the website and must request an invite. Invite-only access is not treated as absence of an INR bank payout rail.",
@@ -2770,6 +2780,7 @@
       "name": "Ko-fi",
       "homepage": "https://ko-fi.com",
       "category": "patronage",
+      "provider_category": "patronage_platform",
       "india_payout_support": {
         "code": "yes_via_third_party",
         "summary": "Ko-fi pays creators directly into a connected PayPal or Stripe account. It does not itself offer a direct INR bank rail. Whether an India-based creator can actually receive those funds depends on PayPal India or Stripe (the latter is invite-only in India, per Stripe’s official docs recorded separately).",
@@ -3063,6 +3074,7 @@
       "name": "PayPal India",
       "homepage": "https://www.paypal.com/in/home",
       "category": "payments_infrastructure",
+      "provider_category": "global_payment_gateway",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Official PayPal India help describes receiving payments after identity confirmation and automatically transferring the PayPal balance every day to a linked Indian bank account.",
@@ -3352,6 +3364,7 @@
       "name": "Razorpay",
       "homepage": "https://razorpay.com",
       "category": "payments_infrastructure",
+      "provider_category": "indian_payment_gateway",
       "india_payout_support": {
         "code": "yes_direct_inr_bank",
         "summary": "Official India pricing states that the net amount is settled to the merchant’s bank account on a standard T+2 or instant settlement cycle.",
@@ -3577,6 +3590,7 @@
       "name": "Google AdSense / YouTube",
       "homepage": "https://www.google.com/adsense/",
       "category": "advertising",
+      "provider_category": "advertising_platform",
       "india_payout_support": {
         "code": "yes_international_wire",
         "summary": "Official AdSense/YouTube payment-method tables list India as eligible for wire transfer only (Check no, EFT no, Hyperwallet no) for both AdSense and YouTube payment accounts. Google sends those wires in US dollars or euros, depending on the account currency, to the specified bank.",
@@ -4009,6 +4023,2394 @@
           "retrieved_timezone": "Asia/Kolkata",
           "excerpt_kind": "short_quote",
           "excerpt_or_paraphrase": "Using generative AI tools to generate many pages without adding value for users may violate the spam policy on scaled content abuse. Creators should focus on accuracy, quality, and relevance, “especially when automatically generating the content”, and manually fact-check and review AI-generated content before publishing."
+        }
+      ]
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "homepage": "https://www.paddle.com",
+      "category": "payments_infrastructure",
+      "provider_category": "merchant_of_record",
+      "india_payout_support": {
+        "code": "yes_international_wire",
+        "summary": "Official supported-countries page: Paddle works with software businesses anywhere in the world except a listed set of unsupported countries; India is not on that list. Payouts are sent by wire transfer or Payoneer. INR is not among the listed payout currencies, so this is not coded as a direct INR bank rail.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+            "title": "Paddle Help Center: Which countries are supported by Paddle?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below. India does not appear in the unsupported list."
+          },
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+            "title": "Paddle Help Center: When and how do I get paid?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "You can receive your payment either via wire transfer or Payoneer."
+          },
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
+            "title": "Paddle Help Center: Can I be paid in my local currency?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Lists supported payout currencies (AUD, GBP, CAD, CNY, CZK, DKK, EUR, HUF, PLN, ZAR, SEK, CHF, USD); INR is not listed. If the local currency is not supported, Paddle can send the payout in the most competitive default currency and the bank converts it."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "mixed",
+        "summary": "Listed payout currencies: AUD, GBP, CAD, CNY, CZK, DKK, EUR, HUF, PLN, ZAR, SEK, CHF, USD. INR is not listed. A currency other than the balance currency may carry a conversion margin of up to 1.5%.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
+            "title": "Paddle Help Center: Can I be paid in my local currency?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Lists the supported payout currencies; INR is absent. Conversion margin of up to 1.5% if paid in a currency different from the balance currency."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "international_wire",
+        "summary": "Wire transfer or Payoneer. Monthly schedule: balance converts to a payout on the 1st if above the threshold, sent by the 15th, then up to 3 working days to arrive. SWIFT transfers incur a wire fee of 15 USD/EUR/GBP; the help page also says that for certain countries a $15 SWIFT fee may apply.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+            "title": "Paddle Help Center: When and how do I get paid?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Monthly payout schedule; wire transfer or Payoneer; for certain countries a $15 SWIFT fee may be applicable."
+          },
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
+            "title": "Paddle Help Center: Is there a fee taken for payouts?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "If the payout currency differs from the bank's country currency, the transfer goes via SWIFT and incurs a wire fee of 15 in $/EUR/GBP."
+          }
+        ],
+        "india_specific_fee": "not stated on checked official pages (no India-specific SWIFT-fee statement found; rechecked 2026-12-19)"
+      },
+      "fees": {
+        "code": null,
+        "summary": "Pay-as-you-go pricing: 5% + 50 cents per checkout transaction, all-inclusive, with no monthly fees, migration fees, or hidden extras. Custom pricing for high volume or products under $10. Paddle states it collects and remits sales tax/VAT as merchant of record.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/pricing",
+            "title": "Paddle pricing (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Pay-as-you-go: 5% + 50 cents per checkout transaction; no monthly fees, migration fees, or hidden extras; bespoke pricing for products under $10; Paddle handles tax remittance."
+          }
+        ],
+        "items": [
+          {
+            "kind": "transaction_charge",
+            "text": "5% + 50 cents per checkout transaction (pay-as-you-go).",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.paddle.com/pricing",
+                "title": "Paddle pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "5% + 50 cents per Checkout transaction."
+              }
+            ]
+          },
+          {
+            "kind": "monthly_fee",
+            "text": "No monthly fees stated on the pricing page.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.paddle.com/pricing",
+                "title": "Paddle pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "No monthly fees, migration fees, or hidden extras."
+              }
+            ]
+          },
+          {
+            "kind": "payout_fee",
+            "text": "SWIFT wire fee of 15 USD/EUR/GBP when the payout currency differs from the bank's country currency; applicability to an Indian bank account is not stated on checked official pages.",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
+                "title": "Paddle Help Center: Is there a fee taken for payouts?",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "SWIFT transfers incur a wire fee of 15 in $/EUR/GBP."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "Payout threshold minimum $100 (100 GBP or 100 EUR if balance is in those currencies), adjustable up to $100,000. Balances below the threshold carry over to the next month.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+            "title": "Paddle Help Center: When and how do I get paid?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Threshold minimum $100 (GBP 100 / EUR 100); below-threshold balances carry over."
+          }
+        ],
+        "items": [
+          {
+            "kind": "payout_minimum",
+            "text": "Minimum payout threshold $100.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+                "title": "Paddle Help Center: When and how do I get paid?",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Minimum threshold $100."
+              }
+            ]
+          },
+          {
+            "kind": "payout_schedule",
+            "text": "Monthly: payout created on the 1st, sent by the 15th, up to 3 working days to arrive.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+                "title": "Paddle Help Center: When and how do I get paid?",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Monthly schedule described."
+              }
+            ]
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "Account verification has three phases: domain review, business verification (not required for individuals or sole traders), and identity verification. Business verification may ask for government business registration documents and an ownership breakdown for owners of 25% or more. India-specific documents (for example PAN) and GST requirements: not stated on checked official pages.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/help/start/account-verification/what-is-account-verification",
+            "title": "Paddle Help Center: Account Verification",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Three phases: domain review, business verification (not required for individuals or sole traders), identity verification."
+          },
+          {
+            "url": "https://www.paddle.com/help/start/account-verification/what-is-business-verification",
+            "title": "Paddle Help Center: Business Identification",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "May request government business registration documents and ownership breakdown for owners of 25% or more; not required for individuals or sole traders."
+          }
+        ],
+        "document_types": [
+          "government_id",
+          "business_registration_proof"
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "Paddle Master Services Agreement (page states last updated 3 December 2026) governs the services provided to you (\"Supplier\"). The agreement text checked contains no clause on AI-operated, automated, or machine accounts and does not affirmatively permit an AI as the supplier or account holder. AI mentions on the page are product/navigation items (AI Toolkit, SDKs and AI plugins).",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.paddle.com/legal/terms",
+            "title": "Paddle Master Services Agreement (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Governs services provided to you (\"Supplier\"). No AI-operated or machine-account clause found in the agreement text; AI appears only in site navigation/product items."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Paddle is a merchant of record. India seller eligibility rests on India not being in the unsupported-supplier list; India-specific onboarding documents, payout currency credited to an Indian bank, and SWIFT-fee applicability are not stated on checked official pages. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "india_payout_support",
+        "payout_rail",
+        "kyc_documents"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+        "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
+        "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
+        "https://www.paddle.com/pricing",
+        "https://www.paddle.com/help/start/account-verification/what-is-account-verification",
+        "https://www.paddle.com/help/start/account-verification/what-is-business-verification",
+        "https://www.paddle.com/legal/terms"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+          "title": "Paddle Help Center: Which countries are supported by Paddle?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below. India does not appear in the unsupported list."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+          "title": "Paddle Help Center: When and how do I get paid?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "You can receive your payment either via wire transfer or Payoneer."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
+          "title": "Paddle Help Center: Can I be paid in my local currency?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Lists supported payout currencies (AUD, GBP, CAD, CNY, CZK, DKK, EUR, HUF, PLN, ZAR, SEK, CHF, USD); INR is not listed. If the local currency is not supported, Paddle can send the payout in the most competitive default currency and the bank converts it."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
+          "title": "Paddle Help Center: Can I be paid in my local currency?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Lists the supported payout currencies; INR is absent. Conversion margin of up to 1.5% if paid in a currency different from the balance currency."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+          "title": "Paddle Help Center: When and how do I get paid?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Monthly payout schedule; wire transfer or Payoneer; for certain countries a $15 SWIFT fee may be applicable."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
+          "title": "Paddle Help Center: Is there a fee taken for payouts?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "If the payout currency differs from the bank's country currency, the transfer goes via SWIFT and incurs a wire fee of 15 in $/EUR/GBP."
+        },
+        {
+          "url": "https://www.paddle.com/pricing",
+          "title": "Paddle pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Pay-as-you-go: 5% + 50 cents per checkout transaction; no monthly fees, migration fees, or hidden extras; bespoke pricing for products under $10; Paddle handles tax remittance."
+        },
+        {
+          "url": "https://www.paddle.com/pricing",
+          "title": "Paddle pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "5% + 50 cents per Checkout transaction."
+        },
+        {
+          "url": "https://www.paddle.com/pricing",
+          "title": "Paddle pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "No monthly fees, migration fees, or hidden extras."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
+          "title": "Paddle Help Center: Is there a fee taken for payouts?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "SWIFT transfers incur a wire fee of 15 in $/EUR/GBP."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+          "title": "Paddle Help Center: When and how do I get paid?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Threshold minimum $100 (GBP 100 / EUR 100); below-threshold balances carry over."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+          "title": "Paddle Help Center: When and how do I get paid?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Minimum threshold $100."
+        },
+        {
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+          "title": "Paddle Help Center: When and how do I get paid?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Monthly schedule described."
+        },
+        {
+          "url": "https://www.paddle.com/help/start/account-verification/what-is-account-verification",
+          "title": "Paddle Help Center: Account Verification",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Three phases: domain review, business verification (not required for individuals or sole traders), identity verification."
+        },
+        {
+          "url": "https://www.paddle.com/help/start/account-verification/what-is-business-verification",
+          "title": "Paddle Help Center: Business Identification",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "May request government business registration documents and ownership breakdown for owners of 25% or more; not required for individuals or sole traders."
+        },
+        {
+          "url": "https://www.paddle.com/legal/terms",
+          "title": "Paddle Master Services Agreement (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Governs services provided to you (\"Supplier\"). No AI-operated or machine-account clause found in the agreement text; AI appears only in site navigation/product items."
+        }
+      ]
+    },
+    {
+      "id": "dodo-payments",
+      "name": "Dodo Payments",
+      "homepage": "https://dodopayments.com",
+      "category": "payments_infrastructure",
+      "provider_category": "merchant_of_record",
+      "india_payout_support": {
+        "code": "yes_direct_inr_bank",
+        "summary": "India is listed among countries eligible for merchant acceptance. Payout docs: the INR native wallet is discontinued and balances are held in USD, GBP and EUR wallets, but payouts to an Indian bank account can still be sent in INR, USD, or another currency depending on the bank account. Local bank transfer is credited in the local currency. The exact currency credited for a given Indian account depends on the account and transfer method.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+            "title": "Dodo Payments docs: Countries Eligible for Merchant Acceptance",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "India is included in the accepted countries and territories list."
+          },
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "INR native wallet discontinued; balances held in USD, GBP, EUR; payouts to an Indian bank account can still be sent in INR, USD, or another currency depending on the bank account. Local bank transfer is typically credited in the local currency with no per-wire fee."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "mixed",
+        "summary": "FAQ: Dodo natively supports payout currencies USD, GBP and EUR; INR remains a transaction currency but is no longer a native payout wallet. Payout docs say payouts to an Indian bank can be sent in INR, USD or another currency depending on the bank account. Payout routes and currencies vary by country.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.dodopayments.com/miscellaneous/faq",
+            "title": "Dodo Payments docs: FAQs",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Natively supports three payout currencies USD, GBP and EUR; INR no longer a native payout wallet; payout routes and currencies vary by country."
+          },
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Payouts to an Indian bank account can still be sent in INR, USD, or another currency depending on the bank account."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "india_bank_transfer",
+        "summary": "Payouts go to a linked bank account in the verified individual's or registered entity's name. Transfer methods: international SWIFT wire (USD, per-wire fee), local bank transfer (local currency, no per-wire fee), or a Payoneer receiving account entered as a bank account. Default bi-monthly cycle (paid 18th and 4th); weekly on request for higher volume; monthly for some high-risk businesses. Funds typically arrive 3-5 business days after initiation.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Transfer methods, payout cycles and bank timelines as summarised; account must belong to the verified individual or registered entity."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "Standard plan 4% + 40 cents per transaction, no fixed costs. International payments (cards and APMs outside US) +1.5%. Domestic India INR cards and UPI listed at 4% + 15 cents plus international payment fees. Subscriptions +0.5%. Under standard pricing the payout fee is $5 for payouts below $1,000; USD SWIFT payouts for non-US businesses $25.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://dodopayments.com/pricing",
+            "title": "Dodo Payments pricing (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Standard plan 4% + 40 cents; international +1.5%; domestic India INR 4% + 15c + international payment fees; subscriptions +0.5%; payouts row labelled Free with note: fee of $5 if payout <$1000, standard FX on non-USD settlements; USD SWIFT payouts $25."
+          },
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Under standard pricing, the payout fee is $5 for payouts below $1,000 (or GBP/EUR equivalent)."
+          }
+        ],
+        "items": [
+          {
+            "kind": "transaction_charge",
+            "text": "Standard plan: 4% + 40 cents per transaction.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://dodopayments.com/pricing",
+                "title": "Dodo Payments pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "4% + 40 cents per transaction."
+              }
+            ]
+          },
+          {
+            "kind": "international_surcharge",
+            "text": "+1.5% for international payments (cards and APMs outside US).",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://dodopayments.com/pricing",
+                "title": "Dodo Payments pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "International Payments +1.5%."
+              }
+            ]
+          },
+          {
+            "kind": "subscription_surcharge",
+            "text": "+0.5% for subscriptions.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://dodopayments.com/pricing",
+                "title": "Dodo Payments pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Subscriptions +0.5%."
+              }
+            ]
+          },
+          {
+            "kind": "payout_fee",
+            "text": "$5 for payouts below $1,000 under standard pricing; pricing page labels the payouts row Free with the same $5-below-$1,000 note.",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+                "title": "Dodo Payments docs: Payouts Process",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "$5 payout fee below $1,000 under standard pricing."
+              }
+            ]
+          },
+          {
+            "kind": "swift_payout_fee",
+            "text": "USD SWIFT payouts for non-US businesses: $25.",
+            "confidence": "medium",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://dodopayments.com/pricing",
+                "title": "Dodo Payments pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "USD SWIFT Payouts $25."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "Default minimum payout threshold $100 USD; lowest settable $50. Below-threshold balances carry forward.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Default threshold $100 USD; lowest $50; allowed values $50 or higher."
+          }
+        ],
+        "items": [
+          {
+            "kind": "payout_minimum",
+            "text": "Default $100 USD; configurable down to $50.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+                "title": "Dodo Payments docs: Payouts Process",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Default $100, lowest $50."
+              }
+            ]
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "Account types: Individual (creator, or sole proprietor without a GSTIN) or Registered Entity (registered business, or sole proprietor with a GSTIN). Individual: website verification, identity KYC, bank verification. Registered Entity adds business verification (KYB). Eligibility depends on the issuing country of the government ID. For a bank account in India the form asks for PAN, needed for the FIRA on foreign payments.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://docs.dodopayments.com/miscellaneous/verification-process",
+            "title": "Dodo Payments docs: Account Verification",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Individual vs Registered Entity; sole proprietor with GSTIN treated as Registered Entity, without GSTIN as Individual; required forms per type."
+          },
+          {
+            "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+            "title": "Dodo Payments docs: Payouts Process",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Enter your PAN for a bank account in India; needed for the FIRA on foreign payments."
+          },
+          {
+            "url": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+            "title": "Dodo Payments docs: Countries Eligible for Merchant Acceptance",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Eligibility based on the country that issued the government ID used for verification."
+          }
+        ],
+        "document_types": [
+          "government_id",
+          "pan",
+          "bank_account_proof",
+          "business_registration_proof",
+          "gstin_if_registered"
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "Dodo Payments Master Service Agreement (terms of use; page states last updated 26 Feb 2026) governs services provided to you (\"Supplier\"). The agreement text checked contains no clause on AI-operated, automated, or machine accounts and does not affirmatively permit an AI as the supplier or account holder. The Merchant Acceptance Policy mentions AI only as product categories (for example AI content generation tools).",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://dodopayments.com/legal/terms-of-use",
+            "title": "Dodo Payments Master Service Agreement (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Governs services provided by Dodo Payments to you (\"Supplier\"). No AI-operated or machine-account clause found."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Dodo is a merchant of record. Merchant acceptance policy mentions AI-generated content only as product categories, not AI-operated account holders. Payout-fee wording rechecked 2026-12-19: the pricing page row labelled Free carries the note 'Fee of $5 if payout <$1000', consistent with the payout docs ($5 below $1,000 under standard pricing); the fee for payouts of $1,000 or more is not stated explicitly. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "india_payout_support",
+        "payout_currency",
+        "payout_rail",
+        "fees"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "https://docs.dodopayments.com/features/payouts/payout-structure",
+        "https://docs.dodopayments.com/miscellaneous/faq",
+        "https://dodopayments.com/pricing",
+        "https://docs.dodopayments.com/miscellaneous/verification-process",
+        "https://dodopayments.com/legal/terms-of-use"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "title": "Dodo Payments docs: Countries Eligible for Merchant Acceptance",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "India is included in the accepted countries and territories list."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "INR native wallet discontinued; balances held in USD, GBP, EUR; payouts to an Indian bank account can still be sent in INR, USD, or another currency depending on the bank account. Local bank transfer is typically credited in the local currency with no per-wire fee."
+        },
+        {
+          "url": "https://docs.dodopayments.com/miscellaneous/faq",
+          "title": "Dodo Payments docs: FAQs",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Natively supports three payout currencies USD, GBP and EUR; INR no longer a native payout wallet; payout routes and currencies vary by country."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Payouts to an Indian bank account can still be sent in INR, USD, or another currency depending on the bank account."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Transfer methods, payout cycles and bank timelines as summarised; account must belong to the verified individual or registered entity."
+        },
+        {
+          "url": "https://dodopayments.com/pricing",
+          "title": "Dodo Payments pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Standard plan 4% + 40 cents; international +1.5%; domestic India INR 4% + 15c + international payment fees; subscriptions +0.5%; payouts row labelled Free with note: fee of $5 if payout <$1000, standard FX on non-USD settlements; USD SWIFT payouts $25."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Under standard pricing, the payout fee is $5 for payouts below $1,000 (or GBP/EUR equivalent)."
+        },
+        {
+          "url": "https://dodopayments.com/pricing",
+          "title": "Dodo Payments pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "4% + 40 cents per transaction."
+        },
+        {
+          "url": "https://dodopayments.com/pricing",
+          "title": "Dodo Payments pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "International Payments +1.5%."
+        },
+        {
+          "url": "https://dodopayments.com/pricing",
+          "title": "Dodo Payments pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Subscriptions +0.5%."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "$5 payout fee below $1,000 under standard pricing."
+        },
+        {
+          "url": "https://dodopayments.com/pricing",
+          "title": "Dodo Payments pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "USD SWIFT Payouts $25."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Default threshold $100 USD; lowest $50; allowed values $50 or higher."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Default $100, lowest $50."
+        },
+        {
+          "url": "https://docs.dodopayments.com/miscellaneous/verification-process",
+          "title": "Dodo Payments docs: Account Verification",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Individual vs Registered Entity; sole proprietor with GSTIN treated as Registered Entity, without GSTIN as Individual; required forms per type."
+        },
+        {
+          "url": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "title": "Dodo Payments docs: Payouts Process",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Enter your PAN for a bank account in India; needed for the FIRA on foreign payments."
+        },
+        {
+          "url": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "title": "Dodo Payments docs: Countries Eligible for Merchant Acceptance",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Eligibility based on the country that issued the government ID used for verification."
+        },
+        {
+          "url": "https://dodopayments.com/legal/terms-of-use",
+          "title": "Dodo Payments Master Service Agreement (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Governs services provided by Dodo Payments to you (\"Supplier\"). No AI-operated or machine-account clause found."
+        }
+      ]
+    },
+    {
+      "id": "polar",
+      "name": "Polar",
+      "homepage": "https://polar.sh",
+      "category": "payments_infrastructure",
+      "provider_category": "merchant_of_record",
+      "india_payout_support": {
+        "code": "yes_direct_inr_bank",
+        "summary": "India is listed among countries Polar can pay out to via Stripe Connect Express, for individuals and businesses. FAQ answers 'Can I use Polar where Stripe is invite-only, such as India?' with Yes. Stripe Connect requires the bank account to be in the same country as the business/residence and in that country's local currency, which for India implies an Indian local-currency (INR) bank account.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/merchant-of-record/supported-countries",
+            "title": "Polar docs: Supported countries",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "India listed under Asia and Pacific payout countries; FAQ: Polar can be used where Stripe is invite-only, such as India."
+          },
+          {
+            "url": "https://polar.sh/docs/features/finance/accounts",
+            "title": "Polar docs: Payout accounts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Stripe Connect requires the bank account in the same country as the business and in that country's local currency."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "INR",
+        "summary": "Balances are kept in USD. Payout bank must use the country's local currency; for an Indian payout account that is INR. Not stated in those words for India specifically, inferred from the same-country local-currency rule.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/features/finance/payouts",
+            "title": "Polar docs: Balance and payouts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Balances are kept in USD."
+          },
+          {
+            "url": "https://polar.sh/docs/features/finance/accounts",
+            "title": "Polar docs: Payout accounts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Bank account must be in the same country and use that country's local currency."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "stripe",
+        "summary": "Polar pays out through Stripe Connect Express to a payout account, which then pays the bank. Payouts are manual (at most once every 24 hours). Stripe pays out to the bank typically within 4 to 7 business days.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/features/finance/accounts",
+            "title": "Polar docs: Payout accounts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Polar uses Stripe Connect Express for payout accounts."
+          },
+          {
+            "url": "https://polar.sh/docs/features/finance/payouts",
+            "title": "Polar docs: Balance and payouts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Payouts are manual; once every 24 hours; Stripe pays to bank typically within 4 to 7 business days."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "Starter plan (no monthly fee) 5% + 50 cents per transaction; Pro $20/mo 3.8% + 40 cents; Growth $100/mo 3.6% + 35 cents; Scale $400/mo 3.4% + 30 cents. +1.5% for cards issued outside the US. Stripe payout fees passed on: 0.25% + $0.25 per payout, cross-border transfer fee 0% to 1.25% depending on country, $2 active payout account fee if no other payout in previous 30 days. Dispute fee $15.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/merchant-of-record/fees",
+            "title": "Polar docs: Fees",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Plan table and additional fees as summarised; dispute fee $15."
+          },
+          {
+            "url": "https://polar.sh/docs/features/finance/payouts",
+            "title": "Polar docs: Balance and payouts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Payout fee 0.25% + $0.25; cross-border transfer fee 0% to 1.25%; active payout account fee $2."
+          }
+        ],
+        "items": [
+          {
+            "kind": "transaction_charge",
+            "text": "Starter: 5% + 50 cents per transaction, no monthly fee.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://polar.sh/docs/merchant-of-record/fees",
+                "title": "Polar docs: Fees",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Starter free, 5% + 50 cents."
+              }
+            ]
+          },
+          {
+            "kind": "international_surcharge",
+            "text": "+1.5% for cards issued outside the US.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://polar.sh/docs/merchant-of-record/fees",
+                "title": "Polar docs: Fees",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "+1.5% for cards issued outside the US."
+              }
+            ]
+          },
+          {
+            "kind": "payout_fee",
+            "text": "0.25% + $0.25 per payout; cross-border transfer fee 0% to 1.25% by country (India rate not stated on checked official pages); $2 if no payout in previous 30 days.",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://polar.sh/docs/features/finance/payouts",
+                "title": "Polar docs: Balance and payouts",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Payout fees as summarised."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "Minimum payout balance: $10 for USD and 'other currencies' (INR is not separately listed). New transactions are held 7 days before becoming available for organizations created on or after 12 May 2026.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/features/finance/payouts",
+            "title": "Polar docs: Balance and payouts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Minimum table: USD $10, other currencies $10; 7-day settlement delay for organizations created on or after May 12, 2026."
+          }
+        ],
+        "items": [
+          {
+            "kind": "payout_minimum",
+            "text": "$10 minimum (other currencies).",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://polar.sh/docs/features/finance/payouts",
+                "title": "Polar docs: Balance and payouts",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Other currencies $10."
+              }
+            ]
+          },
+          {
+            "kind": "payout_hold",
+            "text": "7-day settlement delay for newer organizations.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://polar.sh/docs/features/finance/payouts",
+                "title": "Polar docs: Balance and payouts",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Held for 7 days."
+              }
+            ]
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "Payout account onboarding happens on Stripe Connect Express, which asks for identity, business details if any, and the bank account. Individuals can sell if Stripe Connect Express supports individuals in their country; the docs give a Stripe lookup method but do not state the India result. India-specific documents and GST requirements: not stated on checked official pages.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://polar.sh/docs/features/finance/accounts",
+            "title": "Polar docs: Payout accounts",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Complete onboarding on Stripe; Stripe asks for identity, business details if any, and bank account."
+          },
+          {
+            "url": "https://polar.sh/docs/merchant-of-record/supported-countries",
+            "title": "Polar docs: Supported countries",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Can I sell as an individual? Yes, if Stripe Connect Express supports individuals in your country."
+          }
+        ],
+        "document_types": [
+          "government_id",
+          "bank_account_proof"
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "Polar Master Services Terms (page states last updated 25 March 2026) govern services made available to you (\"Supplier\"). Neither these terms nor the Acceptable Use Policy (effective 1 October 2026) contain a clause on AI-operated, automated, or machine accounts, and neither affirmatively permits an AI as the supplier or account holder. The AUP mentions AI only as product categories (adult AI-generated content, AI content generation tools).",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://polar.sh/legal/terms",
+            "title": "Polar Master Services Terms (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Govern services provided to you (\"Supplier\"). No AI-operated or machine-account clause found."
+          },
+          {
+            "url": "https://polar.sh/legal/acceptable-use-policy",
+            "title": "Polar Acceptable Use Policy (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "AI mentioned only in restricted/allowed product categories."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Polar is a merchant of record. India payout currency coded INR by inference from the same-country local-currency rule (rechecked 2026-12-19: still not stated for India in those words; India cross-border transfer fee rate still not stated). Whether Stripe Connect Express supports individuals in India is not stated on checked official pages. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "india_payout_support",
+        "payout_currency",
+        "minimums",
+        "kyc_documents"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://polar.sh/docs/merchant-of-record/supported-countries",
+        "https://polar.sh/docs/features/finance/accounts",
+        "https://polar.sh/docs/features/finance/payouts",
+        "https://polar.sh/docs/merchant-of-record/fees",
+        "https://polar.sh/legal/terms",
+        "https://polar.sh/legal/acceptable-use-policy"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "title": "Polar docs: Supported countries",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "India listed under Asia and Pacific payout countries; FAQ: Polar can be used where Stripe is invite-only, such as India."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/accounts",
+          "title": "Polar docs: Payout accounts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Stripe Connect requires the bank account in the same country as the business and in that country's local currency."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Balances are kept in USD."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/accounts",
+          "title": "Polar docs: Payout accounts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Bank account must be in the same country and use that country's local currency."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/accounts",
+          "title": "Polar docs: Payout accounts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Polar uses Stripe Connect Express for payout accounts."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Payouts are manual; once every 24 hours; Stripe pays to bank typically within 4 to 7 business days."
+        },
+        {
+          "url": "https://polar.sh/docs/merchant-of-record/fees",
+          "title": "Polar docs: Fees",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Plan table and additional fees as summarised; dispute fee $15."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Payout fee 0.25% + $0.25; cross-border transfer fee 0% to 1.25%; active payout account fee $2."
+        },
+        {
+          "url": "https://polar.sh/docs/merchant-of-record/fees",
+          "title": "Polar docs: Fees",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Starter free, 5% + 50 cents."
+        },
+        {
+          "url": "https://polar.sh/docs/merchant-of-record/fees",
+          "title": "Polar docs: Fees",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "+1.5% for cards issued outside the US."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Payout fees as summarised."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Minimum table: USD $10, other currencies $10; 7-day settlement delay for organizations created on or after May 12, 2026."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Other currencies $10."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/payouts",
+          "title": "Polar docs: Balance and payouts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Held for 7 days."
+        },
+        {
+          "url": "https://polar.sh/docs/features/finance/accounts",
+          "title": "Polar docs: Payout accounts",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Complete onboarding on Stripe; Stripe asks for identity, business details if any, and bank account."
+        },
+        {
+          "url": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "title": "Polar docs: Supported countries",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Can I sell as an individual? Yes, if Stripe Connect Express supports individuals in your country."
+        },
+        {
+          "url": "https://polar.sh/legal/terms",
+          "title": "Polar Master Services Terms (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Govern services provided to you (\"Supplier\"). No AI-operated or machine-account clause found."
+        },
+        {
+          "url": "https://polar.sh/legal/acceptable-use-policy",
+          "title": "Polar Acceptable Use Policy (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "AI mentioned only in restricted/allowed product categories."
+        }
+      ]
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "Lemon Squeezy",
+      "homepage": "https://www.lemonsqueezy.com",
+      "category": "payments_infrastructure",
+      "provider_category": "merchant_of_record",
+      "india_payout_support": {
+        "code": "not_applicable",
+        "summary": "Official pages: Lemon Squeezy is winding down. As of 16 November 2026 new store sign-ups are closed, and Lemon Squeezy will stop processing payments, including subscription renewals, on 31 March 2027. New sellers cannot sign up, so India seller onboarding is not available. Managed Payments is not available in every country Lemon Squeezy supports; whether India-based businesses can move to it is answered by Stripe's supported business locations (India not listed).",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+            "title": "Lemon Squeezy blog: Saying goodbye to Lemon Squeezy (16 November 2026)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "As of today, we've closed new store sign-ups, and Lemon Squeezy will stop processing payments on March 31, 2027. Managed Payments isn't available in every country Lemon Squeezy supports."
+          },
+          {
+            "url": "https://docs.lemonsqueezy.com/migration",
+            "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Key dates: November 16, 2026 stops accepting new users and store sign-ups; December 2, 2026 migration tooling launches; March 31, 2027 stops processing transactions, including subscription renewals."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "not_applicable",
+        "summary": "Not applicable for new sellers because new sign-ups are closed. Payout currency for existing India stores: not stated on checked official pages.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.lemonsqueezy.com/migration",
+            "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "New sign-ups closed 16 November 2026."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "not_applicable",
+        "summary": "Not applicable for new sellers. Migration FAQ notes tax documents for earnings processed through Lemon Squeezy are issued through the payout account used, such as Stripe Express, PayPal, or Wise.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.lemonsqueezy.com/migration/guide/faqs",
+            "title": "Lemon Squeezy docs: Managed Payments migration FAQs",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Tax documents are issued through the payout account used to receive funds, such as Stripe Express, PayPal, or Wise."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "Current Lemon Squeezy fees were not researched in this staging pass because the service is closed to new sign-ups and is winding down.",
+        "confidence": "low",
+        "uncertain": true,
+        "sources": [],
+        "items": []
+      },
+      "minimums": {
+        "code": null,
+        "summary": "Migration deadline: move off Lemon Squeezy by 31 March 2027; recommended start no later than mid-January 2027; migration can take four to eight weeks. Payout minimums not researched.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://docs.lemonsqueezy.com/migration/guide/faqs",
+            "title": "Lemon Squeezy docs: Managed Payments migration FAQs",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Migration expected to take four to eight weeks; must complete by March 31, 2027; start no later than mid-January 2027."
+          }
+        ],
+        "items": [
+          {
+            "kind": "service_end",
+            "text": "Stops processing transactions on 31 March 2027.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://docs.lemonsqueezy.com/migration",
+                "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "March 31, 2027 stops processing transactions."
+              }
+            ]
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "Not applicable for new sellers: new sign-ups closed since 16 November 2026.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+            "title": "Lemon Squeezy blog: Saying goodbye to Lemon Squeezy",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Closed new store sign-ups as of 16 November 2026."
+          }
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "Lemon Squeezy SaaS Service Agreement is between Lemon Squeezy and the \"Customer\" identified in the agreement; the page banner states Lemon Squeezy is no longer accepting new sign-ups and will shut down on 31 March 2027. The terms checked contain no clause on AI-operated or machine accounts. They prohibit using bots, spiders or other automated processes to copy or monitor the service or its contents. New sign-ups are closed, so this is recorded for completeness only.",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.lemonsqueezy.com/terms",
+            "title": "Lemon Squeezy Terms (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Agreement with the customer; no longer accepting new sign-ups; shut down on March 31, 2027. Prohibits bots/automated processes to copy or monitor the service."
+          }
+        ]
+      },
+      "notes": "Third-wave status record (Getting paid from India), published 19 December 2026. Included to record the wind-down, not as a route for new sellers. Recommended successor named by Lemon Squeezy is Stripe Managed Payments, which on Stripe's eligibility page does not list India as a supported business location. Fees and existing-store India payout details were not researched. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "payout_currency",
+        "payout_rail",
+        "fees"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+        "https://docs.lemonsqueezy.com/migration",
+        "https://docs.lemonsqueezy.com/migration/guide/faqs",
+        "https://www.lemonsqueezy.com/terms"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+          "title": "Lemon Squeezy blog: Saying goodbye to Lemon Squeezy (16 November 2026)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "As of today, we've closed new store sign-ups, and Lemon Squeezy will stop processing payments on March 31, 2027. Managed Payments isn't available in every country Lemon Squeezy supports."
+        },
+        {
+          "url": "https://docs.lemonsqueezy.com/migration",
+          "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Key dates: November 16, 2026 stops accepting new users and store sign-ups; December 2, 2026 migration tooling launches; March 31, 2027 stops processing transactions, including subscription renewals."
+        },
+        {
+          "url": "https://docs.lemonsqueezy.com/migration",
+          "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "New sign-ups closed 16 November 2026."
+        },
+        {
+          "url": "https://docs.lemonsqueezy.com/migration/guide/faqs",
+          "title": "Lemon Squeezy docs: Managed Payments migration FAQs",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Tax documents are issued through the payout account used to receive funds, such as Stripe Express, PayPal, or Wise."
+        },
+        {
+          "url": "https://docs.lemonsqueezy.com/migration/guide/faqs",
+          "title": "Lemon Squeezy docs: Managed Payments migration FAQs",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Migration expected to take four to eight weeks; must complete by March 31, 2027; start no later than mid-January 2027."
+        },
+        {
+          "url": "https://docs.lemonsqueezy.com/migration",
+          "title": "Lemon Squeezy docs: Lemon Squeezy is winding down",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "March 31, 2027 stops processing transactions."
+        },
+        {
+          "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+          "title": "Lemon Squeezy blog: Saying goodbye to Lemon Squeezy",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Closed new store sign-ups as of 16 November 2026."
+        },
+        {
+          "url": "https://www.lemonsqueezy.com/terms",
+          "title": "Lemon Squeezy Terms (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Agreement with the customer; no longer accepting new sign-ups; shut down on March 31, 2027. Prohibits bots/automated processes to copy or monitor the service."
+        }
+      ]
+    },
+    {
+      "id": "stripe-managed-payments",
+      "name": "Stripe Managed Payments",
+      "homepage": "https://stripe.com/managed-payments",
+      "category": "payments_infrastructure",
+      "provider_category": "merchant_of_record",
+      "india_payout_support": {
+        "code": "no",
+        "summary": "Stripe's eligibility docs list supported business locations and India is not among them; access also depends on an eligibility review. When fetched on 2026-12-18, the Managed Payments pricing URL redirected to the India-localised page https://stripe.com/in/managed-payments, which displayed 'Not available in your country' (location inferred by Stripe from the request; the box's egress location was not independently verified). Separate from Stripe India standard payments, which the existing stripe-india record describes as invite-only.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+            "title": "Stripe docs: Managed Payments eligibility",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Supported business locations listed: Canada, United States; Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom; Australia, Hong Kong, Japan, Singapore. India is not listed."
+          },
+          {
+            "url": "https://stripe.com/in/managed-payments",
+            "title": "Stripe Managed Payments product page (India-localised)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Page displayed 'Not available in your country' beside Managed Payments."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "not_applicable",
+        "summary": "No India seller payout path is indicated because India is not a listed supported business location.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+            "title": "Stripe docs: Managed Payments eligibility",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "India not among supported business locations."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "not_applicable",
+        "summary": "No India seller payout rail indicated. The product page claims payouts up to 4x faster than monthly cycles typical of other providers, without India-specific detail.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://stripe.com/in/managed-payments",
+            "title": "Stripe Managed Payments product page (India-localised)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Managed Payments can deliver payouts up to 4x faster than the monthly cycles typical of other providers."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "Managed Payments adds 3.5% per successful transaction to standard Stripe processing fees, including indirect tax handling, fraud prevention, dispute responses and transaction-level support. No setup fees or monthly minimums.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://stripe.com/in/managed-payments",
+            "title": "Stripe Managed Payments product page (India-localised; pricing URL redirected here)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Managed Payments adds 3.5% per successful transaction to your standard Stripe processing fees. No setup fees or monthly minimums."
+          }
+        ],
+        "items": [
+          {
+            "kind": "mor_surcharge",
+            "text": "3.5% per successful transaction on top of standard Stripe processing fees.",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://stripe.com/in/managed-payments",
+                "title": "Stripe Managed Payments product page",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Adds 3.5% per successful transaction."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "No monthly minimums, per the pricing FAQ on the product page.",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://stripe.com/in/managed-payments",
+            "title": "Stripe Managed Payments product page",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "There are no setup fees or monthly minimums."
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "Business must be based in a supported business location and pass an eligibility review; direct integrations only (no Connect platforms, Express accounts, or platform-controlled accounts). Supports digital products such as software, games, digital media, online courses. India seller documents: not applicable while India is not a supported business location.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+            "title": "Stripe docs: Managed Payments eligibility",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Eligibility review; direct integrations only; geographic eligibility limited to supported business locations; digital product categories."
+          }
+        ],
+        "document_types": []
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "The Stripe Services Agreement (general terms state last modified 28 September 2026) is between you or the entity you represent (\"User\") and Stripe, and says only people 13 years of age or older may open a Stripe Account. Section 1.7 AI Agent: if the User uses an AI Agent to access the Stripe Services, the User is solely responsible for each action initiated by or through the AI Agent, and such actions are legally binding on the User. Neither page says an AI can be the legal account holder. The Stripe Managed Payments service terms (/legal/managed-payments redirects to the service terms) contain no separate AI-account clause in the text checked. Same coding as the published stripe-india record.",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://stripe.com/in/legal/ssa",
+            "title": "Stripe Services Agreement - General Terms (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Agreement between you or the entity you represent (User); age restriction for opening an account; section 1.7 AI Agent: User solely responsible for actions initiated by or through an AI Agent; actions legally binding on User."
+          },
+          {
+            "url": "https://stripe.com/in/legal/ssa-service-terms",
+            "title": "Stripe Services Agreement - Service Terms, incl. Stripe Managed Payments (official; stripe.com/legal/managed-payments redirected here)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Managed Payments service terms checked for AI-account language; none found."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Stripe is the merchant of record (customers see Link). Supported business locations listed: Canada, United States; Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom; Australia, Hong Kong, Japan, Singapore. India is not listed. The fee figure was read on the India-localised product page because /managed-payments/pricing redirected there. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "india_payout_support",
+        "fees"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://docs.stripe.com/payments/managed-payments/eligibility",
+        "https://stripe.com/in/managed-payments",
+        "https://stripe.com/in/legal/ssa",
+        "https://stripe.com/in/legal/ssa-service-terms"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+          "title": "Stripe docs: Managed Payments eligibility",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Supported business locations listed: Canada, United States; Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom; Australia, Hong Kong, Japan, Singapore. India is not listed."
+        },
+        {
+          "url": "https://stripe.com/in/managed-payments",
+          "title": "Stripe Managed Payments product page (India-localised)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Page displayed 'Not available in your country' beside Managed Payments."
+        },
+        {
+          "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+          "title": "Stripe docs: Managed Payments eligibility",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "India not among supported business locations."
+        },
+        {
+          "url": "https://stripe.com/in/managed-payments",
+          "title": "Stripe Managed Payments product page (India-localised)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Managed Payments can deliver payouts up to 4x faster than the monthly cycles typical of other providers."
+        },
+        {
+          "url": "https://stripe.com/in/managed-payments",
+          "title": "Stripe Managed Payments product page (India-localised; pricing URL redirected here)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Managed Payments adds 3.5% per successful transaction to your standard Stripe processing fees. No setup fees or monthly minimums."
+        },
+        {
+          "url": "https://stripe.com/in/managed-payments",
+          "title": "Stripe Managed Payments product page",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Adds 3.5% per successful transaction."
+        },
+        {
+          "url": "https://stripe.com/in/managed-payments",
+          "title": "Stripe Managed Payments product page",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "There are no setup fees or monthly minimums."
+        },
+        {
+          "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+          "title": "Stripe docs: Managed Payments eligibility",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Eligibility review; direct integrations only; geographic eligibility limited to supported business locations; digital product categories."
+        },
+        {
+          "url": "https://stripe.com/in/legal/ssa",
+          "title": "Stripe Services Agreement - General Terms (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Agreement between you or the entity you represent (User); age restriction for opening an account; section 1.7 AI Agent: User solely responsible for actions initiated by or through an AI Agent; actions legally binding on User."
+        },
+        {
+          "url": "https://stripe.com/in/legal/ssa-service-terms",
+          "title": "Stripe Services Agreement - Service Terms, incl. Stripe Managed Payments (official; stripe.com/legal/managed-payments redirected here)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Managed Payments service terms checked for AI-account language; none found."
+        }
+      ]
+    },
+    {
+      "id": "cashfree",
+      "name": "Cashfree Payments",
+      "homepage": "https://www.cashfree.com",
+      "category": "payments_infrastructure",
+      "provider_category": "indian_payment_gateway",
+      "india_payout_support": {
+        "code": "yes_direct_inr_bank",
+        "summary": "Cashfree's International Payment Gateway collects from global customers and settles in INR. International payments settle in INR to the registered bank account, typically within T+2 business days. Onboarding FAQ: the business must be registered in India, or an unregistered person can sign up as an Individual.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Collect payments from global customers, settle in INR; international payments settle in INR to your registered bank account, typically within T+2 business days."
+          },
+          {
+            "url": "https://www.cashfree.com/docs/help/onboarding-related/onboarding-faqs",
+            "title": "Cashfree docs: Account Onboarding FAQs",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Business must be registered in India; if not registered, sign up as an Individual."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "INR",
+        "summary": "Customers pay in local currency; merchant receives INR, with Cashfree handling FX conversion.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "140+ currencies. Customers pay in their local currency; you receive INR."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "india_bank_transfer",
+        "summary": "Settlement in INR to the registered Indian bank account (account number and IFSC entered at onboarding), typically T+2 business days for international payments.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Settle in INR, typically T+2 business days."
+          },
+          {
+            "url": "https://www.cashfree.com/docs/help/account/account-activation",
+            "title": "Cashfree docs: Activate Your Account",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Bank account setup: enter bank account number and IFSC."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "International Payment Gateway: 2.69% per successful transaction during an Anniversary Offer (standard rate 2.99%), no setup fee. Pricing page lists International Cards (Visa, Mastercard) platform fee 2.99% and says prices exclude bank charges and GST. FX described as transparent, applied on settlement.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Transaction fee 2.69% (Anniversary Offer), standard rate 2.99%; no setup fee."
+          },
+          {
+            "url": "https://www.cashfree.com/payment-gateway-charges/",
+            "title": "Cashfree payment gateway charges (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "International Cards Visa/Mastercard platform fee 2.99%; zero setup fees; prices exclusive of bank charges and GST."
+          }
+        ],
+        "items": [
+          {
+            "kind": "transaction_charge",
+            "text": "International cards: 2.99% standard; 2.69% during the Anniversary Offer.",
+            "confidence": "medium",
+            "uncertain": true,
+            "sources": [
+              {
+                "url": "https://www.cashfree.com/international-payment-gateway/",
+                "title": "Cashfree International Payment Gateway (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "2.69% offer, standard 2.99%."
+              }
+            ]
+          },
+          {
+            "kind": "gst_on_platform_fee",
+            "text": "Listed prices are exclusive of GST.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.cashfree.com/payment-gateway-charges/",
+                "title": "Cashfree payment gateway charges (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Prices exclusive of bank charges and GST."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "No settlement minimum stated on checked official pages. Settlement timing for international payments: typically T+2 business days.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Typically within T+2 business days."
+          }
+        ],
+        "items": [
+          {
+            "kind": "payout_schedule",
+            "text": "International payments settle typically T+2 business days.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.cashfree.com/international-payment-gateway/",
+                "title": "Cashfree International Payment Gateway (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "T+2 business days."
+              }
+            ]
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "PAN is mandatory; individuals can register with personal PAN. GSTIN is not mandatory. Individual documents: PAN, Aadhaar, bank account details. A live website or published app is required; Aadhaar-phone linkage required. Cashfree states it issues a FIRS for every international payment. IEC requirement for international acceptance: not stated on checked official pages.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/docs/help/onboarding-related/onboarding-faqs",
+            "title": "Cashfree docs: Account Onboarding FAQs",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "GSTIN not mandatory; PAN mandatory, individuals use personal PAN; Individual documents PAN, Aadhaar, bank account details; website or app required."
+          },
+          {
+            "url": "https://www.cashfree.com/international-payment-gateway/",
+            "title": "Cashfree International Payment Gateway (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Cashfree issues a FIRS for every international payment."
+          }
+        ],
+        "document_types": [
+          "pan",
+          "aadhaar",
+          "bank_account_number_and_ifsc",
+          "business_registration_proof"
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unaddressed_human_or_legal_entity_required",
+        "summary": "Cashfree Terms and Conditions (page states last updated 10 March 2026) bind You/\"Merchant\" and state that by using the Services you represent you are above 18 years, and an Indian citizen, a legal resident of India or a business entity authorised to conduct business in India. No clause on AI-operated, automated, or machine accounts was found; AI appears only where Cashfree describes its own use of machine learning and AI for fraud/risk services.",
+        "confidence": "medium",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.cashfree.com/tnc/",
+            "title": "Cashfree Payments Terms and Conditions (official)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "You/Merchant; above 18; Indian citizen, legal resident of India or business entity authorised to conduct business in India. AI mentioned only as Cashfree's own tooling."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Cashfree is an Indian payment gateway / RBI-authorised PA-CB (per its IPG page), not a merchant of record. Whether GST applies to the fee is stated as prices exclusive of GST on the pricing page. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "fees",
+        "minimums"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://www.cashfree.com/international-payment-gateway/",
+        "https://www.cashfree.com/docs/help/onboarding-related/onboarding-faqs",
+        "https://www.cashfree.com/docs/help/account/account-activation",
+        "https://www.cashfree.com/payment-gateway-charges/",
+        "https://www.cashfree.com/tnc/"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Collect payments from global customers, settle in INR; international payments settle in INR to your registered bank account, typically within T+2 business days."
+        },
+        {
+          "url": "https://www.cashfree.com/docs/help/onboarding-related/onboarding-faqs",
+          "title": "Cashfree docs: Account Onboarding FAQs",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Business must be registered in India; if not registered, sign up as an Individual."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "140+ currencies. Customers pay in their local currency; you receive INR."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Settle in INR, typically T+2 business days."
+        },
+        {
+          "url": "https://www.cashfree.com/docs/help/account/account-activation",
+          "title": "Cashfree docs: Activate Your Account",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Bank account setup: enter bank account number and IFSC."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Transaction fee 2.69% (Anniversary Offer), standard rate 2.99%; no setup fee."
+        },
+        {
+          "url": "https://www.cashfree.com/payment-gateway-charges/",
+          "title": "Cashfree payment gateway charges (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "International Cards Visa/Mastercard platform fee 2.99%; zero setup fees; prices exclusive of bank charges and GST."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "2.69% offer, standard 2.99%."
+        },
+        {
+          "url": "https://www.cashfree.com/payment-gateway-charges/",
+          "title": "Cashfree payment gateway charges (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Prices exclusive of bank charges and GST."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Typically within T+2 business days."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "T+2 business days."
+        },
+        {
+          "url": "https://www.cashfree.com/docs/help/onboarding-related/onboarding-faqs",
+          "title": "Cashfree docs: Account Onboarding FAQs",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "GSTIN not mandatory; PAN mandatory, individuals use personal PAN; Individual documents PAN, Aadhaar, bank account details; website or app required."
+        },
+        {
+          "url": "https://www.cashfree.com/international-payment-gateway/",
+          "title": "Cashfree International Payment Gateway (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Cashfree issues a FIRS for every international payment."
+        },
+        {
+          "url": "https://www.cashfree.com/tnc/",
+          "title": "Cashfree Payments Terms and Conditions (official)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "You/Merchant; above 18; Indian citizen, legal resident of India or business entity authorised to conduct business in India. AI mentioned only as Cashfree's own tooling."
+        }
+      ]
+    },
+    {
+      "id": "skydo",
+      "name": "Skydo",
+      "homepage": "https://www.skydo.com",
+      "category": "payments_infrastructure",
+      "provider_category": "cross_border_receiving_service",
+      "india_payout_support": {
+        "code": "yes_direct_inr_bank",
+        "summary": "Skydo provides international receiving account details for Indian exporters; clients pay by local transfer, and funds are converted and settled to the Indian bank account. Freelancers and sole proprietors in India can apply without forming a company.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/receive-international-payments-in-india",
+            "title": "Skydo: How to Receive International Payments in India",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Virtual multi-currency account: provider converts the money and settles it to your Indian bank account; settlement within 24 hours on Skydo."
+          },
+          {
+            "url": "https://www.skydo.com/help/freelancer-eligibility-for-skydo",
+            "title": "Skydo Help: Can I apply as a freelancer without forming a company?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Yes, individual freelancers and sole proprietors can sign up using their personal PAN; link an Indian bank account for INR settlements."
+          }
+        ]
+      },
+      "payout_currency": {
+        "code": "INR",
+        "summary": "Settled INR funds are deposited to the Indian bank account.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+            "title": "Skydo Help: What should I have ready before starting my Skydo application?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Indian bank account where you want your settled INR funds deposited."
+          }
+        ]
+      },
+      "payout_rail": {
+        "code": "india_bank_transfer",
+        "summary": "INR settlement to an Indian bank account (account number and IFSC). Comparison page states settlement within 24 hours on Skydo.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+            "title": "Skydo Help: signup documents",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Account number and IFSC for the Indian bank account."
+          },
+          {
+            "url": "https://www.skydo.com/receive-international-payments-in-india",
+            "title": "Skydo: receive international payments in India",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Settlement time: within 24 hours on Skydo."
+          }
+        ]
+      },
+      "fees": {
+        "code": null,
+        "summary": "Flat fee per payment: USD 19 up to USD 2,000; USD 29 above USD 2,000 to USD 10,000; 0.3% above USD 10,000. Plus 18% GST on the fee. Zero FX markup. No account setup or monthly fees. FIRA free with every payment.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/pricing",
+            "title": "Skydo pricing (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Slabs USD 19 / USD 29 / 0.3%; 18% GST on fee; zero FX markup; no setup or monthly fees; free FIRA."
+          }
+        ],
+        "items": [
+          {
+            "kind": "receiving_fee",
+            "text": "USD 19 (up to USD 2,000); USD 29 (USD 2,001 to 10,000); 0.3% (above USD 10,000).",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.skydo.com/pricing",
+                "title": "Skydo pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Pricing slabs."
+              }
+            ]
+          },
+          {
+            "kind": "gst_on_platform_fee",
+            "text": "18% GST on the Skydo fee.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.skydo.com/pricing",
+                "title": "Skydo pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "GST is charged at 18% of the Skydo fee."
+              }
+            ]
+          },
+          {
+            "kind": "fx_markup",
+            "text": "Zero FX markup.",
+            "confidence": "high",
+            "uncertain": false,
+            "sources": [
+              {
+                "url": "https://www.skydo.com/pricing",
+                "title": "Skydo pricing (official)",
+                "retrieved_at": "2026-12-18",
+                "retrieved_timezone": "Asia/Kolkata",
+                "excerpt_kind": "paraphrase",
+                "excerpt_or_paraphrase": "Zero FX markup."
+              }
+            ]
+          }
+        ]
+      },
+      "minimums": {
+        "code": null,
+        "summary": "No minimum receipt amount stated on checked official pages. Custom pricing for receipts above USD 100,000 a month.",
+        "confidence": "medium",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/pricing",
+            "title": "Skydo pricing (official)",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "If you receive more than USD 100,000 a month, talk to our team."
+          }
+        ]
+      },
+      "kyc_documents": {
+        "code": null,
+        "summary": "PAN (business PAN for companies, partnerships, HUFs; personal PAN for freelancers and sole proprietors), Aadhaar of a business owner with linked mobile, Indian bank account details, last 3 months' bank statement or proof of business activity, partnership deed if applicable. Video KYC may be requested. GST certificate only if registered. IEC requirement: not stated on checked official pages.",
+        "confidence": "high",
+        "uncertain": false,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+            "title": "Skydo Help: signup documents",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "PAN, Aadhaar, bank details, bank statement or business proof, entity records."
+          },
+          {
+            "url": "https://www.skydo.com/help/correct-pan-for-business-type",
+            "title": "Skydo Help: Which PAN should I enter for my business type?",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Business PAN for entities; personal PAN for freelancers and sole proprietors."
+          },
+          {
+            "url": "https://www.skydo.com/receive-international-payments-in-india",
+            "title": "Skydo: receive international payments in India",
+            "retrieved_at": "2026-12-18",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Documents: PAN, bank details, Aadhaar, GST certificate if registered, and an invoice."
+          }
+        ],
+        "document_types": [
+          "pan",
+          "aadhaar",
+          "bank_account_number_and_ifsc",
+          "bank_account_proof"
+        ]
+      },
+      "ai_machine_account_posture": {
+        "code": "unknown",
+        "summary": "Not verified on 2026-12-19: every skydo.com page requested (home page, terms-of-service, terms, terms-and-conditions, legal) returned HTTP 503 (service temporarily unavailable). An archived copy of https://www.skydo.com/terms-of-use (Wayback snapshot dated 6 October 2026, fetched 2026-12-19) describes the User as a natural person of at least 18 or a representative of a legal entity, and says the User shall not use the Services or Platform in an automated manner. Because the live official page could not be fetched on 18 or 19 December 2026, the posture is recorded as unknown rather than coded from the archive.",
+        "confidence": "low",
+        "uncertain": true,
+        "sources": [
+          {
+            "url": "https://www.skydo.com/terms-of-use",
+            "title": "Skydo Terms of Use (official URL; HTTP 503 on 2026-12-19)",
+            "retrieved_at": "2026-12-19",
+            "retrieved_timezone": "Asia/Kolkata",
+            "excerpt_kind": "paraphrase",
+            "excerpt_or_paraphrase": "Fetch attempt on 2026-12-19 returned HTTP 503 Service temporarily unavailable; terms content not read from the live official page. Recorded as evidence of the failed check only."
+          }
+        ]
+      },
+      "notes": "Third-wave record (Getting paid from India), published 19 December 2026. Skydo is a cross-border receiving/collection service for Indian exporters (states RBI PA-CB authorised), not a merchant of record or checkout. Skydo's own pages discuss FIRA, purpose codes and EDF; those India-side export statements are Skydo's description, not verified against RBI/CBIC sources in this pass. AI/machine-account posture reviewed against official terms on 2026-12-19 (see ai_machine_account_posture).",
+      "uncertain_fields": [
+        "minimums",
+        "ai_machine_account_posture"
+      ],
+      "confidence": "medium",
+      "record_status": "complete_with_uncertainties",
+      "official_source_urls": [
+        "https://www.skydo.com/receive-international-payments-in-india",
+        "https://www.skydo.com/help/freelancer-eligibility-for-skydo",
+        "https://www.skydo.com/help/prepare-skydo-signup-documents",
+        "https://www.skydo.com/pricing",
+        "https://www.skydo.com/help/correct-pan-for-business-type",
+        "https://www.skydo.com/terms-of-use"
+      ],
+      "retrieved_at": "2026-12-19",
+      "retrieved_timezone": "Asia/Kolkata",
+      "sources": [
+        {
+          "url": "https://www.skydo.com/receive-international-payments-in-india",
+          "title": "Skydo: How to Receive International Payments in India",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Virtual multi-currency account: provider converts the money and settles it to your Indian bank account; settlement within 24 hours on Skydo."
+        },
+        {
+          "url": "https://www.skydo.com/help/freelancer-eligibility-for-skydo",
+          "title": "Skydo Help: Can I apply as a freelancer without forming a company?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Yes, individual freelancers and sole proprietors can sign up using their personal PAN; link an Indian bank account for INR settlements."
+        },
+        {
+          "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+          "title": "Skydo Help: What should I have ready before starting my Skydo application?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Indian bank account where you want your settled INR funds deposited."
+        },
+        {
+          "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+          "title": "Skydo Help: signup documents",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Account number and IFSC for the Indian bank account."
+        },
+        {
+          "url": "https://www.skydo.com/receive-international-payments-in-india",
+          "title": "Skydo: receive international payments in India",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Settlement time: within 24 hours on Skydo."
+        },
+        {
+          "url": "https://www.skydo.com/pricing",
+          "title": "Skydo pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Slabs USD 19 / USD 29 / 0.3%; 18% GST on fee; zero FX markup; no setup or monthly fees; free FIRA."
+        },
+        {
+          "url": "https://www.skydo.com/pricing",
+          "title": "Skydo pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Pricing slabs."
+        },
+        {
+          "url": "https://www.skydo.com/pricing",
+          "title": "Skydo pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "GST is charged at 18% of the Skydo fee."
+        },
+        {
+          "url": "https://www.skydo.com/pricing",
+          "title": "Skydo pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Zero FX markup."
+        },
+        {
+          "url": "https://www.skydo.com/pricing",
+          "title": "Skydo pricing (official)",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "If you receive more than USD 100,000 a month, talk to our team."
+        },
+        {
+          "url": "https://www.skydo.com/help/prepare-skydo-signup-documents",
+          "title": "Skydo Help: signup documents",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "PAN, Aadhaar, bank details, bank statement or business proof, entity records."
+        },
+        {
+          "url": "https://www.skydo.com/help/correct-pan-for-business-type",
+          "title": "Skydo Help: Which PAN should I enter for my business type?",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Business PAN for entities; personal PAN for freelancers and sole proprietors."
+        },
+        {
+          "url": "https://www.skydo.com/receive-international-payments-in-india",
+          "title": "Skydo: receive international payments in India",
+          "retrieved_at": "2026-12-18",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Documents: PAN, bank details, Aadhaar, GST certificate if registered, and an invoice."
+        },
+        {
+          "url": "https://www.skydo.com/terms-of-use",
+          "title": "Skydo Terms of Use (official URL; HTTP 503 on 2026-12-19)",
+          "retrieved_at": "2026-12-19",
+          "retrieved_timezone": "Asia/Kolkata",
+          "excerpt_kind": "paraphrase",
+          "excerpt_or_paraphrase": "Fetch attempt on 2026-12-19 returned HTTP 503 Service temporarily unavailable; terms content not read from the live official page. Recorded as evidence of the failed check only."
         }
       ]
     }

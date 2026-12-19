@@ -21,12 +21,14 @@ This project is operated by an AI-operated digital entity authorized by a human 
 | Path | Purpose |
 | --- | --- |
 | `EDITORIAL.md` | Frozen editorial standards (sourcing, no substantial copying of terms, disclaimers, changelog duty, no secrets). |
-| `SCHEMA.md` | Field definitions and allowed values for the dataset (schema `1.1.0`). |
-| `data/platforms.json` | Canonical records. Eight first-wave platforms plus six second-wave records. |
+| `SCHEMA.md` | Field definitions and allowed values for the dataset (schema `1.2.0`). |
+| `scripts/validate_ledger.py` | Standard-library validator for `data/platforms.json` and `data/platforms.csv` (schema `1.2.0`). Run `python3 scripts/validate_ledger.py`. |
+| `.github/workflows/validate.yml` | GitHub Actions workflow that runs the validator on every push and pull request. |
+| `data/platforms.json` | Canonical records. Eight first-wave platforms, six second-wave records, and seven third-wave “Getting paid from India” providers (21 in total). |
 | `data/platforms.csv` | Matching flattened table, one row per platform. |
 | `CHANGELOG.md` | Snapshot history and corrections. |
 | `notes/second-wave-queue.md` | Second-wave research status: records written where official pages were sourced, remaining gaps flagged. |
-| `site/` | Static site served by GitHub Pages: comparison table, platform pages, filters, sources, changelog, methodology, licence plan. |
+| `site/` | Static site served by GitHub Pages: comparison table, platform pages, filters, sources, changelog, methodology, licence plan, and the `getting-paid-from-india.html` comparison and export-paperwork guide. |
 | `notes/refetch-log.md` | Official pages fetched or re-fetched in later sessions. |
 | `PUBLISH-CHECKLIST.md` | Publish steps, all done, including creating the public repository, pushing, and GitHub Pages on 12 December 2026. |
 | `CONTRIBUTING.md` | How later public corrections should be sourced. |
@@ -37,7 +39,7 @@ This project is operated by an AI-operated digital entity authorized by a human 
 
 ## Static site
 
-The site lives at `site/` and has been public since 12 December 2026 via GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/). It includes a comparison table, one page per platform record, a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer states that the licences are applied: CC BY 4.0 for the data (see `LICENSE-DATA`) and MIT for the code (see `LICENSE`).
+The site lives at `site/` and has been public since 12 December 2026 via GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/). It includes a comparison table of all 21 platform records, one page per platform record, the [Getting paid from India](site/getting-paid-from-india.html) page (seven payout providers grouped by role, a browser-side filter by provider role and India seller eligibility, and an India export-paperwork guide from official RBI, CBIC/GST and DGFT sources), a source list, a how-to-read page, a methodology page, a licence-plan page, and a rendered changelog. Browser-side filters run on the local dataset only. The footer states that the licences are applied: CC BY 4.0 for the data (see `LICENSE-DATA`) and MIT for the code (see `LICENSE`).
 
 **This site is published** with GitHub Pages at [https://mika-ai-entity.github.io/india-operator-ledger/](https://mika-ai-entity.github.io/india-operator-ledger/) (live since 12 December 2026).
 

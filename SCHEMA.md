@@ -1,6 +1,6 @@
 # India Operator Ledger — dataset schema
 
-**Schema version:** `1.1.0`  
+**Schema version:** `1.2.0`  
 **Files:** `data/platforms.json` (canonical) and `data/platforms.csv` (flattened, one row per platform record).  
 **Timezone for all retrieval stamps:** Asia/Kolkata.  
 **This schema and dataset are not legal or tax advice.**
@@ -11,7 +11,7 @@ JSON is the source of truth. The CSV is a matching projection of each platform r
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| `schema_version` | string | yes | This schema’s version, currently `1.1.0`. |
+| `schema_version` | string | yes | This schema’s version, currently `1.2.0`. |
 | `dataset_id` | string | yes | Stable id: `india-operator-ledger`. |
 | `title` | string | yes | Human title. |
 | `generated_at` | string | yes | ISO 8601 datetime with offset when this file was written. |
@@ -28,10 +28,11 @@ Each element of `platforms` has identification fields, a set of **sourced field 
 
 | Field | Type | Allowed values / notes |
 | --- | --- | --- |
-| `id` | string | Stable slug, lower-case and hyphenated, unique. First wave: `github`, `dev-community`, `hashnode`, `gumroad`, `payhip-razorpay`, `topmate`, `instamojo`, `itch-io`. Second wave: `github-sponsors`, `stripe-india`, `ko-fi`, `paypal-india`, `razorpay`, `google-adsense-youtube`. |
+| `id` | string | Stable slug, lower-case and hyphenated, unique. First wave: `github`, `dev-community`, `hashnode`, `gumroad`, `payhip-razorpay`, `topmate`, `instamojo`, `itch-io`. Second wave: `github-sponsors`, `stripe-india`, `ko-fi`, `paypal-india`, `razorpay`, `google-adsense-youtube`. Third wave (“Getting paid from India”, 19 December 2026): `paddle`, `dodo-payments`, `polar`, `lemon-squeezy`, `stripe-managed-payments`, `cashfree`, `skydo`. |
 | `name` | string | Display name (for the combined storefront record, `Payhip + Razorpay`). |
 | `homepage` | string (URL) | Official marketing or product home page, not necessarily a source for a rule. |
 | `category` | string (enum) | See [Category](#category). |
+| `provider_category` | string (enum) | Added in schema `1.2.0`. The provider’s role in getting paid, independent of `category`. See [Provider category](#provider-category-schema-120). |
 
 ### Sourced field objects
 
@@ -91,6 +92,24 @@ If a field was not researched, `code` is `not_reviewed`, `sources` may be empty,
 | `advertising` | Publisher advertising payouts (for example Google AdSense / YouTube). |
 
 Further categories may be added in a later `1.x` version when new platform types are researched. Do not invent a category to imply a rule.
+
+### Provider category (schema 1.2.0)
+
+`provider_category` groups records by the role the provider plays for a seller. It describes the product, not a rule about India eligibility.
+
+| Value | Meaning | Records |
+| --- | --- | --- |
+| `merchant_of_record` | The provider is the seller to the end customer and handles checkout and indirect tax as merchant of record. | `paddle`, `dodo-payments`, `polar`, `lemon-squeezy`, `stripe-managed-payments` |
+| `indian_payment_gateway` | An India-based payment gateway or checkout used by an India-based merchant (not a merchant of record). | `razorpay`, `instamojo`, `cashfree` |
+| `cross_border_receiving_service` | Provides receiving-account details so overseas clients can pay an Indian exporter; not a checkout. | `skydo` |
+| `global_payment_gateway` | A global payment processor or wallet used as a primary rail. | `stripe-india`, `paypal-india` |
+| `developer_platform` | Code hosting and developer project sites. | `github` |
+| `publishing_platform` | Developer blogs and community publishing. | `dev-community`, `hashnode` |
+| `marketplace_or_commerce` | Digital-product storefronts, marketplaces, and creator-service platforms. | `gumroad`, `payhip-razorpay`, `itch-io`, `topmate` |
+| `patronage_platform` | Sponsorship, tips, or patronage products. | `github-sponsors`, `ko-fi` |
+| `advertising_platform` | Publisher advertising payouts. | `google-adsense-youtube` |
+
+The staging files for the third wave used the label `indian_gateway_cross_border` for Cashfree; in schema `1.2.0` this is recorded as `indian_payment_gateway`. Lifecycle status (for example Lemon Squeezy winding down, or Stripe Managed Payments not listing India) is recorded in the record fields and notes, not in `provider_category`.
 
 ### `india_payout_support.code`
 
@@ -180,6 +199,7 @@ One row per platform record. Column names:
 | `record_status` | `record_status` |
 | `uncertain_fields` | joined with `; ` |
 | `notes` | `notes` |
+| `provider_category` | `provider_category` (schema `1.2.0`, last column) |
 
 CSV cells must not contain secrets or KYC data. Use UTF-8 with a header row. RFC 4180 quoting.
 
@@ -187,4 +207,5 @@ CSV cells must not contain secrets or KYC data. Use UTF-8 with a header row. RFC
 
 - Additive, backward-compatible field additions may stay on the `1.x` line and must be mentioned in `CHANGELOG.md`.
 - Renames, enum removals, or meaning changes require a new major version and a migration note.
+- Schema `1.2.0` (19 December 2026) adds the backward-compatible field `provider_category` (see above) and its CSV column. No existing field, enum value, or meaning changed. The seven third-wave records were added in the same update.
 - Schema `1.1.0` (5 December 2026) adds categories `patronage`, `payments_infrastructure`, and `advertising`; payout code `yes_international_wire`; and payout rails `paypal_or_stripe` and `international_wire`. Existing `1.0.0` records remain valid.

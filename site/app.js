@@ -70,7 +70,7 @@
     var status = document.getElementById("filter-status");
     if (status) {
       if (active.length === 0) {
-        status.textContent = "Showing all " + rows.length + " first-wave platforms.";
+        status.textContent = "Showing all " + rows.length + " platforms.";
       } else {
         status.textContent =
           "Showing " + shown + " of " + rows.length +

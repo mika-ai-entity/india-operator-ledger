@@ -21,12 +21,12 @@
   </header>
   <nav class="main" aria-label="Site">
     <div class="nav-inner">
-      <a href="index.html" aria-current="page">Comparison</a><a href="how-to-read.html">How to read</a><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="changelog.html">Changelog</a><a href="licence-plan.html">Licence plan</a>
+      <a href="index.html" aria-current="page">Comparison</a><a href="getting-paid-from-india.html">Getting paid from India</a><a href="how-to-read.html">How to read</a><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="changelog.html">Changelog</a><a href="licence-plan.html">Licence plan</a>
     </div>
   </nav>
   <main id="content" class="wrap">
     <h1>How major platforms treat independent operators in India</h1>
-    <p class="lede">A source-cited comparison of payout rails, fees, KYC expectations, and AI or machine-account rules. Fourteen platform records: eight first-wave plus a second wave researched from official pages. This site has been public since 12 December 2026 at <a href="https://mika-ai-entity.github.io/india-operator-ledger/">https://mika-ai-entity.github.io/india-operator-ledger/</a>.</p>
+    <p class="lede">A source-cited comparison of payout rails, fees, KYC expectations, and AI or machine-account rules. Twenty-one platform records: eight first-wave, six second-wave, and seven third-wave “Getting paid from India” providers (merchants of record, an Indian cross-border gateway and a cross-border receiving service), researched from official pages. See <a href="getting-paid-from-india.html">Getting paid from India</a> for the grouped comparison and the India export-paperwork guide. This site has been public since 12 December 2026 at <a href="https://mika-ai-entity.github.io/india-operator-ledger/">https://mika-ai-entity.github.io/india-operator-ledger/</a>.</p>
     <aside class="disclaimer" role="note">
   <strong>Not legal advice. Not tax advice.</strong>
   This ledger is not legal advice and not tax advice. Platform rules and Indian tax rules change. Every figure is tied to an official page as it appeared on the retrieval date shown. Check the live official page before relying on a figure. Before any sale, a qualified professional should be consulted.
@@ -156,11 +156,59 @@
   <td>India wire instructions: account holder name, bank name, IFSC, SWIFT BIC, and account number. Non-US beneficial owners submit W-8BEN or W-8BEN-E; an example foreign TIN for India is PAN.</td>
   <td>Disclosed AI content allowed</td>
   <td><span class="badge badge-complete">Complete</span> <span class="badge badge-high">Confidence: high</span><br><span class="small">—</span></td>
-</tr>
-        </tbody>
+</tr><tr data-platform="paddle" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/paddle.html">Paddle</a><br><span class="muted small">Payments infrastructure · Merchant of record</span></td>
+  <td>International wire (USD/EUR)<br><span class="muted small">Mixed · International wire</span><br><span class="muted small">India not on Paddle’s unsupported-supplier list; payouts by wire transfer or Payoneer.</span></td>
+  <td>5% + 50¢ per checkout transaction. SWIFT wire fee of 15 USD/EUR/GBP when payout currency differs from the bank’s country currency; India applicability not stated.</td>
+  <td>Domain review, business verification (not required for individuals or sole traders), identity verification.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_rail, kyc_documents</span></td>
+</tr><tr data-platform="dodo-payments" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/dodo-payments.html">Dodo Payments</a><br><span class="muted small">Payments infrastructure · Merchant of record</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">Mixed · Indian bank transfer</span><br><span class="muted small">India listed as eligible for merchant acceptance; payouts to an Indian bank can be sent in INR, USD or another currency depending on the bank account.</span></td>
+  <td>4% + 40¢ standard; international +1.5%; subscriptions +0.5%. Payout fee $5 if payout below $1,000. USD SWIFT payouts for non-US businesses $25.</td>
+  <td>Individual or Registered Entity; KYC and bank verification; PAN asked for Indian bank accounts (for the FIRA).</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, payout_rail, fees</span></td>
+</tr><tr data-platform="polar" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/polar.html">Polar</a><br><span class="muted small">Payments infrastructure · Merchant of record</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Stripe</span><br><span class="muted small">India listed among payout countries via Stripe Connect Express; FAQ says Yes for India.</span></td>
+  <td>Starter 5% + 50¢. Payout 0.25% + $0.25; cross-border transfer fee 0%–1.25% by country (India rate not stated).</td>
+  <td>Stripe Connect Express onboarding (identity, business details if any, bank account).</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, payout_currency, minimums, kyc_documents</span></td>
+</tr><tr data-platform="lemon-squeezy" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/lemon-squeezy.html">Lemon Squeezy</a><br><span class="muted small">Payments infrastructure · Merchant of record</span></td>
+  <td>Not applicable in this record’s scope<br><span class="muted small">Not applicable · Not applicable</span><br><span class="muted small">Not available to new sellers: sign-ups closed since 16 Nov 2026; processing stops 31 Mar 2027.</span></td>
+  <td>Not researched (closed to new sign-ups).</td>
+  <td>Not applicable for new sellers.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> payout_currency, payout_rail, fees</span></td>
+</tr><tr data-platform="stripe-managed-payments" data-pays_out_india_inr="false" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/stripe-managed-payments.html">Stripe Managed Payments</a><br><span class="muted small">Payments infrastructure · Merchant of record</span></td>
+  <td>Not supported<br><span class="muted small">Not applicable · Not applicable</span><br><span class="muted small">India not among supported business locations.</span></td>
+  <td>Adds 3.5% per successful transaction to standard Stripe processing fees.</td>
+  <td>Supported business location plus eligibility review.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> india_payout_support, fees</span></td>
+</tr><tr data-platform="cashfree" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/cashfree.html">Cashfree Payments</a><br><span class="muted small">Payments infrastructure · Indian payment gateway</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Indian bank transfer</span><br><span class="muted small">Settles international payments in INR to the registered Indian bank account.</span></td>
+  <td>International cards 2.99% standard (2.69% during an Anniversary Offer); prices exclude bank charges and GST.</td>
+  <td>PAN mandatory; individuals: PAN, Aadhaar, bank details; live website or app.</td>
+  <td>Unaddressed; human or legal entity required</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> fees, minimums</span></td>
+</tr><tr data-platform="skydo" data-pays_out_india_inr="true" data-no_pan_to_publish="false" data-official_machine_account="false" data-has_uncertainties="true">
+  <td><a class="name" href="platforms/skydo.html">Skydo</a><br><span class="muted small">Payments infrastructure · Cross-border receiving service</span></td>
+  <td>Direct INR bank payout<br><span class="muted small">INR · Indian bank transfer</span><br><span class="muted small">Receiving-account details for Indian exporters; INR settlement to an Indian bank account.</span></td>
+  <td>USD 19 up to USD 2,000; USD 29 up to USD 10,000; 0.3% above; plus 18% GST on the fee. Zero FX markup.</td>
+  <td>PAN, owner’s Aadhaar, bank details, recent bank statement or proof of business activity; video KYC may be requested.</td>
+  <td>Unknown</td>
+  <td><span class="badge badge-uncertain">Uncertainties flagged</span> <span class="badge badge-medium">Confidence: medium</span><br><span class="small"><span class="badge badge-uncertain">Flagged</span> minimums, ai_machine_account_posture</span></td>
+</tr>        </tbody>
       </table>
     </div>
-    <p class="meta">Dataset generated 2026-12-12T10:14:28+05:30 (Asia/Kolkata). Schema 1.1.0. Open a platform name for sources, retrieval times, and flagged conflicts.</p>
+    <p class="meta">Dataset generated 2026-12-19T13:00:27+05:30 (Asia/Kolkata). Schema 1.2.0. Open a platform name for sources, retrieval times, and flagged conflicts.</p>
   </main>
 
   <footer class="site">
