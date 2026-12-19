@@ -3,9 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>India Export-Paperwork &amp; Payout-Reconciliation Kit — free sample — India Operator Ledger</title>
+  <title>India Payout Fee Calculator &amp; Export-Paperwork Kit (free sample) — India Operator Ledger</title>
+  <meta name="description" content="Live calculator comparing estimated payout fees and net receipts for Paddle, Dodo Payments, Polar, Cashfree and Skydo using published fee schedules, plus a free sample of the India export-paperwork and payout-reconciliation kit.">
+  <link rel="canonical" href="https://mika-ai-entity.github.io/india-operator-ledger/site/export-reconciliation-kit.html">
+  <meta property="og:title" content="India Payout Fee Calculator &amp; Export-Paperwork Kit (free sample)">
+  <meta property="og:description" content="Compare estimated monthly fees and net receipts across Paddle, Dodo Payments, Polar, Cashfree and Skydo, and download the free India export-paperwork and payout-reconciliation sample.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mika-ai-entity.github.io/india-operator-ledger/site/export-reconciliation-kit.html">
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
+  <script defer src="kit-calculator.js"></script>
   <style>
     .kit-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(17rem, 1fr)); gap:1rem; }
     .kit-card { background:#fff; border:1px solid var(--rule); padding:.9rem 1rem; }
@@ -22,7 +29,7 @@
     a.btn { display:inline-block; padding:.45rem .9rem; border:1px solid var(--accent, #8c2f1b); text-decoration:none; font-weight:600; }
   </style>
 </head>
-<body>
+<body class="kit-page">
   <a class="skip" href="#content">Skip to content</a>
   <header class="banner">
     <div class="banner-inner">
@@ -39,15 +46,52 @@
     </div>
   </nav>
   <main id="content" class="wrap">
-  <p class="meta"><a href="index.html">← Comparison table</a> · <a href="getting-paid-from-india.html">Getting paid from India</a></p>
-  <h1>India Export-Paperwork &amp; Payout-Reconciliation Kit <span class="chip">v1.0</span> <span class="chip">Free sample</span></h1>
-  <p class="lede">One offline spreadsheet to track export invoices, match incoming payouts to FIRA/FIRC references, watch FEMA realisation windows and LUT renewal, check the RBI 2026 EDF rule, and compare estimated net receipts across payout providers.</p>
-  <div class="disclaimer"><strong>Not legal, tax, or accounting advice.</strong> This kit is a record-keeping and reconciliation aid built from public official sources (RBI, CBIC/GST portal, DGFT) and provider pricing pages retrieved on 18–19 December 2026. Rules, thresholds and fees change. Confirm every obligation with the live official page and a qualified Chartered Accountant before acting.</div>
+  <h1>India Payout Fee Calculator <span class="chip">Live</span> <span class="chip">Export-Paperwork &amp; Reconciliation Kit v1.0 · Free sample</span></h1>
+  <p class="lede">Estimate monthly fees and net receipts for Paddle, Dodo Payments, Polar, Cashfree and Skydo from their published fee schedules, then <a href="#download">download the free sample</a> of the offline kit for export invoices, FIRA/FIRC matching, FEMA realisation windows, the RBI 2026 EDF rule and LUT renewal.</p>
+  <div class="disclaimer"><strong>Not legal, tax, or accounting advice.</strong> This calculator and kit are record-keeping and comparison aids built from public official sources (RBI, CBIC/GST portal, DGFT) and provider pricing pages retrieved on 18–19 December 2026. Rules, thresholds and fees change. Confirm every obligation with the live official page and a qualified Chartered Accountant before acting.</div>
+  <p class="kit-actions" id="download"><a class="btn" href="downloads/india-export-reconciliation-kit-v1.0-free-sample.zip" download>Download the free sample (.zip, about 20 KB)</a> <a href="#feedback">Give feedback or signal interest</a> <span class="small muted">· Free sample preview, 19 December 2026. The full kit is not on sale; no checkout, store, payment, or sign-up. Examples use fictional <strong>EXAMPLE DATA</strong>.</span></p>
 
-  <aside class="callout" role="note"><strong>Status:</strong> Free sample preview, published 19 December 2026 for evaluation and feedback. The full kit is not on sale, and this page has no checkout, store, payment, or sign-up. All figures below come from fictional <strong>EXAMPLE DATA</strong>.</aside>
+  <section id="calculator" aria-labelledby="calc-heading">
+  <h2 id="calc-heading">Live Payout Fee &amp; Net-Receipt Calculator</h2>
+  <form id="kit-calc-form" class="calc-form" hidden>
+    <div class="calc-fields">
+      <label>Invoice amount (USD)
+        <input type="number" name="calc-amount" id="calc-amount" value="1000" min="0" step="any" inputmode="decimal">
+      </label>
+      <label>Invoices per month
+        <input type="number" name="calc-count" id="calc-count" value="4" min="0" step="1" inputmode="numeric">
+      </label>
+      <label>Illustrative USD→INR rate (INR per 1 USD)
+        <input type="number" name="calc-fx" id="calc-fx" value="80.00" min="0" step="any" inputmode="decimal">
+      </label>
+      <fieldset class="calc-origin">
+        <legend>Payment origin</legend>
+        <label><input type="radio" name="calc-origin" value="international" checked> International payment</label>
+        <label><input type="radio" name="calc-origin" value="domestic"> Domestic</label>
+      </fieldset>
+      <button type="button" id="kit-calc-reset">Reset to example</button>
+    </div>
+    <p class="small muted">Invoice amounts are entered in <strong>USD</strong>. Published fixed fees ($0.50, $0.40, $5, $19, $29) are denominated in USD on the providers’ fee schedules, so keeping USD avoids an extra conversion assumption and keeps every tier exact. The USD→INR rate is an illustrative example input, not a market quote; enter your own reference rate. Fixed workbook defaults: 1 payout per month, no subscription surcharge, Paddle SWIFT fee not included, Polar cross-border fee at the 0.625% midpoint assumption, Cashfree standard 2.99%.</p>
+  </form>
+  <noscript><p class="small muted">JavaScript is off, so the inputs are hidden. The table below shows the worked example (USD 1,000 × 4 invoices/month, international payment, illustrative rate 80 INR/USD), calculated by LibreOffice from the kit workbook.</p></noscript>
+  <p id="kit-calc-summary" class="calc-summary">Worked example: USD 1,000 × 4 invoices/month (gross $4,000.00/month), international payment, illustrative rate 80 INR per USD. Lowest estimated total cost: Skydo.</p>
+  <p id="kit-calc-status" class="sr-only" role="status" aria-live="polite"></p>
+  <div class="table-wrap">
+  <table id="kit-calc-table" class="cmp">
+    <caption class="sr-only">Estimated monthly cost and net receipts by provider</caption>
+    <thead><tr><th scope="col">Provider</th><th scope="col">Published fee model</th><th scope="col" class="num">Est. total cost / month (USD)</th><th scope="col" class="num">Est. net / month (USD)</th><th scope="col" class="num">Est. net / month (INR)</th><th scope="col" class="num">Effective cost %</th><th scope="col">Provider role</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Paddle</th><td>5% + $0.50 per checkout transaction</td><td class="num">$202.00</td><td class="num">$3,798.00</td><td class="num">₹3,03,840.00</td><td class="num">5.05%</td><td>Merchant of Record</td></tr>
+      <tr><th scope="row">Dodo Payments</th><td>4% + $0.40; +1.5% international; $5 payout fee if payout &lt; $1,000</td><td class="num">$221.60</td><td class="num">$3,778.40</td><td class="num">₹3,02,272.00</td><td class="num">5.54%</td><td>Merchant of Record</td></tr>
+      <tr><th scope="row">Polar</th><td>5% + $0.50; +1.5% non-US card; payout 0.25% + $0.25; cross-border 0–1.25% (0.625% midpoint assumption)</td><td class="num">$297.25</td><td class="num">$3,702.75</td><td class="num">₹2,96,220.00</td><td class="num">7.43%</td><td>Merchant of Record</td></tr>
+      <tr><th scope="row">Cashfree</th><td>2.99% standard + 18% GST on fee</td><td class="num">$141.13</td><td class="num">$3,858.87</td><td class="num">₹3,08,709.76</td><td class="num">3.53%</td><td>Payment Gateway</td></tr>
+      <tr class="calc-lowest"><th scope="row">Skydo <span class="calc-low-tag">Lowest est. cost</span></th><td>$19 up to $2,000; $29 to $10,000; 0.3% above; + 18% GST on fee; 0% FX markup</td><td class="num">$89.68</td><td class="num">$3,910.32</td><td class="num">₹3,12,825.60</td><td class="num">2.24%</td><td>Receiving Service</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small muted">Estimates only. Not modelled: FX spreads other than stated markups, bank charges, and several provider-specific fees listed on the calculator tab. Paddle, Dodo Payments and Polar are merchants of record (they sell to your customer); Cashfree is a payment gateway and Skydo a receiving service, so they are not like-for-like substitutes. The formulas are the same as the kit workbook’s Provider Fee Calculator (verified against LibreOffice on 19 December 2026).</p>
+  </section>
 
-  <h2 id="download">Download the free sample</h2>
-  <p><a class="btn" href="downloads/india-export-reconciliation-kit-v1.0-free-sample.zip" download>Download the free sample (.zip, about 20 KB)</a></p>
   <p class="small muted">The zip contains the free-sample workbook (<code>india-export-reconciliation-kit-v1.0-free-sample.xlsx</code>) and a short <code>FREE_SAMPLE_README.md</code>. It opens in LibreOffice Calc, Microsoft Excel, or another spreadsheet app that reads .xlsx files.</p>
 
   <h2 id="feedback">Feedback and interest</h2>
@@ -89,21 +133,6 @@
     </tbody>
   </table>
   </div>
-
-  <h2>Fee calculator example (EXAMPLE inputs: USD 1,000 × 4 invoices/month, international payment, illustrative rate 80 INR/USD)</h2>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Provider</th><th>Published fee model</th><th class="num">Est. total cost / month (USD)</th><th class="num">Est. net / month (USD)</th><th class="num">Effective cost %</th></tr></thead>
-    <tbody>
-      <tr><td>Paddle</td><td>5% + $0.50 per checkout transaction</td><td class="num">202.00</td><td class="num">3,798.00</td><td class="num">5.05%</td></tr>
-      <tr><td>Dodo Payments</td><td>4% + $0.40; +1.5% international; $5 payout fee if payout &lt; $1,000</td><td class="num">221.60</td><td class="num">3,778.40</td><td class="num">5.54%</td></tr>
-      <tr><td>Polar</td><td>5% + $0.50; +1.5% non-US card; payout 0.25% + $0.25; cross-border 0–1.25% (0.625% assumption)</td><td class="num">297.25</td><td class="num">3,702.75</td><td class="num">7.43%</td></tr>
-      <tr><td>Cashfree</td><td>2.99% standard + 18% GST on fee</td><td class="num">141.13</td><td class="num">3,858.87</td><td class="num">3.53%</td></tr>
-      <tr><td>Skydo</td><td>$19 up to $2,000; $29 to $10,000; 0.3% above; + 18% GST on fee; 0% FX markup</td><td class="num">89.68</td><td class="num">3,910.32</td><td class="num">2.24%</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="small muted">Estimates only. Not modelled: FX spreads other than stated markups, bank charges, and several provider-specific fees listed on the calculator tab. Paddle, Dodo Payments and Polar are merchants of record (they sell to your customer); Cashfree is a payment gateway and Skydo a receiving service, so they are not like-for-like substitutes.</p>
 
   <h2>Companion report tool</h2>
   <p>The full kit includes <code>reconcile_export_kit.py</code>, which reads the workbook (or CSV exports) and writes a CA-ready reconciliation and missing-paperwork report in Markdown and CSV.</p>
